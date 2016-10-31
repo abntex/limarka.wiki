@@ -1,0 +1,17 @@
+# Arquivo de Configuração em YAML
+
+## Decisão de projeto
+
+O arquivo YAML deve ser o mesmo que será utilizado pelo [pandoc](http://pandoc.org), sem nenhuma alteração.
+
+## Siglas
+
+```
+siglas:
+ - s: ABNT
+ d: Associação Brasileira de Normas Técnicas
+ - s: abnTeX
+ d: ABsurd Norms for TeX
+```
+
+Explicação: `s` (sigla). `d` (descrição).
