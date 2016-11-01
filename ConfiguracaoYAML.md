@@ -22,6 +22,6 @@ Explicação: `s` (sigla). `d` (descrição).
 
 Para habilitar a lista de tabelas:
 
-```
+```yaml
 "lista_tabelas" => true
 ```
