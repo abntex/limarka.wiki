@@ -6,12 +6,12 @@ O arquivo YAML deve ser o mesmo que será utilizado pelo [pandoc](http://pandoc.
 
 ## Siglas
 
-```
-'siglas':
- - s: ABNT
- d: Associação Brasileira de Normas Técnicas
- - s: abnTeX
- d: ABsurd Norms for TeX
+```yaml
+"siglas":
+ - "s": ABNT
+ "d": Associação Brasileira de Normas Técnicas
+ - "s": abnTeX
+ "d": ABsurd Norms for TeX
 ```
 
 Explicação: `s` (sigla). `d` (descrição).
