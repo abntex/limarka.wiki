@@ -4,6 +4,8 @@
 
 O arquivo YAML deve ser o mesmo que será utilizado pelo [pandoc](http://pandoc.org), sem nenhuma alteração.
 
+Todas as chaves do arquivo de configuração são **STRING**, devem conter as aspas `"`.
+
 ## Siglas
 
 ```yaml
@@ -21,5 +23,5 @@ Explicação: `s` (sigla). `d` (descrição).
 Para habilitar a lista de tabelas:
 
 ```
-'lista_tabelas' => true
+"lista_tabelas" => true
 ```
