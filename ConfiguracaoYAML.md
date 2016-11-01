@@ -25,3 +25,10 @@ Para habilitar a lista de tabelas:
 ```yaml
 "lista_tabelas" => true
 ```
+
+## Folha de aprovação
+
+```yaml
+"folha_de_aprovacao" => true
+"incluir_folha_de_aprovacao" => false
+```
