@@ -46,3 +46,15 @@ Indica se o trabalho ainda está na fase de projeto, ou na fase final.
 ```yaml
 "projeto" => true
 ```
+
+## Nível de Educação
+
+O tipo de trabalho é derivado do nível do trabalho:
+
+```yaml
+"graduacao" => true
+"especializacao" => false
+"mestrado" => false
+"doutorado" => false
+
+```
