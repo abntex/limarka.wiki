@@ -11,7 +11,7 @@ Escolha uma das opções abaixo para baixar o [esqueleto de trabalho acadêmico]
 
 ### Baixando esqueleto com o git
 
-    git archive --depth=1 git@github.com:edusantana/trabalho-academico-modelo.git
+    git clone --depth=1 git@github.com:edusantana/trabalho-academico-modelo.git
 	
 ### Baixando esqueleto com o wget
     
