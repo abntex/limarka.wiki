@@ -1,11 +1,5 @@
 Welcome to the limarka wiki!
 
-# Informações técnicas
-
-- Escreva o texto utilizando a linguagem Markdown
-- O texto será convertido em Latex, através da ferramenta pandoc e templates baseados no abntex2
-- O código Latex é compilado e gerado o PDF
-
 # Utilização
 
 1. Baixar esqueleto do trabalho
