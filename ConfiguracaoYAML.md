@@ -1,5 +1,7 @@
 # Arquivo de Configuração em YAML
 
+Um modelo de configuração padrão pode ser encontrado em [configuracao.yaml](https://github.com/abntex/limarka/blob/master/spec/configuracao_padrao/configuracao.yaml).
+
 ## Decisão de projeto
 
 O arquivo YAML deve ser o mesmo que será utilizado pelo [pandoc](http://pandoc.org), sem nenhuma alteração.
