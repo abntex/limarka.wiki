@@ -1,5 +1,27 @@
 Welcome to the limarka wiki!
 
+# Utilização
+
+1. Baixar esqueleto do trabalho
+2. Compilar o trabalho
+
+## Baixando um esqueleto de projeto
+
+Escolha uma das opções abaixo para baixar o [esqueleto de trabalho acadêmico](https://github.com/edusantana/trabalho-academico-modelo).
+
+### Baixando esqueleto com o git
+
+    git archive --depth=1 git@github.com:edusantana/trabalho-academico-modelo.git
+	
+### Baixando esqueleto com o wget
+    
+	wget https://github.com/edusantana/trabalho-academico-modelo/archive/master.zip -O master.zip; unzip master.zip; rm master.zip
+
+## Compilar o trabalho
+
+    limarka exec
+
+
 # Detalhes de implementação
 
 *Informações desatualizadas*!
