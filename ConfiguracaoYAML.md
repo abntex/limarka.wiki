@@ -32,3 +32,17 @@ Para habilitar a lista de tabelas:
 "folha_de_aprovacao" => true
 "incluir_folha_de_aprovacao" => false
 ```
+### Propósito personalizado
+
+
+```yaml
+"proposito" => "Propósito do trabalho."
+```
+
+## Projeto ou Trabalho Final
+
+Indica se o trabalho ainda está na fase de projeto, ou na fase final.
+
+```yaml
+"projeto" => true
+```
