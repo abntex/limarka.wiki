@@ -7,15 +7,18 @@ Welcome to the limarka wiki!
 
 ## Baixando um esqueleto de projeto
 
-Escolha uma das opções abaixo para baixar o [esqueleto de trabalho acadêmico](https://github.com/edusantana/trabalho-academico-modelo).
+Escolha uma das opções abaixo a seguir para baixar o [esqueleto de trabalho acadêmico](https://github.com/edusantana/trabalho-academico-modelo).
+	
+### Baixando esqueleto com o wget
+    
+    wget https://github.com/edusantana/trabalho-academico-modelo/archive/master.zip -O master.zip; unzip master.zip; rm master.zip
+    cd trabalho-academico-modelo-master
+
 
 ### Baixando esqueleto com o git
 
     git clone --depth=1 git@github.com:edusantana/trabalho-academico-modelo.git
-	
-### Baixando esqueleto com o wget
-    
-	wget https://github.com/edusantana/trabalho-academico-modelo/archive/master.zip -O master.zip; unzip master.zip; rm master.zip
+    cd trabalho-academico-modelo
 
 ## Compilar o trabalho
 
