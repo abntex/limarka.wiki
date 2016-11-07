@@ -39,3 +39,6 @@ $ sudo apt-get install ruby-full
 
 Fonte: http://bundler.io
 
+## Latex / Texlive
+
+    sudo apt-get install texlive
