@@ -33,3 +33,9 @@ Fonte: https://www.ruby-lang.org/pt/documentation/installation/
 ```bash
 $ sudo apt-get install ruby-full
 ```
+## bundle
+
+    $ sudo gem install bundler
+
+Fonte: http://bundler.io
+
