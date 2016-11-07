@@ -42,3 +42,5 @@ Fonte: http://bundler.io
 ## Latex / Texlive
 
     sudo apt-get install texlive
+
+Fonte: https://help.ubuntu.com/community/LaTeX
