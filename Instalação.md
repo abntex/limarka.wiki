@@ -14,7 +14,7 @@ Or install it yourself as:
 - pandoc
 - texlive (contém o abnTeX2)
 - pdftk
-- pdftotext
+- pdftotext (poppler-utils)
 
     sudo apt-get install pandoc texlive pdftk pdftotext
 
@@ -47,6 +47,6 @@ Fonte: https://help.ubuntu.com/community/LaTeX
 
 ## Ferramentas diversas
 
-    sudo apt-get install ruby-full texlive pandoc pdftk pdftotext
+    sudo apt-get install ruby-full texlive pandoc pdftk poppler-utils
 
     sudo gem install bundler limarka
