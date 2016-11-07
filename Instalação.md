@@ -21,3 +21,15 @@ Or install it yourself as:
 ## Dependências de desenvolvimento
 
 - libreoffice (para execução de alguns testes)
+
+# Instalação a partir do ubuntu 16.04
+
+Para detalhar o método de instalação, [um máquina virtual com o Ubuntu 16.04 Xenial (Final Version)](http://www.osboxes.org/ubuntu/) foi escolhida para instalação, segue os passos de instalação:
+
+## ruby
+
+Fonte: https://www.ruby-lang.org/pt/documentation/installation/
+
+```bash
+$ sudo apt-get install ruby-full
+```
