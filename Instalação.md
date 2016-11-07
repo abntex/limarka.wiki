@@ -47,6 +47,6 @@ Fonte: https://help.ubuntu.com/community/LaTeX
 
 ## Ferramentas diversas
 
-    sudo apt-get install ruby-full texlive-full latexmk pandoc pdftk poppler-utils
+    sudo apt-get install ruby-full texlive texlive-xetex texlive-publishers latexmk pandoc pdftk poppler-utils
 
     sudo gem install bundler limarka
