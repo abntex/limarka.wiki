@@ -39,11 +39,13 @@ $ sudo apt-get install ruby-full
 
 Fonte: http://bundler.io
 
-## Latex / Texlive
+## Latex, Abntex, Xelatex, latexmk
 
-    sudo apt-get install texlive
+     sudo apt-get install texlive-publishers texlive-lang-portuguese texlive-latex-extra texlive-fonts-recommended texlive-xetex latexmk
 
-Fonte: https://help.ubuntu.com/community/LaTeX
+   sudo apt-get install texlive-full
+
+Fontes: https://help.ubuntu.com/community/LaTeX, https://github.com/abntex/abntex2/wiki/InstalacaoLinux
 
 ## Ferramentas diversas
 
