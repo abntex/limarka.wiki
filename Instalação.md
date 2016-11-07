@@ -44,3 +44,9 @@ Fonte: http://bundler.io
     sudo apt-get install texlive
 
 Fonte: https://help.ubuntu.com/community/LaTeX
+
+## Ferramentas diversas
+
+    sudo apt-get install ruby-full texlive pandoc pdftk pdftotext
+
+    sudo gem install bundler limarka
