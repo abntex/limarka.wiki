@@ -24,14 +24,18 @@ Inspecione o arquivo [trabalho_academico.md](https://github.com/edusantana/traba
 
     gedit trabalho_academico.md&
 
-## Gerando o PDF (compilação)
+## Alterando os dados de configuração
+
+Abra o arquivo `configuracao.pdf`, altere os dados da capa (*Instituição, Autor, Título, Local e Ano*), salve o arquivo PDF com o mesmo nome `configuracao.pdf`.
+
+## Gerando o PDF do trabalho (compilação)
 
     limarka help exec
     limarka exec
 
 ## Abrindo o PDF
 
-    xdg-open trabalho_academico.pdf
+    xdg-open x*.pdf
 
 # Próximos passos 
 
