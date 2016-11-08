@@ -1,12 +1,21 @@
 # Arquivo de Configuração em YAML
 
+Em vez de utilizar o arquivo `configuracao.pdf`, também é possível utilizar um arquivo com os dados em formato YAML. Para exportar os valores do PDF para YAML, execute:
+
+    limarka help configuracao
+    limarka configuracao exporta
+
+Para utilizar `configuracao.yaml` em vez do pdf, execute:
+
+    limarka help exec
+    limarka exec -y
+
+    
 Um modelo de configuração padrão pode ser encontrado em [configuracao.yaml](https://github.com/abntex/limarka/blob/master/spec/configuracao_padrao/configuracao.yaml).
 
 ## Decisão de projeto
 
 O arquivo YAML deve ser o mesmo que será utilizado pelo [pandoc](http://pandoc.org), sem nenhuma alteração.
-
-Todas as chaves do arquivo de configuração são **STRING**.
 
 ## Siglas
 
@@ -58,5 +67,4 @@ graduacao => true
 especializacao => false
 mestrado => false
 doutorado => false
-
 ```
