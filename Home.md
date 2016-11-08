@@ -1,5 +1,12 @@
 Welcome to the limarka wiki!
 
+# Instalação
+
+[A página sobre Instalação no wiki](https://github.com/abntex/limarka/wiki/Instala%C3%A7%C3%A3o) possui detalhes sobre a instalação, os comandos recomandados são apresentados a seguir:
+
+    sudo apt-get install ruby-full texlive-full pandoc pdftk poppler-utils
+    sudo gem install limarka
+
 # Utilização
 
 1. Baixar esqueleto do trabalho
