@@ -13,8 +13,10 @@ Welcome to the limarka wiki!
 
 Um [esqueleto](https://github.com/abntex/limarka/wiki/Esqueleto) (*modelo*) contendo os arquivos básicos para iniciar um trabalho pode ser baixado executando:
 
+```bash
 wget https://github.com/edusantana/trabalho-academico-modelo/archive/master.zip -O master.zip; unzip master.zip; rm master.zip
 cd trabalho-academico-modelo-master
+```
 
 ## Verificando o conteúdo do trabalho
 
