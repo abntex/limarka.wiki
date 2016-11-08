@@ -7,29 +7,26 @@ Welcome to the limarka wiki!
     sudo apt-get install ruby-full texlive-full pandoc pdftk poppler-utils
     sudo gem install limarka
 
-# Utilização
+# Baixando um esqueleto
 
-1. Baixar esqueleto do trabalho
-2. Compilar o trabalho
+Um [esqueleto](https://github.com/abntex/limarka/wiki/Esqueleto) (*modelo*) contendo os arquivos básicos para iniciar um trabalho pode ser baixado executando:
 
-## Baixando um esqueleto de projeto
+wget https://github.com/edusantana/trabalho-academico-modelo/archive/master.zip -O master.zip; unzip master.zip; rm master.zip
+cd trabalho-academico-modelo-master
 
-Escolha uma das opções abaixo a seguir para baixar o [esqueleto de trabalho acadêmico](https://github.com/edusantana/trabalho-academico-modelo).
-	
-### Baixando esqueleto com o wget
-    
-    wget https://github.com/edusantana/trabalho-academico-modelo/archive/master.zip -O master.zip; unzip master.zip; rm master.zip
-    cd trabalho-academico-modelo-master
+# Verificando o conteúdo do trabalho
 
+Inspecione o arquivo `trabalho_academico.md`:
 
-### Baixando esqueleto com o git
+    cat trabalho_academico.md
 
-    git clone --depth=1 git@github.com:edusantana/trabalho-academico-modelo.git
-    cd trabalho-academico-modelo
-
-## Compilar o trabalho
+# Gerando o PDF (compilação)
 
     limarka exec
+
+# Abrindo o pdf
+
+    xdg-open trabalho_academico.pdf
 
 
 # Detalhes de implementação
