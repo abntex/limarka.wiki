@@ -1,30 +1,32 @@
 Welcome to the limarka wiki!
 
-# Instalação
+# Passos rápidos para utilização
+
+## Instalação
 
 [A página sobre Instalação no wiki](https://github.com/abntex/limarka/wiki/Instala%C3%A7%C3%A3o) possui detalhes sobre a instalação, os comandos recomandados são apresentados a seguir:
 
     sudo apt-get install ruby-full texlive-full pandoc pdftk poppler-utils
     sudo gem install limarka
 
-# Baixando um esqueleto
+## Baixando um esqueleto
 
 Um [esqueleto](https://github.com/abntex/limarka/wiki/Esqueleto) (*modelo*) contendo os arquivos básicos para iniciar um trabalho pode ser baixado executando:
 
 wget https://github.com/edusantana/trabalho-academico-modelo/archive/master.zip -O master.zip; unzip master.zip; rm master.zip
 cd trabalho-academico-modelo-master
 
-# Verificando o conteúdo do trabalho
+## Verificando o conteúdo do trabalho
 
-Inspecione o arquivo `trabalho_academico.md`:
+Inspecione o arquivo `trabalho_academico.md` com seu editor de texto preferido:
 
-    cat trabalho_academico.md
+    gedit trabalho_academico.md&
 
-# Gerando o PDF (compilação)
+## Gerando o PDF (compilação)
 
     limarka exec
 
-# Abrindo o pdf
+# Abrindo o PDF
 
     xdg-open trabalho_academico.pdf
 
