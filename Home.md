@@ -1,10 +1,10 @@
-Welcome to the limarka wiki!
-
 # Passos rápidos para utilização
+
+A seguir são apresentados os passos rápidos para instalação e utilização do limarka.
 
 ## Instalação
 
-[A página sobre Instalação no wiki](https://github.com/abntex/limarka/wiki/Instala%C3%A7%C3%A3o) possui detalhes sobre a instalação, os comandos recomandados são apresentados a seguir:
+[A página sobre Instalação no wiki](https://github.com/abntex/limarka/wiki/Instala%C3%A7%C3%A3o) possui detalhes sobre a instalação, os comandos recomendados são apresentados a seguir:
 
     sudo apt-get install ruby-full texlive-full pandoc pdftk poppler-utils
     sudo gem install limarka
@@ -28,10 +28,20 @@ Inspecione o arquivo `trabalho_academico.md` com seu editor de texto preferido:
 
     limarka exec
 
-# Abrindo o PDF
+## Abrindo o PDF
 
     xdg-open trabalho_academico.pdf
 
+# Próximos passos para usuários
+
+- [Arquivos](https://github.com/abntex/limarka/wiki/Arquivos)
+- [Sintaxe](https://github.com/abntex/limarka/wiki/Sintaxe)
+- [Editores](https://github.com/abntex/limarka/wiki/Editores)
+
+# Próximos passos para desenvolvedores
+
+- [Desenvolvimento](https://github.com/abntex/limarka/wiki/Desenvolvimento)
+- [Configuração YAML](https://github.com/abntex/limarka/wiki/ConfiguracaoYAML)
 
 # Detalhes de implementação
 
