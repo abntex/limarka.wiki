@@ -1,43 +1,42 @@
 # Instalação
 
-Or install it yourself as:
+## Dependências
 
-    $ gem install limarka
+O Limarka possui as seguintes dependências:
 
-## Instalando Dependências 
+- ruby (`ruby-full`)
+- texlive (`texlive`)
+- abntex2 (`texlive-publishers texlive-lang-portuguese texlive-latex-extra texlive-fonts-recommended`)
+- xelatex (`texlive-xetex`)
+- latexmk (`latexmk`)
+- pandoc (`pandoc`)
+- pdftk (`pdftk`)
+- pdftotext (`poppler-utils`)
 
-- ruby
-- bundle
+Para instalar as dependências do limarka execute:
 
-É nessário que o ruby e o bundle estejam instalados no sistema previamente para instalação do limarka.
+    sudo apt-get install ruby-full texlive texlive-xetex texlive-publishers latexmk pandoc pdftk poppler-utils
+texlive-lang-portuguese texlive-latex-extra texlive-fonts-recommended texlive-xetex latexmk
 
-- pandoc
-- texlive (contém o abnTeX2)
-- pdftk
-- pdftotext (poppler-utils)
-
-    sudo apt-get install pandoc texlive pdftk pdftotext
+    sudo gem install limarka
 
 ## Dependências de desenvolvimento
 
+As dependências de desenvolvimento são:
+
+- bundler
 - libreoffice (para execução de alguns testes)
+
+    sudo gem install bundler
 
 # Instalação a partir do ubuntu 16.04
 
-Para detalhar o método de instalação, [um máquina virtual com o Ubuntu 16.04 Xenial (Final Version)](http://www.osboxes.org/ubuntu/) foi escolhida para instalação, segue os passos de instalação:
+O método de instalação foi testado em [uma máquina virtual com o Ubuntu 16.04 Xenial (Final Version)](http://www.osboxes.org/ubuntu/).
 
-## ruby
+# Referências
 
-Fonte: https://www.ruby-lang.org/pt/documentation/installation/
-
-```bash
-$ sudo apt-get install ruby-full
-```
-## bundle
-
-    $ sudo gem install bundler
-
-Fonte: http://bundler.io
+- https://www.ruby-lang.org/pt/documentation/installation/
+- http://bundler.io
 
 ## Latex, Abntex, Xelatex, latexmk
 
