@@ -32,16 +32,23 @@ Inspecione o arquivo `trabalho_academico.md` com seu editor de texto preferido:
 
     xdg-open trabalho_academico.pdf
 
-# Próximos passos para usuários
+# Próximos passos 
+
+## Para usuários
 
 - [Arquivos](https://github.com/abntex/limarka/wiki/Arquivos)
 - [Sintaxe](https://github.com/abntex/limarka/wiki/Sintaxe)
 - [Editores](https://github.com/abntex/limarka/wiki/Editores)
 
-# Próximos passos para desenvolvedores
+## Para usuários avançados
+
+- [Configuração YAML](https://github.com/abntex/limarka/wiki/ConfiguracaoYAML)
+- [Templates](https://github.com/abntex/limarka/wiki/Templates)
+
+## Para desenvolvedores
 
 - [Desenvolvimento](https://github.com/abntex/limarka/wiki/Desenvolvimento)
-- [Configuração YAML](https://github.com/abntex/limarka/wiki/ConfiguracaoYAML)
+
 
 # Detalhes de implementação
 
