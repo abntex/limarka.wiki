@@ -31,6 +31,15 @@ Segue exemplo de capítulos e seções reais:
 - Objetivo 3.
 ```
 
+Ou também:
+
+```markdown
+* Objetivo 1;
+* Objetivo 2;
+* Objetivo 3.
+```
+
+
 # Listas ordenadas com números
 
 ```markdown
@@ -47,7 +56,7 @@ b. Segundo item da lista;
 c. Terceiro item da lista.
 ```
 
-Ou ainda:
+Ou também:
 
 ```markdown
 a) Primeiro item da lista;
