@@ -83,16 +83,17 @@ As seções seguintes apresentam como inserir Imagens e Tabelas com o abnTeX2 pa
 
 # Imagens
 
-As imagens deverão ser salvas no diretório `imagens` e incluídas e referenciadas com código Latex.
+As imagens deverão ser salvas no diretório `imagens` e **incluídas** e **referenciadas** com código Latex.
 
 Consulte:
 
-- manual do abntex, seção 6.4 Rótulos e legendas (`texdoc abntex`)
+- Manual do abntex, seção 6.4 Rótulos e legendas (`texdoc abntex`)
 
 # Tabelas
 
-As tabelas deverão ser incluídas com código Latex.
+As imagens deverão ser **incluídas** e **referenciadas** com código Latex.
+
 
 Consulte:
 
-- manual do abntex, seção 6.5 Tabelas em conformidade com padrões do IBGE (`texdoc abntex`)
+- Manual do abntex, seção 6.5 Tabelas em conformidade com padrões do IBGE (`texdoc abntex`)
