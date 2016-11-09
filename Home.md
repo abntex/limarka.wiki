@@ -73,7 +73,7 @@ O arquivo `configuracao.pdf` é autoexplicativo, informa as configurações poss
 
 Para mais detalhes consulte:
 
-- [Configuração](https://github.com/abntex/limarka/wiki/Configura%C3%A7%C3%A3o).
+- [Configuração](https://github.com/abntex/limarka/wiki/Configura%C3%A7%C3%A3o)
 
 ## Referências bibtex
 
@@ -85,18 +85,22 @@ A escolha do sistema de referenciação (Numérico ou Alfanumérico) na configur
 
 Para mais detalhes consulte:
 
-- [Referências](https://github.com/abntex/limarka/wiki/Refer%C3%AAncias).
+- [Referências](https://github.com/abntex/limarka/wiki/Refer%C3%AAncias)
 
 ## Escrevendo o trabalho com Markdown
 
 A principal funcionalidade do limarka é possibilitar a escrita do trabalho acadêmico na linguagem Markdown. Todos os arquivos de texto (`*.md`) utilizam a mesma sintaxe.
 
+Os principais arquivos de texto são:
+
+- `trabalho-academico.md`
+- `anexos.md` e `apendices.md` e  (requer habilitação na configuração)
+
 Também é possível incluir códigos Latex (como fórmulas, tabelas etc) no texto.
 
 Para mais detalhes consulte:
 
-- [Sintaxe](https://github.com/abntex/limarka/wiki/Sintaxe).
-
+- [Sintaxe](https://github.com/abntex/limarka/wiki/Sintaxe)
 
 # Próximos passos
 
@@ -112,4 +116,3 @@ Para mais detalhes consulte:
 ## Para desenvolvedores
 
 - [Desenvolvimento](https://github.com/abntex/limarka/wiki/Desenvolvimento)
-
