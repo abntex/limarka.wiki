@@ -39,12 +39,12 @@ Abra o arquivo `configuracao.pdf`, altere os dados da capa (*Instituição, Auto
 
 # Como o limarka funciona
 
-## Acessando a Ajuda
+## Acessando as ajudas
 
-O limarka é uma ferramenta de comandos de linha **com subcomandos**. A ajuda é acessada utilizando a opção `--help`.
+O limarka é uma ferramenta de comandos de linha **com subcomandos**. A ajuda é acessada utilizando o subcomando  `help`.
 
 ```
-$ limarka --help
+$ limarka help
 Commands:
   limarka configuracao help  # Exporta e atualiza configurações
   limarka exec               # Executa o sistema para geração do documento latex e compilação
@@ -52,10 +52,10 @@ Commands:
   limarka importa ARQUIVO    # Cria um arquivo trabalho-academico.md com o conteúdo convertido de ARQUIVO
 ```
 
-Para acessar a ajuda de um subcomando, invoque `--help <subcomando>`. Veja um exemplo para acessar a ajuda do subcomando `importa`:
+Para acessar a ajuda de um subcomando, invoque `help <subcomando>`. Veja um exemplo para acessar a ajuda do subcomando `importa`:
 
 ```
-$ limarka --help importa
+$ limarka help importa
 Usage:
   limarka importa ARQUIVO
 
@@ -65,9 +65,18 @@ Description:
   rodapé.
 ```
 
+## Configuração
+
+A configuração do limarka é realizada no arquivo configuracao.pdf` (ou `configuracao.yaml` -- uso avançado).
+
+Esse arquivo possui um formulário que possibilita o configurar diversos aspectos do trabalho. O usuário deve preencher o formulário e salvar/sobrescrever o PDF com os dados alterados. O limarka irá ler o conteúdo desse arquivo e realizar as ações apropriadas.
+
+O arquivo `configuracao.pdf` é autoexplicativo, informa as configurações possíveis e os resultados esperados.
+
+Para mais detalhes consulte a página de [Configuração](https://github.com/abntex/limarka/wiki/Configura%C3%A7%C3%A3o)
 
 
-- Arquivo de configuração (`configuracao.pdf` ou `configuracao.yaml`)
+- Arquivo de configuração 
 - Arquivos de texto (`trabalho_academico.md`, `apendices.md`, etc)
 - Arquivo de referências bibtex (`referencias.bib`, provavelmente você utilizará um editor como o JabRef)
 
