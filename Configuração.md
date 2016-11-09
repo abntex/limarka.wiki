@@ -4,8 +4,6 @@ Para facilitar a configuração da geração do documento pelo usuário, foi opt
 
 # Configuração YAML
 
-# Arquivo de Configuração em YAML
-
 Em vez de utilizar o arquivo `configuracao.pdf`, também é possível utilizar um arquivo com os dados em formato YAML. Para exportar os valores do PDF para YAML, execute:
 
     limarka help configuracao
@@ -22,6 +20,23 @@ Um modelo de configuração padrão pode ser encontrado em [configuracao.yaml](h
 ## Decisão de projeto
 
 O arquivo YAML deve ser o mesmo que será utilizado pelo [pandoc](http://pandoc.org), sem nenhuma alteração.
+
+Essa decisão possui consequências no design das opções:
+
+- O controle de condição utiliza apenas variáveis booleanas (`if (graduacao) then...`).
+- Os templates pandoc *não possui comandos de condição baseado em comparação de valores*, exemplo: (`if (nivel_trabalho == "graduacao") then...`). 
+
+## Nível de Educação
+
+O tipo de trabalho é derivado do nível do trabalho:
+
+```yaml
+graduacao: true
+especializacao: false
+mestrado: false
+doutorado: false
+```
+
 
 ## Siglas
 
@@ -64,13 +79,3 @@ Indica se o trabalho ainda está na fase de projeto, ou na fase final.
 projeto: true
 ```
 
-## Nível de Educação
-
-O tipo de trabalho é derivado do nível do trabalho:
-
-```yaml
-graduacao: true
-especializacao: false
-mestrado: false
-doutorado: false
-```
