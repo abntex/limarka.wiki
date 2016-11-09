@@ -31,9 +31,18 @@ O limarka é distribuído através de rubygem, para instalação execute:
 
     sudo gem install limarka
 
+# Ferramentas adicionais
+
+## JabRef: editor de referências
+
+O limarka utiliza as referências no formato bibtex, recomendamos a utilização do [JabRef](https://help.ubuntu.com/community/JabRef):
+
+    sudo apt-get install jabref
+
 # Referências
 
 - https://www.ruby-lang.org/pt/documentation/installation/
 - http://bundler.io
 - https://help.ubuntu.com/community/LaTeX
 - https://github.com/abntex/abntex2/wiki/InstalacaoLinux
+- https://help.ubuntu.com/community/JabRef
