@@ -64,8 +64,30 @@ b) Segundo item da lista;
 c) Terceiro item da lista.
 ```
 
+# Limitações do Markdown para contemplar as Normas da ABNT
+
+As normas da ABNT exigem que as Figuras e Tabelas, além de possuírem legendas devem obrigatoriamente contém a fonte do conteúdo. **Infelizmente a sintaxe do Markdown não é expressiva suficientemente** para atender essas exigências.
+
+Como consequência **as sintaxes de imagens e tabelas deverão ser expressas em Latex**.
+
+# Imagens
+
+As imagens deverão ser salvas no diretório `imagens`. As imagens deverão ser incluídas com código Latex.
+
+Consulte:
+
+- manual do abntex, seção 6.4 Rótulos e legendas (`texdoc abntex`)
+
+# Tabelas
+
+As tabelas deverão ser incluídas com código Latex.
+
+Consulte:
+
+- manual do abntex, seção 6.5 Tabelas em conformidade com padrões do IBGE (`texdoc abntex`)
+
 # Referências
 
 Consulte:
 
-- [Rerefências](https://github.com/abntex/limarka/wiki/Refer%C3%AAncias).
+- [Rerefências](https://github.com/abntex/limarka/wiki/Refer%C3%AAncias)
