@@ -75,13 +75,15 @@ Consulte:
 
 # Limitações do Markdown para contemplar as Normas da ABNT
 
-As normas da ABNT exigem que as Figuras e Tabelas, além de possuírem legendas devem obrigatoriamente contém a fonte do conteúdo. **Infelizmente a sintaxe do Markdown não é expressiva suficientemente** para atender essas exigências.
+As normas da ABNT exigem que as Figuras e Tabelas obrigatoriamente possuam legenda, fonte e sejam referenciadas o mais próximo possível.
 
-Como consequência **as sintaxes de imagens e tabelas deverão ser expressas em Latex**.
+**IMPORTANTE**: Infelizmente a sintaxe do Markdown não é expressiva suficientemente para atender essas exigências para as Imagens e Tabelas. A solução temporária é incluir e referenciar **as imagens e tabelas através de códigos em Latex**.
+
+As seções seguintes apresentam como inserir Imagens e Tabelas com o abnTeX2 para produzir documentos em conformidade com a ABNT.
 
 # Imagens
 
-As imagens deverão ser salvas no diretório `imagens`. As imagens deverão ser incluídas com código Latex.
+As imagens deverão ser salvas no diretório `imagens` e incluídas e referenciadas com código Latex.
 
 Consulte:
 
