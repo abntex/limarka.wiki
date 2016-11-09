@@ -64,6 +64,15 @@ b) Segundo item da lista;
 c) Terceiro item da lista.
 ```
 
+# Referências
+
+As referências são utilizadas com código Latex.
+
+Consulte:
+
+- [Rerefências](https://github.com/abntex/limarka/wiki/Refer%C3%AAncias)
+- Manual do abntex2cite (`texdoc abntex2cite`)
+
 # Limitações do Markdown para contemplar as Normas da ABNT
 
 As normas da ABNT exigem que as Figuras e Tabelas, além de possuírem legendas devem obrigatoriamente contém a fonte do conteúdo. **Infelizmente a sintaxe do Markdown não é expressiva suficientemente** para atender essas exigências.
@@ -85,9 +94,3 @@ As tabelas deverão ser incluídas com código Latex.
 Consulte:
 
 - manual do abntex, seção 6.5 Tabelas em conformidade com padrões do IBGE (`texdoc abntex`)
-
-# Referências
-
-Consulte:
-
-- [Rerefências](https://github.com/abntex/limarka/wiki/Refer%C3%AAncias)
