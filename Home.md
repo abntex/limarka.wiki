@@ -4,9 +4,9 @@ A seguir são apresentados os passos rápidos para instalação e utilização d
 
 ## Instalação
 
-[A página sobre Instalação no wiki](https://github.com/abntex/limarka/wiki/Instala%C3%A7%C3%A3o) possui detalhes sobre a instalação, os comandos recomendados são apresentados a seguir:
+[A página sobre Instalação no wiki](https://github.com/abntex/limarka/wiki/Instala%C3%A7%C3%A3o) possui detalhes sobre a instalação. A instalação recomendada pode ser realizada com os comandos a seguir:
 
-    sudo apt-get install ruby-full texlive-full pandoc pdftk poppler-utils
+    sudo apt-get install ruby-full texlive-full pandoc pdftk poppler-utils jabref
     sudo gem install limarka
 
 ## Baixando um esqueleto
@@ -37,7 +37,19 @@ Abra o arquivo `configuracao.pdf`, altere os dados da capa (*Instituição, Auto
 
     xdg-open x*.pdf
 
-# Próximos passos 
+# Como o limarka funciona
+
+- Arquivo de configuração (`configuracao.pdf` ou `configuracao.yaml`)
+- Arquivos de texto (`trabalho_academico.md`, `apendices.md`, etc)
+- Arquivo de referências bibtex (`referencias.bib`, provavelmente você utilizará um editor como o JabRef)
+
+
+
+## Texto no formato Markdown
+
+A principal funcionalidade do limarka é possibilitar a escrita do trabalho acadêmico na linguagem Markdown. Todos os arquivos de texto (`*.md`) 
+
+# Próximos passos
 
 ## Para usuários
 
@@ -53,3 +65,4 @@ Abra o arquivo `configuracao.pdf`, altere os dados da capa (*Instituição, Auto
 ## Para desenvolvedores
 
 - [Desenvolvimento](https://github.com/abntex/limarka/wiki/Desenvolvimento)
+
