@@ -41,7 +41,7 @@ Abra o arquivo `configuracao.pdf`, altere os dados da capa (*Instituição, Auto
 
 ## Acessando a Ajuda
 
-O limarka é uma ferramenta de comandos de linha com subcomandos. A ajuda é acessada utilizando a opção `--help`.
+O limarka é uma ferramenta de comandos de linha **com subcomandos**. A ajuda é acessada utilizando a opção `--help`.
 
 ```
 $ limarka --help
@@ -52,28 +52,18 @@ Commands:
   limarka importa ARQUIVO    # Cria um arquivo trabalho-academico.md com o conteúdo convertido de ARQUIVO
 ```
 
-Para acessar a ajuda de um subcomando, invoque `--help <subcomando>`:
+Para acessar a ajuda de um subcomando, invoque `--help <subcomando>`. Veja um exemplo para acessar a ajuda do subcomando `importa`:
 
 ```
-$ limarka --help exec
+$ limarka --help importa
 Usage:
-  limarka exec
+  limarka importa ARQUIVO
 
-Options:
-  -y, [--configuracao-yaml], [--no-configuracao-yaml]  # Ler configuração exportada (configuracao.yaml) em vez de configuracao.pdf
-  -i, [--input-dir=INPUT_DIR]                          # Diretório onde será executado a ferramenta
-                                                       # Default: .
-  -o, [--output-dir=OUTPUT_DIR]                        # Diretório onde serão gerados os arquivos
-                                                       # Default: .
-  -c, [--compila-tex], [--no-compila-tex]              # Compila arquivo tex gerando um PDF
-                                                       # Default: true
-  -t, [--templates-dir=TEMPLATES_DIR]                  # Diretório que contem a pasta templates (pandoc --data-dir)
-                                                       # Default: /home/eduardo/programas/dev/bpm
-  -v, [--verbose], [--no-verbose]                      # Imprime mais detalhes da execução
-
-Executa o sistema para geração do documento latex e compilação
+Description:
+  Converte documento do Word (ou similar) para trabalho-academico.md. O arquivo será criado no mesmo diretório que contém ARQUIVO. Útil quando 
+  possuímos um arquivo já digitado no word e desejamos utilizar o limarka. Mantém, por exemplo, as marcações de itálico, negrito e notas de 
+  rodapé.
 ```
-
 
 
 
