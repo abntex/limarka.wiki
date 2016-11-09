@@ -75,18 +75,6 @@ Para mais detalhes consulte:
 
 - [Configuração](https://github.com/abntex/limarka/wiki/Configura%C3%A7%C3%A3o)
 
-## Referências bibtex
-
-O limarka utiliza um arquivo bibtex (`referencias.bib`) para gerenciar as referências. Você pode utilizar o JabRef para gerencias as referências:
-
-    jabref referencias.bib&
-
-A escolha do sistema de referenciação (Numérico ou Alfanumérico) na configuração possui um grande impacto na produção do texto. Experimente os dois sistemas e escolha qual que irá utilizar.
-
-Para mais detalhes consulte:
-
-- [Referências](https://github.com/abntex/limarka/wiki/Refer%C3%AAncias)
-
 ## Escrevendo o trabalho com Markdown
 
 A principal funcionalidade do limarka é possibilitar a escrita do trabalho acadêmico na linguagem Markdown. Todos os arquivos de texto (`*.md`) utilizam a mesma sintaxe.
@@ -101,6 +89,18 @@ Também é possível incluir códigos Latex (como fórmulas, tabelas etc) no tex
 Para mais detalhes consulte:
 
 - [Sintaxe](https://github.com/abntex/limarka/wiki/Sintaxe)
+
+## Referências bibtex
+
+O limarka utiliza um arquivo bibtex (`referencias.bib`) para gerenciar as referências. Você pode utilizar o JabRef para gerencias as referências:
+
+    jabref referencias.bib&
+
+A escolha do sistema de referenciação (Numérico ou Alfanumérico) na configuração possui um grande impacto na produção do texto. Experimente os dois sistemas e escolha qual que irá utilizar.
+
+Para mais detalhes consulte:
+
+- [Referências](https://github.com/abntex/limarka/wiki/Refer%C3%AAncias)
 
 # Próximos passos
 
