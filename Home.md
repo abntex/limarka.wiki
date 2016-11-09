@@ -65,7 +65,7 @@ Description:
 
 ## Configuração
 
-A configuração do limarka é realizada no arquivo configuracao.pdf` (ou `configuracao.yaml` -- uso avançado).
+A configuração do limarka é realizada no arquivo `configuracao.pdf` (ou `configuracao.yaml` -- uso avançado).
 
 Esse arquivo possui um formulário que possibilita o configurar diversos aspectos do trabalho. O usuário deve preencher o formulário e salvar/sobrescrever o PDF com os dados alterados. O limarka irá ler o conteúdo desse arquivo e realizar as ações apropriadas.
 
