@@ -1,7 +1,5 @@
 # Passos rápidos para utilização
 
-A seguir são apresentados os passos rápidos para instalação e utilização do limarka.
-
 ## Instalação
 
 [A página sobre Instalação no wiki](https://github.com/abntex/limarka/wiki/Instala%C3%A7%C3%A3o) possui detalhes sobre a instalação. A instalação recomendada pode ser realizada com os comandos a seguir:
@@ -73,8 +71,13 @@ Esse arquivo possui um formulário que possibilita o configurar diversos aspecto
 
 O arquivo `configuracao.pdf` é autoexplicativo, informa as configurações possíveis e os resultados esperados.
 
-Para mais detalhes consulte a página de [Configuração](https://github.com/abntex/limarka/wiki/Configura%C3%A7%C3%A3o)
+Para mais detalhes consulte:
 
+- [Configuração](https://github.com/abntex/limarka/wiki/Configura%C3%A7%C3%A3o).
+
+## Referências bibtex
+
+O limarka utiliza um arquivo bibtex (`referencias.bib`) para gerenciar as referências. Recomendamos utilizar 
 
 - Arquivo de configuração 
 - Arquivos de texto (`trabalho_academico.md`, `apendices.md`, etc)
