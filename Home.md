@@ -93,7 +93,7 @@ A principal funcionalidade do limarka é possibilitar a escrita do trabalho acad
 
 Os principais arquivos de texto são:
 
-- `trabalho-academico.md`
+- `trabalho-academico.md` (corpo do trabalho)
 - `anexos.md` e `apendices.md` e  (requer habilitação na configuração)
 
 Também é possível incluir códigos Latex (como fórmulas, tabelas etc) no texto.
