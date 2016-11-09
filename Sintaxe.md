@@ -63,3 +63,9 @@ a) Primeiro item da lista;
 b) Segundo item da lista;
 c) Terceiro item da lista.
 ```
+
+# Referências
+
+Consulte:
+
+- [Rerefências](https://github.com/abntex/limarka/wiki/Refer%C3%AAncias).
