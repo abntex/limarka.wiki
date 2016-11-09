@@ -11,3 +11,46 @@ O limarka utiliza o Markdown do [pandoc](http://pandoc.org/MANUAL.html), com a e
 #### Título da subsubseção
 ##### Título da seção quinária
 ```
+
+Segue exemplo de capítulos e seções reais:
+
+```markdown
+# Introdução
+## Motivação
+## Objetivos
+### Objetivo geral
+### Objetivos específicos
+# Fundamentação teórica
+```
+
+# Listas não ordenadas
+
+```markdown
+- Objetivo 1;
+- Objetivo 2;
+- Objetivo 3.
+```
+
+# Listas ordenadas com números
+
+```markdown
+1. Primeiro item da lista;
+2. Segundo item da lista;
+3. Terceiro item da lista.
+```
+
+# Listas ordenadas com letras
+
+```markdown
+a. Primeiro item da lista;
+b. Segundo item da lista;
+c. Terceiro item da lista.
+```
+
+Ou ainda:
+
+```markdown
+a) Primeiro item da lista;
+b) Segundo item da lista;
+c) Terceiro item da lista.
+```
