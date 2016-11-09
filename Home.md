@@ -39,6 +39,44 @@ Abra o arquivo `configuracao.pdf`, altere os dados da capa (*Instituição, Auto
 
 # Como o limarka funciona
 
+## Acessando a Ajuda
+
+O limarka é uma ferramenta de comandos de linha com subcomandos. A ajuda é acessada utilizando a opção `--help`.
+
+```
+$ limarka --help
+Commands:
+  limarka configuracao help  # Exporta e atualiza configurações
+  limarka exec               # Executa o sistema para geração do documento latex e compilação
+  limarka help [COMMAND]     # Describe available commands or one specific command
+  limarka importa ARQUIVO    # Cria um arquivo trabalho-academico.md com o conteúdo convertido de ARQUIVO
+```
+
+Para acessar a ajuda de um subcomando, invoque `--help <subcomando>`:
+
+```
+$ limarka --help exec
+Usage:
+  limarka exec
+
+Options:
+  -y, [--configuracao-yaml], [--no-configuracao-yaml]  # Ler configuração exportada (configuracao.yaml) em vez de configuracao.pdf
+  -i, [--input-dir=INPUT_DIR]                          # Diretório onde será executado a ferramenta
+                                                       # Default: .
+  -o, [--output-dir=OUTPUT_DIR]                        # Diretório onde serão gerados os arquivos
+                                                       # Default: .
+  -c, [--compila-tex], [--no-compila-tex]              # Compila arquivo tex gerando um PDF
+                                                       # Default: true
+  -t, [--templates-dir=TEMPLATES_DIR]                  # Diretório que contem a pasta templates (pandoc --data-dir)
+                                                       # Default: /home/eduardo/programas/dev/bpm
+  -v, [--verbose], [--no-verbose]                      # Imprime mais detalhes da execução
+
+Executa o sistema para geração do documento latex e compilação
+```
+
+
+
+
 - Arquivo de configuração (`configuracao.pdf` ou `configuracao.yaml`)
 - Arquivos de texto (`trabalho_academico.md`, `apendices.md`, etc)
 - Arquivo de referências bibtex (`referencias.bib`, provavelmente você utilizará um editor como o JabRef)
