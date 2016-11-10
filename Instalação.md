@@ -14,16 +14,17 @@ O Limarka possui as seguintes dependências:
 - pandoc (`pandoc`)
 - pdftk (`pdftk`)
 - pdftotext (`poppler-utils`)
+- xclip (`xclip`)
 
 **OBS**: A instalação do texlive (completo ou essencial) costuma demorar vários minutos, ou até horas, dependendo da sua conexão com a internet.
 
 Para instalar as dependências do limarka com o texlive completo (recomendado) execute:
 
-    sudo apt-get install ruby-full texlive-full pandoc pdftk poppler-utils
+    sudo apt-get install ruby-full texlive-full pandoc pdftk poppler-utils xclip
 
 Para instalar as dependências do limarka com o texlive essencial execute:
 
-    sudo apt-get install ruby-full texlive texlive-publishers texlive-lang-portuguese texlive-latex-extra texlive-fonts-recommended texlive-xetex latexmk pandoc pdftk poppler-utils
+    sudo apt-get install ruby-full texlive texlive-publishers texlive-lang-portuguese texlive-latex-extra texlive-fonts-recommended texlive-xetex latexmk pandoc pdftk poppler-utils xclip
 
 # Instalação do limarka
 
