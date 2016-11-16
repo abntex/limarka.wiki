@@ -114,7 +114,7 @@ Para referenciar essa figura no texto utilize: Figura \ref{fig:passaro}
 \end{figure}
 ```
 
-O código gerado pelo comando PODE ser copiado e colado diretamente no arquivo de texto Markdown. O trecho entre `<!-- -->` é um comentário que PODE ser mantido no texto, ele informa como referenciar a figura no texto. Edite a legenda e a fonte. Veja um exemplo no texto:
+O código gerado pode ser copiado e colado diretamente no arquivo de texto Markdown. O trecho entre `<!-- -->` é um comentário que PODE ser mantido no texto, ele informa como referenciar a figura no texto. Edite a legenda e a fonte. Veja um exemplo no texto:
 
 ```markdown
 Na Figura \ref{fig:passaro} é apresentado o bonito-do-campo (*Chlorophonia cyanea*) uma ave passeriforme 
