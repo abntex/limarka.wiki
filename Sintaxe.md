@@ -81,13 +81,126 @@ As normas da ABNT exigem que as Figuras e Tabelas obrigatoriamente possuam legen
 
 As seções seguintes apresentam como inserir Imagens e Tabelas com o abnTeX2 para produzir documentos em conformidade com a ABNT.
 
-# Imagens
+# Figuras
 
-As imagens deverão ser salvas no diretório `imagens` e **incluídas** e **referenciadas** com código Latex.
+As Figuras deverão ser salvas no diretório `imagens` e **incluídas** e **referenciadas** e **descritas** com código Latex.
+
+## Figura segundo as normas da ABNT
+
+Todas as figuras devem obrigatoriamente:
+
+- Conter uma legenda que a descreva
+- Conter sua fonte
+- Ser referenciada no texto o mais próximo possível (para referenciar é necessário criar um *rótulo*)
+
+## Gerando código para incluir e referenciar uma Figura
+
+### Informando o arquivo da imagem
+
+Utilize o subcomando `fig` para selecionar uma imagem, incluí-la e referenciá-la.
+
+```bash
+$ limarka fig imagens/passaro.jpg
+
+<!--
+Para referenciar essa figura no texto utilize: Figura \ref{fig:passaro} 
+-->
+\begin{figure}[htbp]
+\caption{\label{fig:passaro}Legenda da figura.}
+\begin{center}
+\includegraphics[width=1.0\textwidth]{imagens/passaro.jpg}
+\end{center}
+\legend{Fonte: Autor.}
+\end{figure}
+```
+
+O código gerado pelo comando PODE ser copiado e colado diretamente no arquivo de texto Markdown. O trecho entre `<!-- -->` é um comentário que PODE ser mantido no texto, ele informa como referenciar a figura no texto. Edite a legenda e a fonte. Veja um exemplo no texto:
+
+```markdown
+Na Figura \ref{fig:passaro} é apresentado o bonito-do-campo (*Chlorophonia cyanea*) uma ave passeriforme 
+brasileira da família dos emberizídeos. Os machos de tais aves têm as cabeças, gargantas e peitos verdes, 
+alto dorso e uropígio azuis, ventre amarelo dourado, enquanto as fêmeas diferem apenas pela ausência de 
+azul no uropígio .
+
+<!--
+Para referenciar essa figura no texto utilize: Figura \ref{fig:passaro} 
+-->
+\begin{figure}[htbp]
+\caption{\label{fig:passaro}Ave com as cores da bandeira do Brasil.}
+\begin{center}
+\includegraphics[width=1.0\textwidth]{imagens/passaro.jpg}
+\end{center}
+\legend{Fonte: Autor.}
+\end{figure}
+
+(...)
+```
+
+### Escolhendo o arquivo da imagem
+
+Se o nome do arquivo não for especificado é solicitado ao usuário escolher qual arquivo (dentro do diretório `imagens`) será utilizado. Suponha um diretório `imagens` com o seguinte conteúdo:
+
+<!-- $ tree --charset=ascii imagens/ -->
+
+```
+imagens/
+|-- computador.jpg
+|-- mouse.jpg
+|-- passaro.jpg
+`-- telefone.jpg
+$ limarka fig
+```
+
+Ao invocar o comando sem o nome do arquivo é solicitado ao usuário escolher o arquivo:
+
+```
+$ limarka fig
+1  imagens/computador.jpg
+2  imagens/mouse.jpg
+3  imagens/passaro.jpg
+4  imagens/telefone.jpg
+Escolha um arquivo para a Figura: 3
+```
+
+Em seguida o código Latex é gerado da mesma forma anterior.
+
+### Modo interativo
+
+Se invocado com o parâmetro `-i`, todos os parâmetros serão solicitados ao usuário:
+
+```
+$ limarka fig -i
+1  imagens/ficha-catalografica.odt
+2  imagens/ficha-catalografica.pdf
+3  imagens/folha-de-aprovacao-escaneada.pdf
+4  imagens/passaro.jpg
+Escolha um arquivo para a Figura: 4
+Insira o texto da legenda [Legenda da figura.]): Pássaro com as cores da bandeira do Brasil.
+Insira o texto da fonte [Autor.]): 
+Rótulo para referenciar a figura [fig:passaro]. fig: 
+Forneça as dimensões separadas por espaço [100]: 
+
+<!--
+Para referenciar essa figura no texto utilize: Figura \ref{fig:passaro} 
+-->
+\begin{figure}[htbp]
+\caption{\label{fig:passaro}Legenda da figura.}
+\begin{center}
+\includegraphics[width=1.0\textwidth]{imagens/passaro.jpg}
+\end{center}
+\legend{Fonte: Autor.}
+\end{figure}
+
+```
+
+## Recomendações
+
+- Remova acentos e caracteres especiais dos nomes dos arquivos de imagens
 
 Consulte:
-
+- Ajuda do subcomado `fig` (`limarka help fig`)
 - Manual do abntex, seção 6.4 Rótulos e legendas (`texdoc abntex`)
+
 
 # Tabelas
 
