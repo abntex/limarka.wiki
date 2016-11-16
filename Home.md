@@ -46,6 +46,7 @@ $ limarka help
 Commands:
   limarka configuracao help  # Exporta e atualiza configurações
   limarka exec               # Executa o sistema para geração do documento latex e compilação
+  limarka fig ARQUIVO        # Imprime códigos para inclusão de imagens em conformidade com ABNT (em LaTeX)
   limarka help [COMMAND]     # Describe available commands or one specific command
   limarka importa ARQUIVO    # Cria um arquivo trabalho-academico.md com o conteúdo convertido de ARQUIVO
 ```
