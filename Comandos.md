@@ -30,3 +30,38 @@ Description:
   conformidade com as Normas da ABNT, elas precisam serem incluídas como código Latex (abnTeX2).
 
 ```
+
+# ref
+
+## ref add
+
+Adiciona uma entrada ao arquivo de referências.
+
+```
+$ limarka ref help add
+Usage:
+  limarka add
+
+Options:
+  -c, [--clipboard], [--no-clipboard]  # Incluir referência bibtex do clipboard (área de transferência)
+  -f, [--bibfile=BIBFILE]              # Arquivo de referências bibtex onde será incluído a referência
+                                       # Default: referencias.bib
+
+Description:
+  Quando você estiver navegando poderá copiar a referência bibtex (do google acadêmico, Zotero, etc.) e incluir ao arquivo de gerência de 
+  bibliografia (geralmente referencias.bib) utilizando esse comando. A inclusão do texto ocorrerá da entrada padrão, a não ser que a leitura do 
+  clipboard seja acionada (opção `-c`)
+```
+
+Para testar esse comando copie o texto a seguir e em seguida execute: limarka ref add -c
+
+```
+@book{pickaxe,
+  address = {Raleigh, North Carolina},
+  author = {Thomas, Dave and Fowler, Chad and Hunt, Andy},
+  publisher = {The Pragmatic Bookshelf},
+  series = {The Facets of Ruby},
+  title = {Programming Ruby 1.9: The Pragmatic Programmer's Guide},
+  year = {2009}
+}
+```
