@@ -65,3 +65,6 @@ Para testar esse comando copie o texto a seguir e em seguida execute: `limarka r
   year = {2009}
 }
 ```
+
+Se você exportou uma referência pelo Zotero em um arquivo, adicionar as referências executando: `limarka ref add < arquivo-exportado.bib`
+
