@@ -53,7 +53,7 @@ Description:
   clipboard seja acionada (opção `-c`)
 ```
 
-Para testar esse comando copie o texto a seguir e em seguida execute: limarka ref add -c
+Para testar esse comando copie o texto a seguir e em seguida execute: `limarka ref add -c`
 
 ```
 @book{pickaxe,
