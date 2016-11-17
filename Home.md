@@ -104,6 +104,7 @@ A escolha do sistema de referenciação (Numérico ou Alfanumérico) na configur
 Para mais detalhes consulte:
 
 - [Referências](https://github.com/abntex/limarka/wiki/Refer%C3%AAncias)
+- Comando [limarka ref add](https://github.com/abntex/limarka/wiki/Comandos#ref-add)
 
 # Próximos passos
 
