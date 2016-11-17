@@ -2,4 +2,4 @@
 
 - [referencias.bib](https://github.com/edusantana/trabalho-academico-modelo/blob/master/referencias.bib)
 
-TODO.
+TODO: Contribua atualizando essa página.
