@@ -1,5 +1,7 @@
 # Passos rápidos para utilização
 
+- Verifique exemplos de PDFs gerado pelo limarka: [modelo inicial](https://github.com/edusantana/trabalho-academico-modelo/releases/download/v0.1.2/xxx-Monografia-projeto.pdf)
+
 ## Instalação
 
 [A página sobre Instalação no wiki](https://github.com/abntex/limarka/wiki/Instala%C3%A7%C3%A3o) possui detalhes sobre a instalação. A instalação recomendada pode ser realizada com os comandos a seguir:
