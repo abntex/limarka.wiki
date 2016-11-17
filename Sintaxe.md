@@ -77,7 +77,8 @@ Consulte:
 
 ```
 > Para realizar uma citação direta (que deve ter no mínimo três linhas), 
-basta iniciar a linha com o símbolo '>'.
+basta iniciar a linha com o símbolo '>'. Este parágrafo seria apresentado
+com o espaçamento à esquerda.
 ```
 
 # Limitações do Markdown para contemplar as Normas da ABNT
