@@ -73,6 +73,13 @@ Consulte:
 - [Rerefências](https://github.com/abntex/limarka/wiki/Refer%C3%AAncias)
 - Manual do abntex2cite (`texdoc abntex2cite`)
 
+# Citação direta
+
+```
+> Para realizar uma citação direta (que deve ter no mínimo três linhas), 
+basta iniciar a linha com o símbolo '>'.
+```
+
 # Limitações do Markdown para contemplar as Normas da ABNT
 
 As normas da ABNT exigem que as Figuras e Tabelas obrigatoriamente possuam legenda, fonte e sejam referenciadas o mais próximo possível.
