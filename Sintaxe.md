@@ -210,3 +210,5 @@ As imagens deverão ser **incluídas** e **referenciadas** com código Latex.
 Consulte:
 
 - Manual do abntex, seção 6.5 Tabelas em conformidade com padrões do IBGE (`texdoc abntex`)
+- [wiki/LaTeX/Tables](https://en.wikibooks.org/wiki/LaTeX/Tables)
+- [Normas de apresentação tabular / IBGE](http://biblioteca.ibge.gov.br/index.php/biblioteca-catalogo?view=detalhes&id=223907) (utilizado pela ABNT)
