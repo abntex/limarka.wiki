@@ -97,6 +97,20 @@ Adoro várias frutas: banana, caju e morango.[^morango]
 [^morango]: Morango não é fruta.
 ```
 
+# Como inserir código Latex
+
+O código latex pode ser inserido ao longo do texto:
+
+```
+\begin{array}{c|c}
+  1 & 2 \\ 
+  \hline
+  3 & 4
+\end{array}
+ 
+Inclusive dentro do parágrafo, como podemos ver: \sqrt{81}.
+```
+
 # Referências
 
 As referências são utilizadas com código Latex.
