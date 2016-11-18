@@ -23,6 +23,8 @@ Segue exemplo de capítulos e seções reais:
 # Fundamentação teórica
 ```
 
+**Normas da ABNT**: Cada capítulo deve iniciar numa página impar. Por isso as vezes encontramos páginas em branco no PDF antes do capítulo.
+
 # Listas não ordenadas
 
 ```markdown
