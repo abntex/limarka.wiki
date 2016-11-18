@@ -40,6 +40,14 @@ O limarka utiliza as referências no formato bibtex, recomendamos a utilização
 
     sudo apt-get install jabref
 
+## Alias `lm`
+
+Você também pode criar uma *alias* para executar o limarka digitando apenas `lm` em vez de `limarka`. Para isso adicione a seguinte linha ao seu arquivo `.bashrc` ou `.bash_aliases` (recomendado se existir):
+
+    alias lm=limarka
+
+
+
 # Referências
 
 - https://www.ruby-lang.org/pt/documentation/installation/
