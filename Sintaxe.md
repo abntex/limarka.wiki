@@ -111,23 +111,6 @@ O código latex pode ser inserido ao longo do texto:
 Inclusive dentro do parágrafo, como podemos ver: \sqrt{81}.
 ```
 
-# Referências
-
-As referências são utilizadas com código Latex.
-
-Consulte:
-
-- [Rerefências](https://github.com/abntex/limarka/wiki/Refer%C3%AAncias)
-- Manual do abntex2cite (`texdoc abntex2cite`)
-
-# Citação direta
-
-```
-> Para realizar uma citação direta (que deve ter no mínimo três linhas), 
-basta iniciar a linha com o símbolo '>'. Este parágrafo seria apresentado
-com o espaçamento à esquerda.
-```
-
 # Limitações do Markdown para contemplar as Normas da ABNT
 
 As normas da ABNT exigem que as Figuras e Tabelas obrigatoriamente possuam legenda, fonte e sejam referenciadas o mais próximo possível.
@@ -248,14 +231,11 @@ Para referenciar essa figura no texto utilize: Figura \ref{fig:passaro}
 
 ```
 
-## Recomendações
-
-- Remova acentos e caracteres especiais dos nomes dos arquivos de imagens
+**Recomendações para as figuras**: Remova acentos e caracteres especiais dos nomes dos arquivos de imagens.
 
 Consulte:
 - Ajuda do subcomado `fig` (`limarka help fig`)
 - Manual do abntex, seção 6.4 Rótulos e legendas (`texdoc abntex`)
-
 
 # Tabelas
 
@@ -270,3 +250,21 @@ Consulte:
 - [Comando tab](https://github.com/abntex/limarka/wiki/Comandos#tab)
 - [wiki/LaTeX/Tables](https://en.wikibooks.org/wiki/LaTeX/Tables)
 - [Normas de apresentação tabular / IBGE](http://biblioteca.ibge.gov.br/index.php/biblioteca-catalogo?view=detalhes&id=223907) (utilizado pela ABNT)
+
+# Referências
+
+As referências são utilizadas com código Latex.
+
+Consulte:
+
+- [Rerefências](https://github.com/abntex/limarka/wiki/Refer%C3%AAncias)
+- Manual do abntex2cite (`texdoc abntex2cite`)
+
+# Citação direta
+
+```
+> Para realizar uma citação direta (que deve ter no mínimo três linhas), 
+basta iniciar a linha com o símbolo '>'. Este parágrafo seria apresentado
+com o espaçamento à esquerda.
+```
+
