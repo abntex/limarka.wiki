@@ -44,7 +44,7 @@ Aqui é o inicia um novo parágrafo.
 Formatação: *palavras em itálico*, **palavras em negrito**.
 ```
 
-**Normas da ABNT**: As normas foram elaboradas inclusive para aceitar trabalhos ditalografados, 
+**Normas da ABNT**: O negrito não é obrigatório. Se desejar pode utilizar apenas itálico para destacar as palavras.
 
 # Listas não ordenadas
 
