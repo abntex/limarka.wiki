@@ -1,7 +1,11 @@
 # Comandos
 
-- exec
-- fig
+- [exec: para compilar o trabalho](#exec)
+- [fig: para inserir figuras](#fig)
+- [ref add: para criar referencias](#ref-add)
+- [tab: para criar tabela](#tab)
+
+# exec
 
 # fig
 
