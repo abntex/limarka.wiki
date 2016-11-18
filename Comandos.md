@@ -22,7 +22,7 @@ Options:
   -f, [--fonte=FONTE]                    # Fonte da imagem.
                                          # Default: Autor.
   -r, [--rotulo=ROTULO]                  # Rótulo para ser utilizado na referenciação da figura, caso não especificado um será proposto.
-  -d, [--dimensoes=one two three]        # Dimensões percentuais para redimencionar a figura. Se mais de uma dimensão for especificada será apresentado um código para inclusão da imagem para cada dimensão. Útil quando deseja experimentar diversas dimensões para a Figura. Ex: 80 90 100
+  -d, [--dimensoes=one two three]        # Dimensões percentuais para redimensionar a figura. Se mais de uma dimensão for especificada será apresentado um código para inclusão da imagem para cada dimensão. Útil quando deseja experimentar diversas dimensões para a Figura. Ex: 80 90 100
                                          # Default: [100]
 
 Description:
