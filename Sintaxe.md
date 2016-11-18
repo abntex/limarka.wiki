@@ -23,7 +23,28 @@ Segue exemplo de capítulos e seções reais:
 # Fundamentação teórica
 ```
 
-**Normas da ABNT**: Cada capítulo deve iniciar numa página impar. Por isso as vezes encontramos páginas em branco no PDF antes do capítulo.
+**Normas da ABNT**: Cada capítulo deve iniciar numa página impar (feito automaticamente pelo abnTeX, que adiciona páginas em branco se necessário). 
+
+# Parágrafos
+
+Os parágrafos terminam quando encontram uma linha em branco.
+
+```
+Mesmo que eu digite um texto
+quebrado em várias linhas,
+mesmo assim,
+ele será apresentado como um único parágrafo.
+
+Aqui é o inicia um novo parágrafo.
+```
+
+# Formatação de itálico e negrito
+
+```
+Formatação: *palavras em itálico*, **palavras em negrito**.
+```
+
+**Normas da ABNT**: As normas foram elaboradas inclusive para aceitar trabalhos ditalografados, 
 
 # Listas não ordenadas
 
