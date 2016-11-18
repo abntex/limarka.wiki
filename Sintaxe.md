@@ -220,5 +220,6 @@ Invoce o comando `limarka tab` para criar um código inicial para uma tabela.
 Consulte:
 
 - Manual do abntex, seção 6.5 Tabelas em conformidade com padrões do IBGE (`texdoc abntex`)
+- [Comando tab](https://github.com/abntex/limarka/wiki/Comandos#tab)
 - [wiki/LaTeX/Tables](https://en.wikibooks.org/wiki/LaTeX/Tables)
 - [Normas de apresentação tabular / IBGE](http://biblioteca.ibge.gov.br/index.php/biblioteca-catalogo?view=detalhes&id=223907) (utilizado pela ABNT)
