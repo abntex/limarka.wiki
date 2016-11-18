@@ -212,7 +212,9 @@ Consulte:
 
 # Tabelas
 
-As imagens deverão ser **incluídas** e **referenciadas** com código Latex.
+As tabelas deverão ser **incluídas** e **referenciadas** com código Latex.
+
+Invoce o comando `limarka tab` para criar um código inicial para uma tabela.
 
 
 Consulte:
