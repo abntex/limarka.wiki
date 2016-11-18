@@ -84,5 +84,5 @@ Options:
   -n, [--nota=NOTA]        # Texto de nota adicional. (opcional)
 
 Description:
-  Esse comando imprime duas tabela para faciliar a criação de tabelas.
+  Esse comando imprime duas tabela para facilitar a criação de tabelas.
 ```
