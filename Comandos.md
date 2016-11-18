@@ -68,3 +68,21 @@ Para testar esse comando copie o texto a seguir e em seguida execute: `limarka r
 
 Se você exportou uma referência pelo Zotero em um arquivo, adicionar as referências executando: `limarka ref add < arquivo-exportado.bib`
 
+# tab
+
+```
+$ limarka help tab
+Usage:
+  limarka tab
+
+Options:
+  -l, [--legenda=LEGENDA]  # Legenda da tabela.
+                           # Default: Legenda da tabela.
+  -f, [--fonte=FONTE]      # Fonte da tabela.
+                           # Default: Autor.
+  -r, [--rotulo=ROTULO]    # Rótulo para ser utilizado na referenciação da tabela, caso não especificado um será proposto.
+  -n, [--nota=NOTA]        # Texto de nota adicional. (opcional)
+
+Description:
+  Esse comando imprime duas tabela para faciliar a criação de tabelas.
+```
