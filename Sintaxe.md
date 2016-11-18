@@ -87,6 +87,16 @@ b) Segundo item da lista;
 c) Terceiro item da lista.
 ```
 
+# Notas de rodapé
+
+Exemplo de nota de rodapé:
+
+```
+Adoro várias frutas: banana, caju e morango.[^morango]
+
+[^morango]: Morango não é fruta.
+```
+
 # Referências
 
 As referências são utilizadas com código Latex.
