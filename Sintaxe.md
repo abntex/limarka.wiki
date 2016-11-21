@@ -262,9 +262,14 @@ Consulte:
 
 # Citação direta
 
+As citações diretas sempre devem contem a página.
+
+```
+```
+
 ```
 > Para realizar uma citação direta (que deve ter no mínimo três linhas), 
 basta iniciar a linha com o símbolo '>'. Este parágrafo seria apresentado
-com o espaçamento à esquerda.
+com o espaçamento à esquerda \cite[p. 7]{chave_da_referencia}.
 ```
 
