@@ -31,3 +31,7 @@ As Normas da ABNT (NBR 10520:2002, item 6), determina que o sistema de citaçõe
 No arquivo `configuracao.pdf`, na seção "Sistema de Referências", existem duas opções de escolha: "Referências Alfabética" (com citação *Autor-Data*) ou "Referências Numérica"
 
 ![Configuração](imagens/sistema-de-referencias.png)
+
+Veja a diferença entre os dois abaixo:
+
+![](imagens/sistema-de-referencias-diferencas.png)
