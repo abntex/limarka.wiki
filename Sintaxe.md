@@ -299,3 +299,5 @@ Para utilização desses elementos é necessário *habilitar* sua utilização n
 
 
 ![](imagens/habilitando-apendices-e-anexos.svg)
+
+![](imagens/habilitando-apendices-e-anexos.png)
