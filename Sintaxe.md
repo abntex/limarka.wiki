@@ -300,4 +300,17 @@ Para utilização desses elementos é necessário *habilitar* sua utilização n
 
 ![](imagens/habilitando-apendices-e-anexos.svg)
 
-![](imagens/habilitando-apendices-e-anexos.png)
+## Inclusão de PDFs
+
+Um comando bastante útil nas seções de Anexos e Apêndices é o `includepdf`, que inclui um documento PDF.
+
+A documentação do [includepdf](http://texdoc.net/texmf-dist/doc/latex/pdfpages/pdfpages.pdf) pode ser acessada digitando `texdoc pdfpages`. Veja exemplos de comando:
+
+    Insere a primeira página do documento:
+    \includepdf{imagens/questionario_BRA_2006_Untrans_Portuguese.pdf}
+
+    Insere todas as páginas do documento:
+    \includepdf[pages=-]{imagens/questionario_BRA_2006_Untrans_Portuguese.pdf}
+
+    Insere todas as páginas do documento em ordem reversa:
+    \includepdf[pages=last-1]{imagens/questionario_BRA_2006_Untrans_Portuguese.pdf}
