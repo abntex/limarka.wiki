@@ -290,3 +290,12 @@ Para saber como incluir rótulo em seções consulte a **Seção** \ref{sec:exem
 
 Os rótulos de capítulos são similares, consulte o Capítulo \ref{cap:rotulos}
 ```
+
+# Anexos e Apêndices
+
+Os anexos e apêndices são digitados nos arquivos `anexos.md` e `apendices.md` respectivamente. A sintaxe de edição é semelhante ao do arquivo `trabalho-academico.md`. A diferença é que nesses arquivos os capítulos tornam-se Anexos ou Apêndices.
+
+Para utilização desses elementos é necessário *habilitar* sua utilização no arquivo `configuracao.pdf`.
+
+
+![](imagens/habilitando-apendices-e-anexos.svg)
