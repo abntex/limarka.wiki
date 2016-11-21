@@ -297,8 +297,7 @@ Os anexos e apêndices são digitados nos arquivos `anexos.md` e `apendices.md` 
 
 Para utilização desses elementos é necessário *habilitar* sua utilização no arquivo `configuracao.pdf`.
 
-
-![](imagens/habilitando-apendices-e-anexos.svg)
+![](imagens/habilitando-apendices-e-anexos.png)
 
 ## Inclusão de PDFs
 
