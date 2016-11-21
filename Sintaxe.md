@@ -273,3 +273,20 @@ basta iniciar a linha com o símbolo '>'. Este parágrafo seria apresentado
 com o espaçamento à esquerda \cite[p. 7]{chave_da_referencia}.
 ```
 
+# Referenciando capítulos ou seções no limarka
+
+As referências são realizadas através de rótulos, similar as Figuras e Tabelas. Os nomes dos rótulos são elaborados com prefixos para lembrar que tipo de rótulo estamos nos referindo. Então `fig:passaro` é um rótulo para uma figura (prefixo `fig:`). Os prefixos para capítulos e seção costumam ser `cap` e `sec`, mas são apenas sugestões.
+
+Outro aspecto relevante é a sintaxe para DEFINIR rótulos em capítulos e seções. Basta adicionar `{#cap:nome-do-rotulo}` ou `{#sec:nome-do-rotulo}` após seus títulos.
+
+```markdown
+# Referenciando capítulos ou seções no limarka {#cap:rotulos}
+
+(...)
+
+## Exemplo de seção com rótulo {#sec:exemplo-de-rotulo}
+
+Para saber como incluir rótulo em seções consulte a **Seção** \ref{sec:exemplo-de-rotulo}
+
+Os rótulos de capítulos são similares, consulte o Capítulo \ref{cap:rotulos}
+```
