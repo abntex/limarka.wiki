@@ -22,7 +22,7 @@ cd trabalho-academico-modelo-master
 
 Inspecione o arquivo [trabalho_academico.md](https://github.com/edusantana/trabalho-academico-modelo/blob/master/trabalho-academico.md) com seu editor de texto preferido:
 
-    gedit trabalho_academico.md&
+    gedit trabalho-academico.md&
 
 ## Alterando os dados de configuração
 
