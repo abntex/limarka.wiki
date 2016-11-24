@@ -29,3 +29,5 @@ Possibilita adicionar a execução do limarka através do menu.
 cd "$GEDIT_CURRENT_DOCUMENT_DIR"
 limarka
 ```
+
+- Configurando uma tecla de atalho como `CTRL+ALT+I` possibilita invocar a compilação do limarka sem abrir um terminal.
