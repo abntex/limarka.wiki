@@ -1,6 +1,6 @@
 # Passos rápidos para utilização
 
-- Verifique exemplos de PDFs gerado pelo limarka: [modelo inicial](https://github.com/edusantana/trabalho-academico-modelo/releases/download/v0.1.2/xxx-Monografia-projeto.pdf)
+- Verifique exemplos de PDFs gerado pelo limarka: [modelo inicial](https://github.com/abntex/trabalho-academico-limarka/releases/download/v0.1.2/xxx-Monografia-projeto.pdf)
 
 ## Instalação
 
@@ -14,13 +14,13 @@
 Um [esqueleto](https://github.com/abntex/limarka/wiki/Esqueleto) (*modelo* contendo os arquivos básicos para iniciar um trabalho) pode ser baixado executando:
 
 ```bash
-wget https://github.com/edusantana/trabalho-academico-modelo/archive/master.zip -O master.zip; unzip master.zip; rm master.zip
-cd trabalho-academico-modelo-master
+wget https://github.com/abntex/trabalho-academico-limarka/archive/master.zip -O master.zip; unzip master.zip; rm master.zip
+cd trabalho-academico-limarka-master
 ```
 
 ## Verificando o conteúdo do trabalho
 
-Inspecione o arquivo [trabalho_academico.md](https://github.com/edusantana/trabalho-academico-modelo/blob/master/trabalho-academico.md) com seu editor de texto preferido:
+Inspecione o arquivo [trabalho_academico.md](https://github.com/abntex/trabalho-academico-limarka/blob/master/trabalho-academico.md) com seu editor de texto preferido:
 
     gedit trabalho-academico.md&
 
