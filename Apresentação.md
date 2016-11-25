@@ -48,7 +48,9 @@ desenvolvido em uma infraestrutura de computação distribuída;
 eventos.
 ```
 
-- Veja o resultado do PDF gerado com esse conteúdo: [Arquivo PDF]()
+![](imagens/apresentacao-trabalho-academico-no-gedit.png)
+
+- Veja o resultado do PDF gerado com esse conteúdo: [xxx-Monografia-projeto.pdf](assets/apresentacao/xxx-Monografia-projeto.pdf)
 
 # Um pouco sobre a sintaxe do Markdown
 
