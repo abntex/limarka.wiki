@@ -48,7 +48,7 @@ desenvolvido em uma infraestrutura de computação distribuída;
 eventos.
 ```
 
-A imagem a seguir mostra o texto do editor de texto [gedit](https://github.com/abntex/limarka/wiki/Editores#gedit). Na parte inferior foram digitados dois comandos: o primeiro para gerar o pdf, e o segundo para abrir o pdf gerado.
+A imagem a seguir mostra o texto do editor de texto [gedit](https://github.com/abntex/limarka/wiki/Editores#gedit). Na parte inferior (*terminal*) foram executados dois comandos: o primeiro para gerar o pdf, e o segundo para abrir o pdf gerado.
 
 ![](imagens/apresentacao-trabalho-academico-no-gedit.png)
 
