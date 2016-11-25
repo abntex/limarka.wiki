@@ -62,7 +62,7 @@ Características do PDF gerado:
 
 ## Atualizando dados da capa e folha de rosto
 
-As informações como *Nome do Autor, Orientador, Título do trabalho* etc., não são digitas no texto. Elas são fornecidas através da edição do arquivo `configuracao.pdf`. Esse arquivo contém um Formulário, que o usuário preencher com as informações corretas.
+As informações como *Nome do Autor, Orientador, Título do trabalho* etc., não são digitas no texto. Elas são fornecidas através da edição do arquivo `configuracao.pdf`. Esse arquivo contém um Formulário, que o usuário deve preencher com as informações corretas.
 
 A imagem a seguir mostra a edição do arquivo `configuracao.pdf`:
 
