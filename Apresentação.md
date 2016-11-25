@@ -54,12 +54,26 @@ A imagem a seguir mostra o texto do editor de texto [gedit](https://github.com/a
 
 - Veja o resultado do PDF gerado com esse conteúdo: [xxx-Monografia-projeto.pdf](assets/apresentacao/xxx-Monografia-projeto.pdf)
 
-# Um pouco sobre a sintaxe do Markdown
+Características do PDF gerado:
+
+- Sumário criado automaticamente
+- Capítulos, títulos, espaçamento e paginação formatados segundos as normas da ABNT
+- A capa e folha de rosto estão com dados padrões que necessitam atualização
+
+# Atualizando dados da capa e folha de rosto
+
+As informações como o Nome do Autor, Orientador, Título do trabalho etc., não são digitas no texto. Elas são fornecidas através da edição do arquivo `configuracao.pdf`. Esse arquivo contém um Formulário, que o usuário preencher com as informações corretas.
+
+A imagem a seguir mostra a edição do arquivo `configuracao.pdf`:
+
+![](imagens/apresentacao-editando-configuracao-pdf.png)
+
+- Veja o resultado do PDF gerado após edição da configuração: [xxx-Dissertacao-projeto.pdf](assets/apresentacao/xxx-Monografia-projeto.pdf)
+
+Características do PDF gerado:
+
+- A capa e folha de rosto estão atualizadas com os dados fornecidos através do formulário
+
 
 # Público alvo da ferramenta
-
-# O que é uma linguagem de marcação simples e como ela funciona no limarka?
-
-Uma linguagem de marcação simples apresenta uma sintaxe de marcação fácil de ser memorizada e escrita pelos usuários. Por exemplo, o *WhatsApp* recentemente realizou uma atualização que permitiu os usuários [digitar textos em Negrito, Itálico ou Riscado](https://www.whatsapp.com/faq/en/general/26000002). Basta que o usuário digite uma palavra entre asteriscos, underlines ou tios (`*palavra*, _palavra_, ~palavra~`) para que uma das formatações seja acionada.
-
 
