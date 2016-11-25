@@ -236,6 +236,7 @@ Para referenciar essa figura no texto utilize: Figura \ref{fig:passaro}
 Consulte:
 - Ajuda do subcomado `fig` (`limarka help fig`)
 - Manual do abntex, seção 6.4 Rótulos e legendas (`texdoc abntex`)
+- [figtab.pdf](http://web.mit.edu/molly/Public/rsi2006/figtab.pdf)
 
 # Tabelas
 
@@ -250,6 +251,7 @@ Consulte:
 - [Comando tab](https://github.com/abntex/limarka/wiki/Comandos#tab)
 - [wiki/LaTeX/Tables](https://en.wikibooks.org/wiki/LaTeX/Tables)
 - [Normas de apresentação tabular / IBGE](http://biblioteca.ibge.gov.br/index.php/biblioteca-catalogo?view=detalhes&id=223907) (utilizado pela ABNT)
+- [figtab.pdf](http://web.mit.edu/molly/Public/rsi2006/figtab.pdf)
 
 # Referências
 
