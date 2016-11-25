@@ -60,7 +60,7 @@ Características do PDF gerado:
 - Capítulos, títulos, espaçamento e paginação formatados segundos as normas da ABNT
 - A capa e folha de rosto estão com dados padrões que necessitam atualização
 
-# Atualizando dados da capa e folha de rosto
+## Atualizando dados da capa e folha de rosto
 
 As informações como *Nome do Autor, Orientador, Título do trabalho* etc., não são digitas no texto. Elas são fornecidas através da edição do arquivo `configuracao.pdf`. Esse arquivo contém um Formulário, que o usuário preencher com as informações corretas.
 
@@ -75,7 +75,7 @@ Características do PDF gerado:
 - A capa e folha de rosto estão atualizadas com os dados fornecidos através do formulário
 - O nome do arquivo mudou para representar um projeto de dissertação (alterado na configuração também)
 
-# Citações e referências
+## Citações e referências
 
 A ferramenta também possibilita facilidades para realizar citações e elabora a seção de Referências automaticamente, formatadas segundo as normas da ABNT.
 
@@ -84,11 +84,11 @@ A ferramenta também possibilita facilidades para realizar citações e elabora 
 - Informações sobre como utilizar a ferramenta podem ser acessadas no [wiki do projeto](https://github.com/abntex/limarka/wiki).
 - [Vários vídeos foram criados para ensinar sua utilização](https://www.youtube.com/playlist?list=PLTnAY6TvPRKK6OgGYy3UA0oFdfCfRZesY).
 
-# Sobre a ferramenta
+## Sobre a ferramenta
 
 - Ela é de código livre, pode ser baixada e utilizada gratuitamente.
 - Atualmente ela funciona apenas no linux.
 
-# Público alvo da ferramenta
+## Público alvo da ferramenta
 
 O público alvo da ferramenta são alunos dos cursos de tecnologia (que já utilizam o linux), e que estão necessitando escrever um trabalho de conclusão de curso.
