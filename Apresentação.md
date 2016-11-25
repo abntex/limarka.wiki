@@ -2,7 +2,7 @@
 
 O [limarka](https://github.com/abntex/limarka/wiki/_new) é uma ferramenta de comando de linha (*sem interface gráfica*) que gera PDFs em conformidade com as Normas da ABNT a partir de trabalhos acadêmicos escritos em arquivos somente texto, utilizando sintaxe de uma linguagem de marcação simples (Markdown).
 
-Para apresentar a utilização do limarka, imagine um trabalho acadêmico inicialmente com o seguinte conteúdo:
+Para apresentar a utilização do limarka, imagine um trecho de trabalho acadêmico com as seções: "Introdução, Objetivos gerais e específicos". Para realizar isso no limarka, poderíamos ter o seguinte conteúdo escrito em Markdown:
 
 ```
 # Introdução
@@ -10,7 +10,7 @@ Para apresentar a utilização do limarka, imagine um trabalho acadêmico inicia
 Historicamente, quando as organizações demandavam maior capacidade de 
 armazenamento de dados ou de poder de processamento para seus sistemas 
 havia duas opções a seguir: adquirir mais *hardware* ou tornar a operação 
-de tecnologia da informação (TI) mais eficiente (...). A mbas as opções 
+de tecnologia da informação (TI) mais eficiente (...). Ambas as opções 
 implicavam em aumentos significativos do s custos de aquisição, implantação, 
 operação e manutenção do *hardware* e de sua infraestrutura de rede.
 
@@ -28,7 +28,6 @@ Computação em Nuvem para execução de testes automáticos de *software*,
 esse trabalho procura desenvolver um *framework* para automatizar o 
 processo de distribuição, controle de execução, coleta e apresentação 
 dos resultados da execução de testes de unidade de *software*.
-
 
 ### Objetivos Específicos
 
@@ -49,7 +48,11 @@ desenvolvido em uma infraestrutura de computação distribuída;
 eventos.
 ```
 
-A sintaxe para criação de Capítulo é `# título do capítulo`, e para uma seção é `## título da seção`.
+- Veja o resultado do PDF gerado com esse conteúdo: [Arquivo PDF]()
+
+# Um pouco sobre a sintaxe do Markdown
+
+# Público alvo da ferramenta
 
 # O que é uma linguagem de marcação simples e como ela funciona no limarka?
 
