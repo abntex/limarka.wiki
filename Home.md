@@ -10,6 +10,8 @@
     sudo apt-get install ruby-full texlive-full pandoc pdftk poppler-utils xclip jabref
     sudo gem install limarka
 
+# Utilização
+
 ## Baixando um esqueleto
 
 Um [esqueleto](https://github.com/abntex/limarka/wiki/Esqueleto) (*modelo* contendo os arquivos básicos para iniciar um trabalho) pode ser baixado executando:
