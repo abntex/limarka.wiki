@@ -48,6 +48,8 @@ desenvolvido em uma infraestrutura de computação distribuída;
 eventos.
 ```
 
+A imagem a seguir mostra o texto do editor de texto gedit. Na parte inferir foram digitados dois comandos: o primeiro para gerar o pdf, e o segundo para abrir o pdf gerado.
+
 ![](imagens/apresentacao-trabalho-academico-no-gedit.png)
 
 - Veja o resultado do PDF gerado com esse conteúdo: [xxx-Monografia-projeto.pdf](assets/apresentacao/xxx-Monografia-projeto.pdf)
