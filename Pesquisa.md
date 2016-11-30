@@ -28,7 +28,7 @@ A ferramenta foi inserida na comunidade dos desenvolvedores do [abnTeX](http://w
 
 # Como contribuir com a pesquisa
 
-A ferramenta foi desenvolvida e agora a pesquisa está na etapa de investigar a utilização do usuários, caso deseje participar da pesquisa, basta preencher este formulário que entrarei em contato.
+A ferramenta foi desenvolvida e agora a pesquisa está na etapa de investigar a utilização do usuários, caso deseje participar da pesquisa, basta preencher [este formulário](https://docs.google.com/forms/d/e/1FAIpQLSeNjcfJx0HQuR1p4d7moeJSL0gg25dGw0gepIBtyf6XdV9Zxw/viewform) que entrarei em contato.
 
 O autor da ferramenta agradece aos usuários que desejarem participar da pesquisa e espera que seja útil a todos que a utilizarem.
 
