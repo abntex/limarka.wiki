@@ -7,7 +7,7 @@ Os objetivos dessa pesquisa são:
 
 # Público alvo da ferramenta
 
-*O público alvo da ferramenta são alunos de cursos de Computação, que necessitarão produzir um trabalho de conclusão de curso (monografia, dissertação ou tese).
+*O público alvo da ferramenta são alunos de cursos de Computação*, que necessitarão produzir um trabalho de conclusão de curso (monografia, dissertação ou tese).
 
 ## Quem pode utilizar a ferramenta
 
