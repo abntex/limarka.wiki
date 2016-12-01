@@ -318,4 +318,5 @@ A documentação do [includepdf](http://texdoc.net/texmf-dist/doc/latex/pdfpages
 
 # Inclusão de código fonte
 
+- [abntex HowToFormatarCodigoFonte](https://github.com/abntex/abntex2/wiki/HowToFormatarCodigoFonte)
 - [listings.pdf](http://linorg.usp.br/CTAN/macros/latex/contrib/listings/listings.pdf)
