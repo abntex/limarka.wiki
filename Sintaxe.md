@@ -315,3 +315,7 @@ A documentação do [includepdf](http://texdoc.net/texmf-dist/doc/latex/pdfpages
 
     Insere todas as páginas do documento em ordem reversa:
     \includepdf[pages=last-1]{imagens/questionario_BRA_2006_Untrans_Portuguese.pdf}
+
+# Inclusão de código fonte
+
+- [listings.pdf](http://linorg.usp.br/CTAN/macros/latex/contrib/listings/listings.pdf)
