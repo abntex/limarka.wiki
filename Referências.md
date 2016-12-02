@@ -61,3 +61,8 @@ No arquivo `configuracao.pdf`, na seção "Sistema de Referências", existem dua
 Veja a diferença entre os dois abaixo, na esquerda temos a citação Autor-Data e Referência ordem alfabética, à direita a citação numérica, com as referências numérica na ordem de chamada.
 
 ![](imagens/sistema-de-referencias-diferencas.png)
+
+# Manuais do abnTeX2
+
+- `texdoc abntex2cite-alf` [manual abntex2cite-alf.pdf](http://linorg.usp.br/CTAN/macros/latex/contrib/abntex2/doc/abntex2cite-alf.pdf)
+- `texdoc abntex2cite` [manual abntex2cite-alf.pdf](http://linorg.usp.br/CTAN/macros/latex/contrib/abntex2/doc/abntex2cite.pdf)
