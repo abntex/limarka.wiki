@@ -65,4 +65,4 @@ Veja a diferença entre os dois abaixo, na esquerda temos a citação Autor-Data
 # Manuais do abnTeX2
 
 - `texdoc abntex2cite-alf` [manual abntex2cite-alf.pdf](http://linorg.usp.br/CTAN/macros/latex/contrib/abntex2/doc/abntex2cite-alf.pdf)
-- `texdoc abntex2cite` [manual abntex2cite-alf.pdf](http://linorg.usp.br/CTAN/macros/latex/contrib/abntex2/doc/abntex2cite.pdf)
+- `texdoc abntex2cite` [manual abntex2cite.pdf](http://linorg.usp.br/CTAN/macros/latex/contrib/abntex2/doc/abntex2cite.pdf)
