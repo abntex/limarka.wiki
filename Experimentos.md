@@ -7,7 +7,12 @@
 
 # Experimento 1: Elaboração de PROPOSTA de trabalho de conclusão de curso FICTÍCIA
 
-**Descrição**: Esse experimento é o qual requer o menor envolvimento do participante, ideal para quem deseja contribuir com a pesquisa mas possui pouco tempo e não está envolvido com o trabalho de conclusão de curso ou outros tipos de trabalhos reais ([experimento 4](#experimento-4-elabora%C3%A7%C3%A3o-de-relat%C3%B3rio-ou-outro-tipo-de-trabalho-real)). Será solicitado ao usuário experimentar a ferramenta utilizando seus recursos sem a preocupação de produzir um documento com texto consistente.
+**Descrição**: Esse experimento é o qual requer o menor envolvimento do participante, ideal para quem deseja contribuir com a pesquisa mas possui pouco tempo e não está envolvido com um trabalho de conclusão de curso ou outros trabalhos reais ([experimento 4](#experimento-4-elabora%C3%A7%C3%A3o-de-relat%C3%B3rio-ou-outro-tipo-de-trabalho-real)). Será solicitado ao usuário experimentar a ferramenta utilizando seus recursos sem a preocupação de produzir um documento com texto consistente.
+
+## Roteiro do experimento
+
+Esse experimento **é pouco estruturado intencionalmente**, deixando para o usuário concretizar as ações.
+
 
 ## Importância para a pesquisa
 
