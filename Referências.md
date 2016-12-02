@@ -24,6 +24,28 @@ Uma vez compreendido que referenciamos trabalhos, os detalhes sobre COMO localiz
 
 As Normas da ABNT (NBR 10520:2002, item 6), determina que o sistema de citações/referências podem ser de DUAS formas: **Autor-Data** ou **Numérico**. Essa escolha também determina como a seção de referências será organizada (por ordem alfabética ou ordem de citação).
 
+Para auxiliá-lo na escola do método, recomendamos a leitura do [Capítulo 3 da documentação do abntex2cite-alf](http://linorg.usp.br/CTAN/macros/latex/contrib/abntex2/doc/abntex2cite-alf.pdf):
+
+> **Prefira o sistema numérico, se possível**
+> Se você está usando LaTeX, assumimos que está usando um computador. Nesse
+caso, a citação no esquema autor-data é uma coisa tão arcaica e desnecessária
+quanto uma régua-de-cálculo. A leitura de um texto com chamadas no sistema
+autor-data é desajeitada, especialmente quando muitas referências são chamadas
+de uma só vez. Você não tem absolutamente nenhum motivo para usar o sistema
+autor-data já que a ABNT ``autorizou'' o uso do sistema citação numérico
+por um cochilo qualquer.
+> Por outro lado, há aqueles que se dão ao trabalho de te dar trabalho, de seguir
+regras esdrúxulas na hora de escrever teses. Estes podem estar exigindo que você
+use o arcaico sistema autor-data. Também pode acontecer que os examinadores da
+banca, seja por que não leram a sua tese ou porque não entenderam nada
+realmente (ou ambos), acabem se enroscando em picuinhas.
+> Aí mandam você colocar todas as suas referências numéricas em formato
+autor-data. Comentamos isso porque tudo isso já aconteceu e continua acontecendo 
+com outras pessoas. Portanto, *esteja preparado*. 
+>Antes de começar a escrever recomendamos verificar quais são as regras *de
+fato* da sua universidade ou instituição.
+
+
 **OBS**: O sistema Autor-Data é tão mais utilizado, que algumas pessoas não sabem que o sistema numérico existe!
 
 ## Escolhendo o sistema de referências
