@@ -20,11 +20,11 @@ O Limarka possui as seguintes dependências:
 
 Para instalar as dependências do limarka com o texlive completo (recomendado) execute:
 
-    sudo apt-get install ruby-full texlive-full pandoc pdftk poppler-utils xclip
+    sudo apt-get install ruby-full pandoc pdftk poppler-utils xclip texlive-full
 
 Para instalar as dependências do limarka com o texlive essencial execute:
 
-    sudo apt-get install ruby-full texlive texlive-publishers texlive-lang-portuguese texlive-latex-extra texlive-fonts-recommended texlive-xetex latexmk pandoc pdftk poppler-utils xclip
+    sudo apt-get install ruby-full pandoc pdftk poppler-utils xclip texlive texlive-publishers texlive-lang-portuguese texlive-latex-extra texlive-fonts-recommended texlive-xetex latexmk
 
 # Instalação do limarka
 
@@ -39,6 +39,12 @@ O limarka é distribuído através de rubygem, para instalação execute:
 O limarka utiliza as referências no formato bibtex, recomendamos a utilização do [JabRef](https://help.ubuntu.com/community/JabRef) para editá-las:
 
     sudo apt-get install jabref
+
+## Ferramenta utilizada no experimento para gravação da tela
+
+Caso deseje participar do experimento, instale também uma ferramenta para captura da tela do computador:
+
+    sudo apt-get install recordmydesktop
 
 ## Alias `lm`
 
