@@ -42,7 +42,7 @@ O limarka utiliza as referências no formato bibtex, recomendamos a utilização
 
 ## Ferramenta utilizada no experimento para gravação da tela
 
-Caso deseje participar do experimento, instale também uma ferramenta para captura da tela do computador:
+Caso deseje participar [do experimento](https://github.com/abntex/limarka/wiki/Experimentos), instale também uma ferramenta para captura da tela do computador:
 
     sudo apt-get install recordmydesktop
 
