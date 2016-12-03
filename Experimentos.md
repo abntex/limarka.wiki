@@ -6,7 +6,7 @@ A pesquisa utiliza dois instrumentos para coletar as impressões dos usuários s
 
 O fluxo de atividades para realização do experimento é apresentado a seguir:
 
-![Fluxo de atividades para realização do experimento](imagens/limarka-experimento-fluxo.png){width=90%}
+![Fluxo de atividades para realização do experimento](imagens/limarka-experimento-fluxo.png)
 
 O experimento consiste em **elaborar uma proposta de trabalho de conclusão de curso REAL ou FICTÍCIA**, utilizando critérios mínimos de utilização da ferramenta descritos a seguir adiante. 
 
