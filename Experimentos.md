@@ -42,7 +42,7 @@ Todos os elementos presentes no trabalho devem estarem em conformidade com as No
 1. Inicie a gravação
 2. Realize o experimento (lembre-se de falar o que está pensando durante a gravação)
 3. Submeta a gravação para o youtube ou serviço on-line
-4. [Preencha o formulário](https://docs.google.com/forms/d/e/1FAIpQLSeNjcfJx0HQuR1p4d7moeJSL0gg25dGw0gepIBtyf6XdV9Zxw/viewform)
+4. [Preencha o formulário](https://goo.gl/forms/e2SPTDEOFGZT1YwB2)
 5. Aguarde contato do pesquisador
 
 ## Gravação do experimento
