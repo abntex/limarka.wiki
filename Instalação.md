@@ -20,7 +20,7 @@ O Limarka possui as seguintes dependências:
 
 **OBS**: A instalação do texlive (completo ou essencial) costuma demorar vários minutos, ou até horas, dependendo da sua conexão com a internet.
 
-Para instalar as dependências do limarka com o texlive completo (recomendado) execute:
+Para instalar as dependências do limarka com o texlive completo (recomendado) execute no terminal:
 
     sudo apt-get install ruby-full pandoc pdftk poppler-utils xclip texlive-full
 
