@@ -2,6 +2,8 @@
 
 O método de instalação a seguir foi testado em [uma máquina virtual com o Ubuntu 16.04 Xenial (Final Version), 64 bits](http://www.osboxes.org/ubuntu/).
 
+- Existe um vídeo apresentado a instalação
+
 ## Instalação das dependências
 
 O Limarka possui as seguintes dependências:
@@ -46,11 +48,25 @@ Caso deseje participar [do experimento](https://github.com/abntex/limarka/wiki/E
 
     sudo apt-get install recordmydesktop
 
-## Alias `lm`
 
-Você também pode criar uma *alias* para executar o limarka digitando apenas `lm` em vez de `limarka`. Para isso adicione a seguinte linha ao seu arquivo `.bashrc` ou `.bash_aliases` (recomendado se existir):
 
-    alias lm=limarka
+# OSX
+
+Acredito que a ferramenta seja fácil de executar no OSX. Agradeço se alguém testar e atualizar essas instruções com os passos para instalação nesse sistema.
+
+# Windows
+
+A ferramenta não foi ela elabora para execução no Windows. Para esses usuários recomendo a instalação de uma máquina virtual.
+
+Sugestões:
+
+* Assistir o vídeo em velocidade avançada
+* Este [vídeo demonstra a instalação do virtualbox](https://youtu.be/N15tJmGGBZk), seguir as instruções apenas até 2:07.
+* Em seguida, em vez de criar uma máquina virtual do zero instalando um sistema do início, [recomendo baixar uma máquina com a instalação já efetuada](http://www.osboxes.org/ubuntu):
+    * [Ubuntu 16.04 Xenial (Final Version) - VirtualBox (VDI) 32bit Size: 1.0GB](https://drive.google.com/file/d/0B_HAFnYs6Ur-cWV4WWdTMkIzWDA/view?usp=sharing)
+    * [Ubuntu 16.04 Xenial (Final Version)- VirtualBox (VDI) 64bit Size: 1.0GB](https://drive.google.com/file/d/0B_HAFnYs6Ur-UDQyU0ZtbHlUblU/view?usp=sharing)
+    * O login e a senha são apresentadas [no mesmo site](http://www.osboxes.org/ubuntu).
+* Depois de baixado a máquina virtual, abra ela com o Virtual Box. Depois siga as instruções de instalação no linux normalmente.
 
 
 
