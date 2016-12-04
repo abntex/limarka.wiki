@@ -16,7 +16,7 @@ Os editores recomendados são todos aqueles que aceitam a sintaxe de Markdown.
 
 ## Plug-in Ferramentas externas
 
-Possibilita adicionar a execução do limarka através do menu.
+Possibilita adicionar a execução do limarka através do menu ou tecla de atalho:
 
 - Habilte o plugin *Ferramentas externas*. (*Editar/Preferências/Plugins*)
 - *Ferramentas/Manage external tools*, adicione o comando conforme a imagem a seguir:
@@ -30,4 +30,4 @@ cd "$GEDIT_CURRENT_DOCUMENT_DIR"
 limarka
 ```
 
-- Configurando uma tecla de atalho como `CTRL+ALT+I` possibilita invocar a compilação do limarka sem abrir um terminal.
+- Configurando uma tecla de atalho como `CTRL+ALT+I` possibilita invocar a compilação do limarka sem abrir um terminal. A combinação das teclas irá funcionar em qualquer arquivo aberto dentro do diretório do projeto.
