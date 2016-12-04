@@ -1,7 +1,7 @@
 # Passos rápidos para utilização
 
 - Verifique exemplos de PDFs gerado pelo limarka: [modelo inicial](https://github.com/abntex/trabalho-academico-limarka/releases/download/v0.2.0/xxx-Monografia-projeto.pdf)
-- [Vídeos demonstrativos](https://www.youtube.com/playlist?list=PLTnAY6TvPRKK6OgGYy3UA0oFdfCfRZesY)
+- [Vídeos demonstrativos](https://www.youtube.com/playlist?list=PLTnAY6TvPRKK6OgGYy3UA0oFdfCfRZesY) - **recomendo assistir em velocidade rápida (vá em configurações do vídeo e altere a velocidade)**
 
 ## Instalação
 
@@ -23,7 +23,7 @@ cd trabalho-academico-limarka-master
 
 ## Verificando o conteúdo do trabalho
 
-Inspecione o arquivo [trabalho_academico.md](https://github.com/abntex/trabalho-academico-limarka/blob/master/trabalho-academico.md) com seu editor de texto preferido:
+Inspecione o arquivo [trabalho_academico.md](https://github.com/abntex/trabalho-academico-limarka/blob/master/trabalho-academico.md) com seu [editor de texto preferido](https://github.com/abntex/limarka/wiki/Editores):
 
     gedit trabalho-academico.md&
 
@@ -33,12 +33,21 @@ Abra o arquivo `configuracao.pdf`, altere os dados da capa (*Instituição, Auto
 
 ## Gerando o PDF do trabalho (compilação)
 
+Veja a ajuda do comando:
+
     limarka help exec
+
+Execute o comando:
+
     limarka exec
 
 ## Abrindo o PDF
 
+O comando `xdg-open` no Ubuntu abre o arquivo com o aplicativo associado ao seu tipo:
+
     xdg-open x*.pdf
+
+Você também pode abrir no gerenciador de arquivos.
 
 # Como o limarka funciona
 
