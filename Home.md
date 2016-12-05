@@ -110,7 +110,7 @@ Para mais detalhes consulte:
 
 ## Referências bibtex
 
-O limarka utiliza um arquivo bibtex (`referencias.bib`) para gerenciar as referências. Você pode utilizar o JabRef para gerencias as referências:
+O limarka utiliza um arquivo bibtex (`referencias.bib`) para gerenciar as referências. Você pode utilizar o [JabRef](https://github.com/abntex/abntex2/wiki/JabRef) para gerencias as referências:
 
     jabref referencias.bib&
 
