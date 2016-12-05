@@ -8,7 +8,7 @@ O fluxo de atividades para realização do experimento é apresentado a seguir:
 
 ![Fluxo de atividades para realização do experimento](imagens/limarka-experimento-fluxo.png)
 
-O experimento consiste em **elaborar uma proposta de trabalho de conclusão de curso REAL ou FICTÍCIA**, utilizando critérios mínimos de utilização da ferramenta descritos a seguir adiante. 
+O experimento consiste em **elaborar uma proposta de trabalho de conclusão de curso REAL ou FICTÍCIA**, utilizando critérios mínimos de utilização da ferramenta descritos a seguir. 
 
 **OBS**: Se você já escreveu sua proposta de trabalho, você pode transcrevê-la para experimentar o limarka.
 
