@@ -59,10 +59,13 @@ O limarka é uma ferramenta de comandos de linha **com subcomandos**. A ajuda é
 $ limarka help
 Commands:
   limarka configuracao help  # Exporta e atualiza configurações
+  limarka cronograma         # Imprime código para facilitar elaboração de Cronograma
   limarka exec               # Executa o sistema para geração do documento latex e compilação
   limarka fig ARQUIVO        # Imprime códigos para inclusão de imagens em conformidade com ABNT (em LaTeX)
   limarka help [COMMAND]     # Describe available commands or one specific command
   limarka importa ARQUIVO    # Cria um arquivo trabalho-academico.md com o conteúdo convertido de ARQUIVO
+  limarka ref                # Adiciona ou referencia bibliografia
+  limarka tab                # Imprime códigos para inclusão de tabelas em conformidade com ABNT (em LaTeX)
 ```
 
 Para acessar a ajuda de um subcomando, invoque `help <subcomando>`. Veja um exemplo para acessar a ajuda do subcomando `importa`:
