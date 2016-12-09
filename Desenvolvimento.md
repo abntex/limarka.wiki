@@ -22,8 +22,6 @@ bin/test
 
 O limarka é uma ferramenta de comandos de linha (sem interface gráfica), os comandos são especificados no arquivo [cli.rb](https://github.com/abntex/limarka/blob/master/lib/limarka/cli.rb). Eles foram especificados utilizando o gem [thor](https://github.com/erikhuda/thor), [veja sua documentação](https://github.com/erikhuda/thor/wiki).
 
-*As informações a seguir estão desatualizadas*!
-
 ## Comando exec
 
 O principal comando do limarka é o `exec`, que foi implementado através das classes [Trabalho](https://github.com/abntex/limarka/blob/master/lib/limarka/trabalho.rb) e [Conversor](https://github.com/abntex/limarka/blob/master/lib/limarka/conversor.rb).
