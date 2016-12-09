@@ -7,7 +7,7 @@ As dependências de desenvolvimento são:
 
 ```bash
 sudo gem install bundler
-bundler
+bin/setup
 ```
 
 # Detalhes de implementação
