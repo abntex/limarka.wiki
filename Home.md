@@ -123,7 +123,7 @@ Para mais detalhes consulte:
 
 # Performance
 
-O tempo de execução é altamente influenciado pelo processo de compilação do Latex. Aos executar um proposta genérica, sem invocar a compilação em PDF o processo demorou aproximadamente 2,5 segundos:
+O tempo de execução é altamente influenciado pelo processo de compilação do Latex. Ao executar sobre um proposta genérica, sem invocar a compilação em PDF o processo demorou aproximadamente 2,5 segundos:
 
     $ rm xxx*
     $ time limarka --no-compila-tex
