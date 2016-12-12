@@ -65,7 +65,7 @@ Segue alguns dicas para quem desejar testar:
 
 # Windows
 
-A ferramenta não foi ela elabora para execução no Windows. Para esses usuários recomendo a instalação de uma máquina virtual.
+Atualmente o limarka **não é compatível com o Windows**. Os usuários do Windows poderão utilizar uma máquina virtual com um Linux.
 
 Sugestões:
 
