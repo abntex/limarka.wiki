@@ -1,6 +1,6 @@
-* [Linux](#Linux)
-* [OS X](#OSX)
-* [Windows](#Windows)
+* [Linux](#linux)
+* [OS X](#osx)
+* [Windows](#windows)
 
 # Linux
 
