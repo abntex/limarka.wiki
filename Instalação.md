@@ -60,9 +60,13 @@ Acredito que a ferramenta seja fácil de executar no OSX. Agradeço se alguém t
 
 Segue alguns dicas para quem desejar testar:
 
-- [Instalação do abnTeX2 no MAC](https://github.com/abntex/abntex2/wiki/InstalacaoMac)
-- [Instalar o Homebrew](http://brew.sh/index_pt-br.html)
+- [Baixar e instalar o Homebrew](http://brew.sh/index_pt-br.html)
+- [Baixar e instalar o Mactex](https://tug.org/mactex/mactex-download.html) - o abnTeX2 [já vem incluso nele](https://github.com/abntex/abntex2/wiki/InstalacaoMac).
 - [Baixar e instalar o pdftk para o Mac](https://www.pdflabs.com/tools/pdftk-server/) ([link direto](https://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/pdftk_server-2.02-mac_osx-10.6-setup.pkg))
+
+    brew install poppler
+    sudo gem install limarka
+   
 
 # Windows
 
