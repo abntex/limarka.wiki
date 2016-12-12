@@ -1,4 +1,4 @@
-# Instalação
+# Linux
 
 O método de instalação a seguir foi testado em [uma máquina virtual com o Ubuntu 16.04 Xenial (Final Version), 64 bits](http://www.osboxes.org/ubuntu/).
 
@@ -48,11 +48,16 @@ Caso deseje participar [do experimento](https://github.com/abntex/limarka/wiki/E
 
     sudo apt-get install recordmydesktop
 
-
-
 # OSX
 
 Acredito que a ferramenta seja fácil de executar no OSX. Agradeço se alguém testar e atualizar essas instruções com os passos para instalação nesse sistema.
+
+**Ainda não foi testada no OS X**.
+
+Segue alguns dicas para quem desejar testar:
+
+- [Instalação do abnTeX2 no MAC](https://github.com/abntex/abntex2/wiki/InstalacaoMac)
+
 
 # Windows
 
