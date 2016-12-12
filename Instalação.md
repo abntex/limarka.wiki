@@ -6,7 +6,7 @@
 
 O método de instalação a seguir foi testado em [uma máquina virtual com o Ubuntu 16.04 Xenial (Final Version), 64 bits](http://www.osboxes.org/ubuntu/).
 
-- Existe um vídeo apresentado a instalação
+- [Existe um vídeo apresentado a instalação](https://www.youtube.com/watch?v=loDwpKsT6Do&list=PLTnAY6TvPRKK6OgGYy3UA0oFdfCfRZesY&index=1)
 
 ## Instalação das dependências
 
