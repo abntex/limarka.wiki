@@ -61,7 +61,7 @@ Acredito que a ferramenta seja fácil de executar no OSX. Agradeço se alguém t
 Segue alguns dicas para quem desejar testar:
 
 - [Instalação do abnTeX2 no MAC](https://github.com/abntex/abntex2/wiki/InstalacaoMac)
-
+- [Instalar o Homebrew](http://brew.sh/index_pt-br.html)
 
 # Windows
 
