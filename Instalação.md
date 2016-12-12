@@ -1,3 +1,7 @@
+* [Linux](#Linux)
+* [OS X](#OSX)
+* [Windows](Windows)
+
 # Linux
 
 O método de instalação a seguir foi testado em [uma máquina virtual com o Ubuntu 16.04 Xenial (Final Version), 64 bits](http://www.osboxes.org/ubuntu/).
