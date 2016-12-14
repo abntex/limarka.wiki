@@ -45,6 +45,8 @@ Todos os elementos presentes no trabalho devem estarem em conformidade com as No
 4. [Preencha o formulário](https://goo.gl/forms/e2SPTDEOFGZT1YwB2)
 5. Aguarde contato do pesquisador
 
+**OBS**: Considere utilizar o [fórum dos usuários para postar dúvidas](https://groups.google.com/forum/#!forum/limarka).
+
 ## Gravação do experimento
 
 O [recordmydesktop](https://github.com/abntex/limarka/wiki/Instala%C3%A7%C3%A3o#ferramenta-utilizada-no-experimento-para-grava%C3%A7%C3%A3o-da-tela) é um aplicativo para gravar a tela do computador no Linux, para instalá-lo execute as seguintes instruções no terminal:
