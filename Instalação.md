@@ -93,6 +93,7 @@ Sugestões:
 - [Baixar e instalar o ruby](https://rubyinstaller.org/downloads/)
 - [Baixar e instalar perl](http://www.activestate.com/activeperl/downloads) - necessário para execução do latexmk
 - [Baixar e instalar um leitor de PDF que permita a e salvar formulários](https://www.tracker-software.com/product/pdf-xchange-viewer) - o pdf-xchange-viewer é um leitor free recomendado.
+- [Baixar e instalar o JabRef](https://www.fosshub.com/JabRef.html)
 
 
 # Referências
