@@ -94,6 +94,7 @@ Sugestões:
 - [Baixar e instalar perl](http://www.activestate.com/activeperl/downloads) - necessário para execução do latexmk
 - [Baixar e instalar um leitor de PDF que permita a e salvar formulários](https://www.tracker-software.com/product/pdf-xchange-viewer) - o pdf-xchange-viewer é um leitor free recomendado.
 - [Baixar e instalar o JabRef](https://www.fosshub.com/JabRef.html)
+- [Baixar e instalar um editor de texto como o Notepad++](https://notepad-plus-plus.org/download/). Lembre-se de adicionar um corretor ortográfico! Para o notepad++ instale o [plugin DSpellCheck](https://github.com/Predelnik/DSpellCheck/wiki/Manual).
 
 
 # Referências
