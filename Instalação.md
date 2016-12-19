@@ -87,6 +87,11 @@ Sugestões:
 ## Windows (Em desenvovlimento)
 
 - [Instalação do LaTeX a abnTex2 no Windows](https://github.com/abntex/abntex2/wiki/InstalacaoWindows)
+- [Baixar e instalar o MiKTeX](https://tug.org/mactex/mactex-download.html) - o abnTeX2 [será instalado automaticamente na primeira utilização](https://github.com/abntex/abntex2/wiki/InstalacaoWindows).
+- [Baixar e instalar o pdftk](https://www.pdflabs.com/tools/pdftk-server/)
+- [Baixar e instalar o pandoc para Windows](https://github.com/jgm/pandoc/releases/latest)
+- [Baixar e instalar o ruby](https://rubyinstaller.org/downloads/)
+
 
 
 # Referências
