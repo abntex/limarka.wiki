@@ -91,7 +91,8 @@ Sugestões:
 - [Baixar e instalar o pdftk](https://www.pdflabs.com/tools/pdftk-server/)
 - [Baixar e instalar o pandoc para Windows](https://github.com/jgm/pandoc/releases/latest)
 - [Baixar e instalar o ruby](https://rubyinstaller.org/downloads/)
-
+- [Baixar e instalar perl](http://www.activestate.com/activeperl/downloads) - necessário para execução do latexmk
+- [Baixar e instalar um leitor de PDF que permita a e salvar formulários](https://www.tracker-software.com/product/pdf-xchange-viewer) - o pdf-xchange-viewer é um leitor free recomendado.
 
 
 # Referências
