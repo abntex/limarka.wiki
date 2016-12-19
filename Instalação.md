@@ -70,6 +70,8 @@ Segue alguns dicas para quem desejar testar:
 
 # Windows
 
+## Instalando uma Máquina Virtual com Linux e o limarka nela
+
 Atualmente o limarka **não é compatível com o Windows**. Os usuários do Windows poderão utilizar uma máquina virtual com um Linux.
 
 Sugestões:
@@ -82,6 +84,9 @@ Sugestões:
     * O login e a senha são apresentadas [no mesmo site](http://www.osboxes.org/ubuntu).
 * Depois de baixado a máquina virtual, abra ela com o Virtual Box. Depois siga as instruções de instalação no linux normalmente.
 
+## Windows (Em desenvovlimento)
+
+- [Instalação do LaTeX a abnTex2 no Windows](https://github.com/abntex/abntex2/wiki/InstalacaoWindows)
 
 
 # Referências
