@@ -64,8 +64,8 @@ Segue alguns dicas para quem desejar testar:
 - [Baixar e instalar o Mactex](https://tug.org/mactex/mactex-download.html) - o abnTeX2 [já vem incluso nele](https://github.com/abntex/abntex2/wiki/InstalacaoMac).
 - [Baixar e instalar o pdftk para o Mac](https://www.pdflabs.com/tools/pdftk-server/) ([link direto](https://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/pdftk_server-2.02-mac_osx-10.6-setup.pkg))
 
-    brew install poppler
-    sudo gem install limarka
+- Instalar o poppler: `brew install poppler`
+- Instalar o limarka: `sudo gem install limarka`
    
 
 # Windows
