@@ -85,6 +85,8 @@ Passos para instalação no Windows:
 * [Baixar e instalar o ruby](https://rubyinstaller.org/downloads/)
 * Instalar o limarka digitando no Prompt de Comando: `gem install limarka`
 
+**Vídeos**: [Instalação do limarka no Windows](https://www.youtube.com/playlist?list=PLG64XPQY_pWMjaXGZl7fRNV9RSpUDuIrY)
+
 ## Demora na primeira execução no Windows
 
 No Windows a primeira compilação do latex com o MiKTeX baixará o abnTeX e todas suas dependências, o que irá demorar alguns minutos. O limarka não irá apresentar nenhuma informação disso, apenas parecerá que não responde.
