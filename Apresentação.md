@@ -88,6 +88,7 @@ A ferramenta também possibilita facilidades para realizar citações e elabora 
 
 - Ela é de código livre, pode ser baixada e utilizada gratuitamente.
 - Ela funciona no Linux, Windows e OSX.
+- Você é Professor, Estudante, Desenvolvedor Ruby ou Usuário Latex? [Veja como você pode contribuir com o projeto](https://github.com/abntex/limarka#contribuindo-com-o-projeto).
 
 ## Público alvo da ferramenta
 
