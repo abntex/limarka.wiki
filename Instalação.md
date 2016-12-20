@@ -70,9 +70,9 @@ Segue alguns dicas para quem desejar testar:
 
 # Windows
 
-A instalação no Windows é mais trabalhosa:
+Passos para instalação no Windows:
 
-- [Baixar e instalar o MiKTeX](https://tug.org/mactex/mactex-download.html) - o abnTeX2 [será instalado automaticamente na primeira utilização](https://github.com/abntex/abntex2/wiki/InstalacaoWindows).
+- [Baixar e instalar o MiKTeX](https://tug.org/mactex/mactex-download.html) - o abnTeX2 [será baixado e instalado automaticamente na primeira utilização](https://github.com/abntex/abntex2/wiki/InstalacaoWindows).
 - [Baixar e instalar perl](http://www.activestate.com/activeperl/downloads) - necessário para execução do latexmk
 - [Baixar e instalar o pdftk](https://www.pdflabs.com/tools/pdftk-server/)
 - [Baixar e instalar o pandoc para Windows](https://github.com/jgm/pandoc/releases/latest)
@@ -81,6 +81,17 @@ A instalação no Windows é mais trabalhosa:
 - [Baixar e instalar um leitor de PDF que permita a e salvar formulários](https://www.tracker-software.com/product/pdf-xchange-viewer) - o pdf-xchange-viewer é um leitor free recomendado.
 - [Baixar e instalar o ruby](https://rubyinstaller.org/downloads/)
 - Instalar o limarka digitando no Prompt de Comando: `gem install limarka`
+
+## Demora na primeira execução no Windows
+
+No Windows a primeira compilação do latex com o MiKTeX baixará o abnTeX e todas suas dependências, o que irá demorar alguns minutos. O limarka não irá apresentar nenhuma informação disso, apenas parecerá que não responde.
+
+Caso deseje ver o progresso dos conteúdos sendo baixados, será necessário compilar o código latex manualmente:
+
+1. Invoque `limarka exec --no-compila-tex`
+2. Invoque `latexmk --quiet --xelatex -f xxx*.tex`
+
+**OBS**: O tempo de download será o mesmo, a diferença é apenas que o progresso será apresentado na compilação manual.
 
 ## Instalando uma Máquina Virtual com Linux e o limarka
 
