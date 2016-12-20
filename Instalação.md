@@ -78,9 +78,9 @@ Passos para instalação no Windows:
 * [Baixar e instalar o pandoc para Windows](https://github.com/jgm/pandoc/releases/latest)
 * [Baixar e instalar o JabRef](https://www.fosshub.com/JabRef.html) ou outro editor de referências
 * Baixar e instalar um editor de texto:
-** [Notepad++](https://notepad-plus-plus.org/download/).
-** Adicione um corretor ortográfico. Notepadd++: [plugin DSpellCheck](https://github.com/Predelnik/DSpellCheck/wiki/Manual)
-** Adicione um complemento para reconhecer a sintaxe do Markdown. Notepadd++: [markdown_npp_zenburn](https://github.com/Edditoria/markdown_npp_zenburn).
+    * [Notepad++](https://notepad-plus-plus.org/download/).
+    * Adicione um corretor ortográfico. Notepadd++: [plugin DSpellCheck](https://github.com/Predelnik/DSpellCheck/wiki/Manual)
+    * Adicione um complemento para reconhecer a sintaxe do Markdown. Notepadd++: [markdown_npp_zenburn](https://github.com/Edditoria/markdown_npp_zenburn).
 * [Baixar e instalar um leitor de PDF que permita a e salvar formulários](https://www.tracker-software.com/product/pdf-xchange-viewer) - o pdf-xchange-viewer é um leitor free recomendado.
 * [Baixar e instalar o ruby](https://rubyinstaller.org/downloads/)
 * Instalar o limarka digitando no Prompt de Comando: `gem install limarka`
