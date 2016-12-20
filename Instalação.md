@@ -73,13 +73,13 @@ Segue alguns dicas para quem desejar testar:
 A instalação no Windows é mais trabalhosa:
 
 - [Baixar e instalar o MiKTeX](https://tug.org/mactex/mactex-download.html) - o abnTeX2 [será instalado automaticamente na primeira utilização](https://github.com/abntex/abntex2/wiki/InstalacaoWindows).
+- [Baixar e instalar perl](http://www.activestate.com/activeperl/downloads) - necessário para execução do latexmk
 - [Baixar e instalar o pdftk](https://www.pdflabs.com/tools/pdftk-server/)
 - [Baixar e instalar o pandoc para Windows](https://github.com/jgm/pandoc/releases/latest)
-- [Baixar e instalar o ruby](https://rubyinstaller.org/downloads/)
-- [Baixar e instalar perl](http://www.activestate.com/activeperl/downloads) - necessário para execução do latexmk
-- [Baixar e instalar o JabRef](https://www.fosshub.com/JabRef.html)
+- [Baixar e instalar o JabRef](https://www.fosshub.com/JabRef.html) ou outro editor de referências
 - [Baixar e instalar um editor de texto como o Notepad++](https://notepad-plus-plus.org/download/). Lembre-se de adicionar um corretor ortográfico! Para o notepad++ instale o [plugin DSpellCheck](https://github.com/Predelnik/DSpellCheck/wiki/Manual).
 - [Baixar e instalar um leitor de PDF que permita a e salvar formulários](https://www.tracker-software.com/product/pdf-xchange-viewer) - o pdf-xchange-viewer é um leitor free recomendado.
+- [Baixar e instalar o ruby](https://rubyinstaller.org/downloads/)
 - Instalar o limarka digitando no Prompt de Comando: `gem install limarka`
 
 ## Instalando uma Máquina Virtual com Linux e o limarka
