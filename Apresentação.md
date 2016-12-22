@@ -87,8 +87,9 @@ A ferramenta também possibilita facilidades para realizar citações e elabora 
 ## Sobre a ferramenta
 
 - Ela é de código livre, pode ser baixada e utilizada gratuitamente.
-- Atualmente ela funciona apenas no linux.
+- Ela funciona no Linux, Windows e OSX.
+- Você é Professor, Estudante, Desenvolvedor Ruby ou Usuário Latex? [Veja como você pode contribuir com o projeto](https://github.com/abntex/limarka#contribuindo-com-o-projeto).
 
 ## Público alvo da ferramenta
 
-O público alvo da ferramenta são alunos dos cursos de tecnologia (que já utilizam o linux), e que estão necessitando escrever um trabalho de conclusão de curso.
+O público alvo da ferramenta são alunos dos cursos de tecnologia, e que estão necessitando escrever um trabalho de conclusão de curso ou relatórios para disciplinas.

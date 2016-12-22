@@ -64,23 +64,39 @@ Segue alguns dicas para quem desejar testar:
 - [Baixar e instalar o Mactex](https://tug.org/mactex/mactex-download.html) - o abnTeX2 [já vem incluso nele](https://github.com/abntex/abntex2/wiki/InstalacaoMac).
 - [Baixar e instalar o pdftk para o Mac](https://www.pdflabs.com/tools/pdftk-server/) ([link direto](https://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/pdftk_server-2.02-mac_osx-10.6-setup.pkg))
 
-    brew install poppler
-    sudo gem install limarka
+- Instalar o poppler: `brew install poppler`
+- Instalar o limarka: `sudo gem install limarka`
    
 
 # Windows
 
-A instalação no Windows é mais trabalhosa:
+Passos para instalação no Windows:
 
-- [Baixar e instalar o MiKTeX](https://tug.org/mactex/mactex-download.html) - o abnTeX2 [será instalado automaticamente na primeira utilização](https://github.com/abntex/abntex2/wiki/InstalacaoWindows).
-- [Baixar e instalar perl](http://www.activestate.com/activeperl/downloads) - necessário para execução do latexmk
-- [Baixar e instalar o pdftk](https://www.pdflabs.com/tools/pdftk-server/)
-- [Baixar e instalar o pandoc para Windows](https://github.com/jgm/pandoc/releases/latest)
-- [Baixar e instalar o JabRef](https://www.fosshub.com/JabRef.html) ou outro editor de referências
-- [Baixar e instalar um editor de texto como o Notepad++](https://notepad-plus-plus.org/download/). Lembre-se de adicionar um corretor ortográfico! Para o notepad++ instale o [plugin DSpellCheck](https://github.com/Predelnik/DSpellCheck/wiki/Manual).
-- [Baixar e instalar um leitor de PDF que permita a e salvar formulários](https://www.tracker-software.com/product/pdf-xchange-viewer) - o pdf-xchange-viewer é um leitor free recomendado.
-- [Baixar e instalar o ruby](https://rubyinstaller.org/downloads/)
-- Instalar o limarka digitando no Prompt de Comando: `gem install limarka`
+* [Baixar e instalar o MiKTeX](https://tug.org/mactex/mactex-download.html) - o abnTeX2 [será baixado e instalado automaticamente na primeira utilização](https://github.com/abntex/abntex2/wiki/InstalacaoWindows).
+* [Baixar e instalar perl](http://www.activestate.com/activeperl/downloads) - necessário para execução do latexmk
+* [Baixar e instalar o pdftk](https://www.pdflabs.com/tools/pdftk-server/)
+* [Baixar e instalar o pandoc para Windows](https://github.com/jgm/pandoc/releases/latest)
+* [Baixar e instalar o JabRef](https://www.fosshub.com/JabRef.html) ou outro editor de referências
+* Baixar e instalar um editor de texto:
+    * [Notepad++](https://notepad-plus-plus.org/download/).
+    * Adicione um corretor ortográfico. Notepadd++: [plugin DSpellCheck](https://github.com/Predelnik/DSpellCheck/wiki/Manual)
+    * Adicione um complemento para reconhecer a sintaxe do Markdown. Notepadd++: [markdown_npp_zenburn](https://github.com/Edditoria/markdown_npp_zenburn).
+* [Baixar e instalar um leitor de PDF que permita a e salvar formulários](https://www.tracker-software.com/product/pdf-xchange-viewer) - o pdf-xchange-viewer é um leitor free recomendado.
+* [Baixar e instalar o ruby](https://rubyinstaller.org/downloads/)
+* Instalar o limarka digitando no Prompt de Comando: `gem install limarka`
+
+**Vídeos**: [Instalação do limarka no Windows](https://www.youtube.com/playlist?list=PLG64XPQY_pWMjaXGZl7fRNV9RSpUDuIrY)
+
+## Demora na primeira execução no Windows
+
+No Windows a primeira compilação do latex com o MiKTeX baixará o abnTeX e todas suas dependências, o que irá demorar alguns minutos. O limarka não irá apresentar nenhuma informação disso, apenas parecerá que não responde.
+
+Caso deseje ver o progresso dos conteúdos sendo baixados, será necessário compilar o código latex manualmente:
+
+1. Invoque `limarka exec --no-compila-tex`
+2. Invoque `latexmk --quiet --xelatex -f xxx*.tex`
+
+**OBS**: O tempo de download será o mesmo, a diferença é apenas que o progresso será apresentado na compilação manual.
 
 ## Instalando uma Máquina Virtual com Linux e o limarka
 
