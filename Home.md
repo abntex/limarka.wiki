@@ -1,3 +1,13 @@
+![](imagens/limarka-logo.png)
+
+**O limarka é uma ferramenta de comando de linha (*sem interface gráfica*) que gera PDFs em conformidade com as Normas da ABNT a partir de trabalhos acadêmicos escritos em arquivos somente texto, utilizando sintaxe de uma linguagem de marcação simples (Markdown).**
+
+![](imagens/markdown+configuracao-pdf-anbt.png)
+
+Bem vindo ao wiki do limarka. Por favor escolha seu tópico na barra lateral à direita.
+
+
+
 # Passos rápidos para utilização
 
 - Verifique exemplos de PDFs gerado pelo limarka: [modelo inicial](https://github.com/abntex/trabalho-academico-limarka/releases/download/v0.2.0/xxx-Monografia-projeto.pdf)
