@@ -14,7 +14,7 @@
 **Iniciando utilização**
 
 * [[Utilização Visão Geral]]
-* [[Baixando um modelo]]
+* [[Baixando um modelo de projeto]]
 * [[Estrutura de arquivos]]
 * [[Configuração inicial]]
 * [[Gerando o PDF]]
