@@ -1,8 +1,8 @@
 **Introdução**
 
-* [[Apresentação]]
-* [[Você conhece as Normas da ABNT?]]
-* [[Contemplando as Normas com limarka]]
+1. [[Apresentação]]
+1. [[Você conhece as Normas da ABNT?]]
+1. [[Contemplando as Normas com limarka]]
 
 **Instalação**
 
@@ -13,10 +13,10 @@
 
 **Iniciando utilização**
 
-* [[Baixando um modelo de projeto]]
-* [[Estrutura de arquivos]]
-* [[Configuração inicial]]
-* [[Gerando o PDF]]
+1. [[Baixando um modelo de projeto]]
+1. [[Estrutura de arquivos]]
+1. [[Configuração inicial]]
+1. [[Gerando o PDF]]
 
 **Produção do Texto**
 
