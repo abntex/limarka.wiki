@@ -11,40 +11,12 @@ Bem vindo ao wiki do limarka. Por favor escolha seu tópico na barra lateral à 
 - Verifique exemplos de PDFs gerado pelo limarka: [modelo inicial](https://github.com/abntex/trabalho-academico-limarka/releases/download/v0.2.0/xxx-Monografia-projeto.pdf)
 - [Vídeos demonstrativos](https://www.youtube.com/playlist?list=PLTnAY6TvPRKK6OgGYy3UA0oFdfCfRZesY) - **recomendo assistir em velocidade rápida (vá em configurações do vídeo e altere a velocidade)**
 
-## Instalação
-
-[A página sobre Instalação no wiki](https://github.com/abntex/limarka/wiki/Instala%C3%A7%C3%A3o) possui detalhes sobre a instalação. A instalação recomendada pode ser realizada com os comandos a seguir:
-
-    sudo apt-get install ruby-full texlive-full pandoc pdftk poppler-utils xclip jabref
-    sudo gem install limarka
 
 ## Verificando o conteúdo do trabalho
 
 Inspecione o arquivo [trabalho_academico.md](https://github.com/abntex/trabalho-academico-limarka/blob/master/trabalho-academico.md) com seu [editor de texto preferido](https://github.com/abntex/limarka/wiki/Editores):
 
     gedit trabalho-academico.md&
-
-## Alterando os dados de configuração
-
-Abra o arquivo `configuracao.pdf`, altere os dados da capa (*Instituição, Autor, Título, Local e Ano*), salve o arquivo PDF com o mesmo nome `configuracao.pdf`.
-
-## Gerando o PDF do trabalho (compilação)
-
-Veja a ajuda do comando:
-
-    limarka help exec
-
-Execute o comando:
-
-    limarka exec
-
-## Abrindo o PDF
-
-O comando `xdg-open` no Ubuntu abre o arquivo com o aplicativo associado ao seu tipo:
-
-    xdg-open x*.pdf
-
-Você também pode abrir no gerenciador de arquivos.
 
 # Como o limarka funciona
 
