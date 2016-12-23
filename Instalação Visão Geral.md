@@ -1,6 +1,6 @@
 Essa página apresenta uma visão geral da instalação e os aplicativos que serão necessários para utilização do limarka:
 
-![Dependências e aplicativos necessários para utilizar o limarka](/imagens/limarka-dependencias.png)
+![Dependências e aplicativos necessários para utilizar o limarka](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/limarka-dependencias.png)
 
 # Dependências
 
