@@ -18,17 +18,6 @@ Bem vindo ao wiki do limarka. Por favor escolha seu tópico na barra lateral à 
     sudo apt-get install ruby-full texlive-full pandoc pdftk poppler-utils xclip jabref
     sudo gem install limarka
 
-# Utilização
-
-## Baixando um esqueleto
-
-Um [esqueleto](https://github.com/abntex/limarka/wiki/Esqueleto) (*modelo* contendo os arquivos básicos para iniciar um trabalho) pode ser baixado executando:
-
-```bash
-wget https://github.com/abntex/trabalho-academico-limarka/archive/master.zip -O master.zip; unzip master.zip; rm master.zip
-cd trabalho-academico-limarka-master
-```
-
 ## Verificando o conteúdo do trabalho
 
 Inspecione o arquivo [trabalho_academico.md](https://github.com/abntex/trabalho-academico-limarka/blob/master/trabalho-academico.md) com seu [editor de texto preferido](https://github.com/abntex/limarka/wiki/Editores):
