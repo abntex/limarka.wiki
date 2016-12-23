@@ -1,3 +1,6 @@
+A configuração inicial consiste em fornecer os dados para capa do trabalho, folha de rosto e o tipo do trabalho.
+
+
 1. Abra o arquivo `configuracao.pdf` (utilizando um leitor de PDF que permita editar e salvar formulários)
 2. Altere os dados da capa (*Instituição, Autor, Título, Local e Ano*)
 
