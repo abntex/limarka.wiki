@@ -4,6 +4,8 @@ As dependências de desenvolvimento são:
 
 - bundler
 - libreoffice (para execução de alguns testes, já vem com o Ubuntu)
+- pdftotext (`poppler-utils`)
+
 
 ```bash
 sudo gem install bundler

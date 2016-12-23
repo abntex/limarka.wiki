@@ -46,6 +46,10 @@
 * [[Configuração]]
 * [[Personalizando o template]]
 
+**Usuários Latex**
+
+* [[Latex faz isso há anos]]
+
 **A Pesquisa**
 
 * [[Pesquisa]]

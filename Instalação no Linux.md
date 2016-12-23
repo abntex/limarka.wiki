@@ -1,0 +1,57 @@
+[Existe um vídeo apresentado a instalação no Linux](https://www.youtube.com/watch?v=loDwpKsT6Do&list=PLTnAY6TvPRKK6OgGYy3UA0oFdfCfRZesY&index=1), recomendo assistir em velocidade rápida.
+
+As instruções apresentadas aqui são para o Linux Ubuntu, a instalação em outros sistemas ocorre de forma similar.
+
+# Dependências
+
+**OBS**: A instalação do texlive (completo ou essencial) costuma demorar vários minutos, ou até horas, dependendo da sua conexão com a internet.
+
+Para instalar as dependências do limarka com o texlive completo (recomendado) abra um terminal e execute nele:
+
+    sudo apt-get install ruby-full pandoc pdftk poppler-utils xclip texlive-full
+
+Para instalar as dependências do limarka com o texlive essencial abra um terminal e execute nele:
+
+    sudo apt-get install ruby-full pandoc pdftk poppler-utils xclip texlive texlive-publishers texlive-lang-portuguese texlive-latex-extra texlive-fonts-recommended texlive-xetex latexmk
+
+# Limarka
+
+Para instalar o limarka digite em um terminal:
+
+    sudo gem install limarka
+    
+Esse é o mesmo comando para atualizar o limarka, caso possua uma versão anterior instalada.
+
+# Editores de texto
+
+O linux possui vários editores de texto que podem ser utilizados:
+
+- gedit (vá vem instalado no Ubuntu, fácil utilização)
+- emacs, com [markdown-mode](http://jblevins.org/projects/markdown-mode/) e flyspell é fantástico.
+- vim
+- sublime
+
+# Editores de referências
+
+Escolha apenas um desses:
+
+- [JabRef](https://github.com/abntex/abntex2/wiki/JabRef), siga as instruções dessa página para instalar e configurar o JabRef para utilização com o limarka (em conjunto com o abnTeX2).
+
+        sudo apt-get install jabref
+
+- [Mendeley](https://www.mendeley.com/): não é um editor, mas é capaz de exportar as referências para o formato bibtex, utilizado pelo limarka.
+
+- [Docear](http://www.docear.org/): é um *suite* de pesquisa, recomendado apenas para usuários com bastante afinidade com informática. Ele possui um JabRef incorporado dentro dele.
+
+# Leitores de PDF
+
+O Evince, leitor de PDF padrão do Ubuntu, pode ser utilizado. Na realidade o limarka é intensivamente testado com ele.
+
+Um leitor mais completo é o [pdf-xchange-viewer](https://www.tracker-software.com/product/pdf-xchange-viewer), que pode ser instalado no Linux através do wine. É o leitor recomendado caso tenha optado por gerir as referências com o Docear.
+
+# Gravação da tela para o experimento
+
+Caso deseje participar [do experimento](https://github.com/abntex/limarka/wiki/Experimentos), instale também uma ferramenta para captura da tela do computador:
+
+    sudo apt-get install recordmydesktop
+

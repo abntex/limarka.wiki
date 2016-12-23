@@ -1,6 +1,6 @@
 ![Logo do limarka](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/limarka-logo.png)
 
-O [limarka](https://github.com/abntex/limarka) é uma ferramenta de comando de linha (*sem interface gráfica*) que gera PDFs em conformidade com as Normas da ABNT a partir de trabalhos acadêmicos escritos em Markdown.
+O [limarka](https://github.com/abntex/limarka) é uma ferramenta de comando de linha (*sem interface gráfica*) que gera PDFs em conformidade com as Normas da ABNT a partir de textos escritos em Markdown.
 
 ![](imagens/markdown-configuracao-pdf-anbt.png)
 
