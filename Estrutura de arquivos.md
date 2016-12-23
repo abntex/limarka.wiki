@@ -36,11 +36,20 @@ O arquivo [imagens/folha-de-aprovacao-escaneada.pdf](https://github.com/abntex/t
 
 Esses arquivos poderão ser utilizados na versão final do seu trabalho, Suas utilizações são configuradas no arquivo `configuracao.pdf`.
 
+# PDF do trabalho gerado
+
+O nome do arquivo de saída, o PDF gerado, depende do tipo de trabalho configurado em `configuracao.pdf`, o nome pode ser um dos seguintes:
+
+- `xxx-Monografia-projeto.pdf`
+- `xxx-Monografia.pdf`
+- `xxx-TCC-projeto.pdf`
+- `xxx-TCC.pdf`
+- `xxx-Dissertacao-projeto.pdf`
+- `xxx-Dissertacao.pdf`
+- `xxx-Tese-projeto.pdf`
+- `xxx-Tese.pdf`
+
 # xxx-*
 
 Os arquivos `xxx-*` são arquivos temporário que são gerados durante a execução do limarka.
-
-# PDF do trabalho gerado
-
-O nome do arquivo de saída, o PDF gerado, depende do tipo de trabalho configurado em `configuracao.pdf`. O nome do arquivo poderá ser a seguinte combinação: `xxx-(Monografia|Dissertação|Tese|TCC)(-projeto).pdf`. Se o trabalho é configurado como um projeto/qualificação, ele é acrescido do sufixo `-projeto`.
 
