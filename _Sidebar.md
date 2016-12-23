@@ -13,7 +13,6 @@
 
 **Iniciando utilização**
 
-* [[Utilização Visão Geral]]
 * [[Baixando um modelo de projeto]]
 * [[Estrutura de arquivos]]
 * [[Configuração inicial]]
