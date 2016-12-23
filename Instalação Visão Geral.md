@@ -1,3 +1,7 @@
+Essa página apresenta uma visão geral da instalação e os aplicativos que serão necessários para utilização do limarka:
+
+![Dependências e aplicativos necessários para utilizar o limarka](/imagens/limarka-dependencias.png)
+
 # Dependências
 
 O Limarka possui as seguintes dependências:
