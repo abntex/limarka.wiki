@@ -21,7 +21,7 @@
 **Produção do Texto**
 
 * [[Editando o texto]]
-* [[Sintaxe]]
+* [[Como criar elementos]]
 
 **Referências e citações**
 
