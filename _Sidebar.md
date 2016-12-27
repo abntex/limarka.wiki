@@ -20,6 +20,7 @@
 
 **Produção do Texto**
 
+* [[Editando o texto]]
 * [[Sintaxe]]
 * [[Referências]]
 * [[Templates]]
