@@ -2,6 +2,6 @@
 
 **Referências**: [Configuração] | [Citações] | [referencias.bib] | [Livro] | [Artigo] | [Capítulo de livro].
 
-Você é [professor](https://github.com/abntex/limarka/blob/master/CONTRIBUTING.md#professor), [estudante](https://github.com/abntex/limarka/blob/master/CONTRIBUTING.md#estudante), [desenvolverdor ruby](https://github.com/abntex/limarka/blob/master/CONTRIBUTING.md#desenvolvedor-ruby) ou [designer](https://github.com/abntex/limarka/blob/master/CONTRIBUTING.md#designer)? Veja como pode [contribuir com o projeto](https://github.com/abntex/limarka/blob/master/CONTRIBUTING.md).
+**Perfeis de contribuição**: [Professor](https://github.com/abntex/limarka/blob/master/CONTRIBUTING.md#professor) | [Estudante](https://github.com/abntex/limarka/blob/master/CONTRIBUTING.md#estudante) | [Desenvolverdor ruby](https://github.com/abntex/limarka/blob/master/CONTRIBUTING.md#desenvolvedor-ruby)
 
-[Grupo de usuários no Google group](https://groups.google.com/forum/#!forum/limarka) | [Comunidade no Google+](https://plus.google.com/communities/115727084274718748185)
+**Comunidades**: [Grupo de usuários no Google group](https://groups.google.com/forum/#!forum/limarka) | [No Google+](https://plus.google.com/communities/115727084274718748185)
