@@ -45,6 +45,7 @@
 * [[Configuração]]
 * [[Personalizando o template]]
 * [[Templates]]
+* [[Performance]]
 
 **Usuários Latex**
 
