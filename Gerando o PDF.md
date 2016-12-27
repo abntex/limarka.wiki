@@ -1,4 +1,4 @@
-A geração do PDF consistem em invocar o limarka no diretório do projeto.
+A geração do PDF consiste em invocar o limarka no diretório do projeto. O conteúdo do arquivo [trabalho-academico.md](https://raw.githubusercontent.com/abntex/trabalho-academico-limarka/master/trabalho-academico.md) será utilizado para gerar o PDF.
 
 # Invocando o limarka
 
