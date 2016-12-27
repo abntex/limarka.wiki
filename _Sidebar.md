@@ -22,12 +22,10 @@
 
 * [[Editando o texto]]
 * [[Sintaxe]]
-* [[Referências]]
-* [[Templates]]
 
 **Referências e citações**
 
-* [[Referências e Citações Visão geral]]
+* [[Referências]]
 * [[Configurando as Referências]]
 * [[Citando as referências]]
 
@@ -45,6 +43,7 @@
 * [[Esqueleto]]
 * [[Configuração]]
 * [[Personalizando o template]]
+* [[Templates]]
 
 **Usuários Latex**
 
