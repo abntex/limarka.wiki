@@ -46,7 +46,9 @@ Formatação: *palavras em itálico*, **palavras em negrito**.
 
 **Normas da ABNT**: O negrito não é obrigatório. Se desejar pode utilizar apenas itálico para destacar as palavras.
 
-# Listas não ordenadas
+# Listas
+
+## Listas não ordenadas
 
 ```markdown
 - Objetivo 1;
@@ -63,7 +65,7 @@ Ou também:
 ```
 
 
-# Listas ordenadas com números
+## Listas ordenadas com números
 
 ```markdown
 1. Primeiro item da lista;
@@ -71,7 +73,7 @@ Ou também:
 3. Terceiro item da lista.
 ```
 
-# Listas ordenadas com letras
+## Listas ordenadas com letras
 
 ```markdown
 a. Primeiro item da lista;
