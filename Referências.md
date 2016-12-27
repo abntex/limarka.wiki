@@ -1,14 +1,24 @@
-# Referências
+O limarka utiliza o mesmo sistema do Latex para elaborar as referências e citá-las no texto.
 
-- [referencias.bib](https://github.com/abntex/trabalho-academico-limarka/blob/master/referencias.bib)
+# Banco de dados de referências
 
-Para utilizar o JabRef com o limarka ou o abnTeX2, [é necessário configurá-lo apropriadamente](https://github.com/abntex/abntex2/wiki/JabRef).
+No limarka as referências deverão ser cadastradas no arquivo [referencias.bib](https://github.com/abntex/trabalho-academico-limarka/blob/master/referencias.bib).
 
-# Estudos científicos referenciam pesquisas/trabalhos
+Você poderá utilizar um editor de referências especializado (recomendado) ou editar as referências manualmente.
 
-Primeiro ponto importante é compreender que pesquisas científicas não referenciam Autores. O princípio é que nós sempre referenciamos TRABALHOS, outras pesquisas. Quando desejamos citar algum trecho de algum trabalho, nós estamos referenciando O TRABALHO.
+# Editores de referências
 
-Em outras palavras:
+O wiki do abnTeX2 provém informações úteis sobre editores de referências que você pode consultá-la.
+
+- [O JabRef é o editor recomendado, mas é necessário configurá-lo apropriadamente](https://github.com/abntex/abntex2/wiki/JabRef) para utilizá-lo com limarka e o abnTeX2. 
+
+# Algumas palavras sobre Referência e Citações
+
+## Estudos científicos referenciam pesquisas/trabalhos
+
+Primeiro ponto importante é compreender que pesquisas científicas não referenciam Autores. Nós referenciamos TRABALHOS, outras pesquisas ou fontes. Quando desejamos citar algum trecho de alguma fonte, nós estamos referenciando O TRABALHO.
+
+Por exemplo:
 
 - De acordo com *Fulano de tal*... (**ERRADO**! Nós temos que referenciar o trabalho publicado pelo Fulano!)
 - De acordo com *Fulano de tal*, "algo bem importante que ele falou" (**trabalho X**)... (**OK**, pois especificou o trabalho X)
@@ -18,11 +28,11 @@ E nas **Referências**:
 
 Trabalho X: destalhes sobre o trabalho e como localizá-lo.
 
-Uma vez compreendido que referenciamos trabalhos, os detalhes sobre COMO localizar o trabalho são especificados na seção de Referências. As Normas da ABNT regem como podemos CITAR os trabalhos, e como especificar os detalhes sobre o trabalho e como localizá-lo nas Referências. A próxima seção irá comentar sobre isso.
+Uma vez compreendido que referenciamos trabalhos, os detalhes sobre COMO localizar o trabalho são especificados na seção de Referências. As Normas da ABNT rege como produzir a seção de referências e como citar trechos das fontes do texto.
 
 # Sistema de referências Autor-Data vs Numérico
 
-As Normas da ABNT (NBR 10520:2002, item 6), determina que o sistema de citações/referências podem ser de DUAS formas: **Autor-Data** ou **Numérico**. Essa escolha também determina como a seção de referências será organizada (por ordem alfabética ou ordem de citação).
+Por que estamos falando sobre isso? As Normas da ABNT (NBR 10520:2002, item 6), determina que o sistema de citações/referências podem ser de DUAS formas: **Autor-Data** ou **Numérico**. Essa escolha também determina como a seção de referências será organizada (por ordem alfabética ou ordem de citação). Você deverá escolher qual dessas formas utilizará em seu trabalho.
 
 Para auxiliá-lo na escola do método, recomendamos a leitura do [Capítulo 3 da documentação do abntex2cite-alf](http://linorg.usp.br/CTAN/macros/latex/contrib/abntex2/doc/abntex2cite-alf.pdf):
 
@@ -50,10 +60,12 @@ com outras pessoas. Portanto, *esteja preparado*.
 fato* da sua universidade ou instituição.
 
 
-**OBS**: O sistema Autor-Data é tão mais utilizado, que algumas pessoas não sabem que o sistema numérico existe!
+**OBS**: No entanto, o sistema Autor-Data é tão mais utilizado, que algumas pessoas não sabem que o sistema numérico existe!
 
 
 # Manuais do abnTeX2
+
+Como o limarka utilizar o abnTeX2, seus manuais são ótimas fontes documentação sobre a elaboração de referências:
 
 - `texdoc abntex2cite-alf` [manual abntex2cite-alf.pdf](http://linorg.usp.br/CTAN/macros/latex/contrib/abntex2/doc/abntex2cite-alf.pdf)
 - `texdoc abntex2cite` [manual abntex2cite.pdf](http://linorg.usp.br/CTAN/macros/latex/contrib/abntex2/doc/abntex2cite.pdf)
