@@ -36,8 +36,6 @@ O modelo oficial disponibiliza os seguintes arquivos que podem ser executados pa
 
 O menu fica aguardando que o usuário digite qual comando deseja executar. Digite `exec` para executar o limarka.
 
-O modelo oficial disponibiliza o arquivo `menu-interativo.sh` que pode ser executado para iniciar o menu interativo no Windows.
-
 # Invocando o limarka através da linha de comando
 
 Para os usuários que preferem linhas de comando, abra um terminal (*prompt de comando* no Windows) no diretório do projeto e digite o seguinte comando para acessar a ajuda dos comandos:
