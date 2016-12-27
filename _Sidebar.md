@@ -27,6 +27,7 @@
 
 * [[Referências]]
 * [[Configurando as Referências]]
+* [[Adicionando referências]]
 * [[Citando as referências]]
 
 **Imagens, Tabelas e Cronograma**
