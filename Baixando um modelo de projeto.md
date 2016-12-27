@@ -1,5 +1,3 @@
-# Baixando um modelo de projeto
-
 Um modelo de projeto contém:
 
 - Arquivos para edição do texto
@@ -8,15 +6,17 @@ Um modelo de projeto contém:
 
 Os modelos de projeto são disponibilizados através de uma pasta zip, que precisará ser descompactada para utilização.
 
+# Baixando o modelo
+
 Atualmente o limarka possui um único modelo de projeto que pode ser baixado de duas formas apresentadas a seguir.
 
-## Baixando através do navegador
+## Primeira opção: Baixando através do navegador
 
 Clique no link a seguir para baixar o modelo de projeto oficial do limarka: [trabalho-academico-limarka](https://github.com/abntex/trabalho-academico-limarka/archive/master.zip)
 
-Baixe o arquivo, mova para aonde deseja salvar os arquivos do seu projeto e descompacte-o lá. Após descompactar você pode excluir o arquivo zip baixado.
+Baixe o arquivo, mova-o para aonde deseja salvar os arquivos do seu projeto e descompacte-o lá. Após descompactar você pode excluir o arquivo zip baixado.
 
-## Executando comando para baixar o arquivo
+## Segunda opção: Executando comando para baixar o arquivo
 
 No Linux e OS X, talvez você prefira executar o comando para baixar e descompactar o modelo de projeto automaticamente:
 

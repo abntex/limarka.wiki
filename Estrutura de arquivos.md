@@ -34,7 +34,7 @@ O arquivo [imagens/ficha-catalografica.pdf](https://github.com/abntex/trabalho-a
 
 O arquivo [imagens/folha-de-aprovacao-escaneada.pdf](https://github.com/abntex/trabalho-academico-limarka/blob/master/imagens/folha-de-aprovacao-escaneada.pdf) também deve ser substituído pela folha fornecida pelo seu curso.
 
-Esses arquivos poderão ser utilizados na versão final do seu trabalho, Suas utilizações são configuradas no arquivo `configuracao.pdf`.
+Esses arquivos poderão ser utilizados na versão final do seu trabalho. Suas utilizações são configuradas no arquivo `configuracao.pdf`.
 
 # PDF do trabalho gerado
 

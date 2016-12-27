@@ -1,6 +1,6 @@
-# Sintaxe do Markdown
-
 O limarka utiliza o Markdown do [pandoc](http://pandoc.org/MANUAL.html), com a extensão `raw_tex`, para possibilitar inclusão de código latex no texto.
+
+- [Capítulos e Seções](#captulos-e-sees)
 
 # Capítulos e Seções
 
@@ -121,7 +121,7 @@ As seções seguintes apresentam como inserir Imagens e Tabelas com o abnTeX2 pa
 
 # Figuras
 
-As Figuras deverão ser salvas no diretório `imagens` e **incluídas** e **referenciadas** e **descritas** com código Latex.
+As Figuras deverão ser salvas no diretório `imagens` e **incluídas**, **referenciadas** e **descritas** com código Latex.
 
 ## Figura segundo as normas da ABNT
 
@@ -189,7 +189,7 @@ imagens/
 $ limarka fig
 ```
 
-Ao invocar o comando sem o nome do arquivo é solicitado ao usuário escolher o arquivo:
+Ao invocar o comando sem o nome do arquivo o limarka solicita ao usuário escolher o arquivo:
 
 ```
 $ limarka fig
