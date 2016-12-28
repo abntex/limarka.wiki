@@ -9,4 +9,4 @@ Para detalhes sobre como realizar citações consulte as seguintes documentaçõ
 
 # Resumo
 
-- `\cite[p. PÁG]{chave}`. Exemplo: \cite[p. 15]{sobrenomeANO}.
+- `\cite[p. PÁG]{chave}`. **Exemplo**: `\cite[p. 15]{sobrenomeANO}`.
