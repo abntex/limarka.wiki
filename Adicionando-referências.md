@@ -4,3 +4,46 @@ Nesses arquivos podemos encontrar diversos exemplos de como referências são ca
 - [abntex2-doc-abnt-6023.bib](https://github.com/abntex/abntex2/blob/master/doc/latex/abntex2/abntex2-doc-abnt-6023.bib)
 - [abntex2-doc-abnt-10520.bib](https://github.com/abntex/abntex2/blob/master/doc/latex/abntex2/abntex2-doc-abnt-10520.bib)
 
+# Livros
+
+A adição de um livro é feita através de uma entrada @book no arquivo `referencias.bib`. Copie o seguinte conteúdo para o arquivo e atualize-o conforme os dados da sua fonte:
+
+    @book{sobrenomeANO,
+     author  ={Sobrenome, N. and Sobrenome2, N2.},
+     title   ={Título da Obra},
+     organization={Revista Brasileira de Geografia},
+     address ={Cidade da Editora},
+     publisher={Nome da editora},
+     pages   =137,
+     series  ={Série do livro},
+     number  =15,
+     note    ={Bibliografia: p. 131--132},
+     isbn ={XX-XXX-XXXX-X},
+     issn ={XXXX-XXXX},
+     year ={1998}
+   }
+
+A referência será impressa quando ela for referenciada no texto.
+
+# Artigo
+
+A adição de um livro é feita através de uma entrada @book no arquivo `referencias.bib`. Copie o seguinte conteúdo para o arquivo e atualize-o conforme os dados da sua fonte:
+
+    @article{costa1998,
+     author  ={V. R. Costa},
+     title   ={À Margem da lei: o Programa Comunidade Solidária},
+     journal ={Em Pauta},
+     section ={Revista da Faculdade de Serviço Social da UERJ},
+     address ={Rio de Janeiro},
+     pages   ={131-148},
+     number  =12,
+     volume  =3,
+     pages   ={15-21},
+     issn    ={0034-723X},
+     url     ={http://www.brazilnet.com.br/contexts/brasilrevistas.htm},
+     urlaccessdate={28 nov. 1998},
+     year    =1998
+    }
+
+
+A referência será impressa quando ela for referenciada no texto.

@@ -10,7 +10,7 @@ No linux, você pode abrir o *gedit*:
 
 A maioria dos elementos digitados no texto deverão ser escritos utilizando a Sintaxe de Markdown.
 
-Na parte inferior do Wiki existem links que poderão fornecer acesso rápido para as sintaxes dos elementos.
+Na parte inferior do Wiki existem links que poderão fornecer acesso rápido para esses elementos.
 
 
 

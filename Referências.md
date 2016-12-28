@@ -12,7 +12,7 @@ O wiki do abnTeX2 provém informações úteis sobre editores de referências qu
 
 - [O JabRef é o editor recomendado, mas é necessário configurá-lo apropriadamente](https://github.com/abntex/abntex2/wiki/JabRef) para utilizá-lo com limarka e o abnTeX2. 
 
-# Algumas palavras sobre Referência e Citações
+# Algumas palavras sobre as referências e citações
 
 ## Estudos científicos referenciam pesquisas/trabalhos
 
