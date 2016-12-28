@@ -48,12 +48,11 @@
 
 **Usuários Avançados**
 
-* [[Arquivos]]
 * [[Comandos]]
 * [[Esqueleto]]
 * [[Configuração]]
-* [[Personalizando o template]]
 * [[Templates]]
+* [[Personalizando o template]]
 * [[Performance]]
 
 **Usuários Latex**
@@ -73,5 +72,4 @@
 
 * [[Desenvolvimento]]
 * [[Criando um novo esqueleto]]
-
 
