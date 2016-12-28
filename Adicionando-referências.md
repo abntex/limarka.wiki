@@ -4,7 +4,7 @@ Nesses arquivos podemos encontrar diversos exemplos de como referências são ca
 - [abntex2-doc-abnt-6023.bib](https://github.com/abntex/abntex2/blob/master/doc/latex/abntex2/abntex2-doc-abnt-6023.bib)
 - [abntex2-doc-abnt-10520.bib](https://github.com/abntex/abntex2/blob/master/doc/latex/abntex2/abntex2-doc-abnt-10520.bib)
 
-# Livros
+# Livro
 
 A adição de um livro é feita através de uma entrada @book no arquivo `referencias.bib`. Copie o seguinte conteúdo para o arquivo e atualize-o conforme os dados da sua fonte:
 
@@ -23,11 +23,29 @@ A adição de um livro é feita através de uma entrada @book no arquivo `refere
      year ={1998}
    }
 
-Para citar essa referência digite no texto: \cite{sobrenomeANO}.
+Para citar essa referência utilize no texto: `\cite{sobrenomeANO}`.
 
+# Capítulo de livro
+
+A adição de um livro é feita através de uma entrada @inbook no arquivo `referencias.bib`. Copie o seguinte conteúdo para o arquivo e atualize-o conforme os dados da sua fonte:
+
+    @inbook{secretaria1999,
+     abnt-6023-2000-section = {7.3.2-3},
+     organization={São Paulo {(Estado). Secretaria do Meio Ambiente}},
+     title   ={Tratados e organizações ambientais em matéria de meio ambiente},
+     booktitle={Entendendo o meio ambiente},
+     address ={São Paulo},
+     volume  =1,
+     url     ={http://www.bdt.org.br/sma/entendendo/atual.htm},
+     urlaccessdate={8 mar. 1999},
+     year =1999
+    }
+
+Para citar essa referência utilize no texto: `\cite{secretaria1999}`.
+    
 # Artigo
 
-A adição de um livro é feita através de uma entrada @book no arquivo `referencias.bib`. Copie o seguinte conteúdo para o arquivo e atualize-o conforme os dados da sua fonte:
+A adição de um artigo é feita através de uma entrada @article no arquivo `referencias.bib`. Copie o seguinte conteúdo para o arquivo e atualize-o conforme os dados da sua fonte:
 
     @article{costa1998,
      author  ={V. R. Costa},
@@ -45,5 +63,19 @@ A adição de um livro é feita através de uma entrada @book no arquivo `refere
      year    =1998
     }
 
+Para citar essa referência utilize no texto: `\cite{costa1998}`.
 
-A referência será impressa quando ela for referenciada no texto.
+# Site
+
+A adição de um site é feita através de uma entrada @misc no arquivo `referencias.bib`. Copie o seguinte conteúdo para o arquivo e atualize-o conforme os dados da sua fonte:
+
+    @misc{birds1998,
+     title   ={Escreva seu trabalho de conclusão de curso com as normas da ABNT em Markdown},
+     url     ={https://github.com/abntex/limarka},
+     organization={AbnTeX},
+     urlaccessdate={27 nov. 2016}
+    }
+
+Para citar essa referência utilize no texto: `\cite{birds1998}`.
+
+
