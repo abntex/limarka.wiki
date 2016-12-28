@@ -255,6 +255,64 @@ Consulte:
 - [Normas de apresentação tabular / IBGE](http://biblioteca.ibge.gov.br/index.php/biblioteca-catalogo?view=detalhes&id=223907) (utilizado pela ABNT)
 - [figtab.pdf](http://web.mit.edu/molly/Public/rsi2006/figtab.pdf)
 
+
+# Cronograma
+
+Devido a demanda de elaboração de cronogramas em projetos/qualificação o limarka apresenta os seguintes códigos que podem ser utilizados para iniciar a elaboração de um cronograma.
+
+## Cronograma com fases
+
+O seguinte código gera o cronograma acima:
+
+
+![cronograma1](imagens/cronograma-fases.png)
+
+    \begin{table}[htbp]
+      \centering
+      \caption{Cronograma de atividades}
+      \label{tab:cronograma}
+      \begin{tabular}{|c|c|c|c|c|c|}
+        \hline
+        Fase & Março & Abril & Maio & Junho & Julho \\
+        \hline
+        1 & \textbullet & & & & \\
+        2 & & \textbullet & & & \\
+        3 & & & \textbullet & & \\
+        4 & & & & \textbullet & \\
+        5 & & & & & \textbullet \\
+        \hline
+      \end{tabular}
+      \legend{Fonte: Autor.}
+    \end{table}
+
+## Cronograma com atividades
+
+!2cronograma1](imagens/cronograma-atividades.png)
+
+O seguinte código gera o cronograma acima:
+
+    \begin{table}[htbp]
+      \centering
+      \caption{Cronograma de atividades}
+      \label{tab:cronograma}
+      \begin{tabular}{|l|c|c|c|c|c|}
+        \hline
+        Atividade & Março & Abril & Maio & Junho & Julho \\
+        \hline
+        XXXXXXXXXXXXXXXX & \textbullet & & & & \\
+        XXXXXXXXXXXXXXXX & & \textbullet & & & \\
+        XXXXXXXX & & & \textbullet & & \\
+        XXXXXXXX & & & & \textbullet & \\
+        XXXXXXXX & & & & & \textbullet \\
+        \hline
+      \end{tabular}
+      \legend{Fonte: Autor.}
+    \end{table}
+
+
+
+
+
 # Referências
 
 As referências são utilizadas com código Latex.
