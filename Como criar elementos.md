@@ -266,10 +266,7 @@ Consulte:
 
 # Citação direta
 
-As citações diretas sempre devem contem a página.
-
-```
-```
+As citações diretas sempre devem contem a página ou seção do documento:
 
 ```
 > Para realizar uma citação direta (que deve ter no mínimo três linhas), 
