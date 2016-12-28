@@ -10,3 +10,10 @@ Para detalhes sobre como realizar citações consulte as seguintes documentaçõ
 # Resumo
 
 - `\cite[p. PÁG]{chave}`. **Exemplo**: `\cite[p. 15]{sobrenomeANO}`.
+
+
+```
+> Para realizar uma citação direta (com mais de três linhas), 
+basta iniciar a linha com o símbolo '>'. Este parágrafo seria apresentado
+com o espaçamento à esquerda \cite[p. 7]{chave_da_referencia}.
+```
