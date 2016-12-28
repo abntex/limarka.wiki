@@ -262,10 +262,9 @@ Devido a demanda de elaboração de cronogramas em projetos/qualificação o lim
 
 ## Cronograma com fases
 
-O seguinte código gera o cronograma acima:
-
-
 ![cronograma1](imagens/cronograma-fases.png)
+
+O seguinte código gera o cronograma acima:
 
     \begin{table}[htbp]
       \centering
@@ -287,7 +286,7 @@ O seguinte código gera o cronograma acima:
 
 ## Cronograma com atividades
 
-!2cronograma1](imagens/cronograma-atividades.png)
+![cronograma2](imagens/cronograma-atividades.png)
 
 O seguinte código gera o cronograma acima:
 
