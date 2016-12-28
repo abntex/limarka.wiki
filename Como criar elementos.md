@@ -305,9 +305,7 @@ Para utilização desses elementos é necessário *habilitar* sua utilização n
 
 ## Inclusão de PDFs
 
-Um comando bastante útil nas seções de Anexos e Apêndices é o `includepdf` (do pacote `pdfpages`, que inclui um documento PDF.
-
-A documentação do [includepdf](http://texdoc.net/texmf-dist/doc/latex/pdfpages/pdfpages.pdf) pode ser acessada digitando `texdoc pdfpages`. Veja exemplos de comando:
+Um comando bastante útil nas seções de Anexos e Apêndices é o `includepdf` (do pacote `pdfpages`, que inclui um documento PDF. [Sua documentação](http://texdoc.net/texmf-dist/doc/latex/pdfpages/pdfpages.pdf) pode ser acessada digitando `texdoc pdfpages`. Veja exemplos de utilização:
 
     Insere a primeira página do documento:
     \includepdf{imagens/questionario_BRA_2006_Untrans_Portuguese.pdf}
