@@ -60,10 +60,14 @@
 
 * [[Latex faz isso há anos]]
 
+**Vídeos**
+
+* [Playlist](https://www.youtube.com/playlist?list=PLTnAY6TvPRKK6OgGYy3UA0oFdfCfRZesY)
+
 **O Projeto limarka**
 
 * [[Métricas]]
-* [[Impresa]]
+* [[Imprensa]]
 
 **Desenvolvimento**
 
