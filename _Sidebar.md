@@ -32,12 +32,19 @@
 * [[Adicionando referências]]
 * [[Citando as referências]]
 
+**A Pesquisa**
+
+* [[Pesquisa]]
+* [[Experimentos]]
+
+<!--
 **Imagens, Tabelas e Cronograma**
 
 * [[Limitações do Markdown]]
 * [[Imagens]]
 * [[Tabelas]]
 * [[Cronograma]]
+-->
 
 **Usuários Avançados**
 
@@ -52,11 +59,6 @@
 **Usuários Latex**
 
 * [[Latex faz isso há anos]]
-
-**A Pesquisa**
-
-* [[Pesquisa]]
-* [[Experimentos]]
 
 **O Projeto limarka**
 
