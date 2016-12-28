@@ -23,7 +23,7 @@ A adição de um livro é feita através de uma entrada @book no arquivo `refere
      year ={1998}
    }
 
-A referência será impressa quando ela for referenciada no texto.
+Para citar essa referência digite no texto: \cite{sobrenomeANO}.
 
 # Artigo
 
