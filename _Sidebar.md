@@ -29,7 +29,6 @@
 **Referências e citações**
 
 * [[Referências]]
-* [[Configurando as Referências]]
 * [[Adicionando referências]]
 * [[Citando as referências]]
 
