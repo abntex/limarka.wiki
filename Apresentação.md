@@ -1,6 +1,6 @@
 # O que é o limarka?
 
-O [limarka](https://github.com/abntex/limarka/wiki/_new) é uma ferramenta de comando de linha (*sem interface gráfica*) que gera PDFs em conformidade com as Normas da ABNT a partir de trabalhos acadêmicos escritos em arquivos somente texto, utilizando sintaxe de uma linguagem de marcação simples (Markdown).
+O [[limarka|Home]] é uma ferramenta de comando de linha (*sem interface gráfica*) que gera PDFs em conformidade com as Normas da ABNT a partir de trabalhos acadêmicos escritos em arquivos somente texto, utilizando sintaxe de uma linguagem de marcação simples (Markdown).
 
 Para apresentar a utilização do limarka, imagine um trecho de trabalho acadêmico com as seções: "Introdução, Objetivos gerais e específicos". Para realizar isso no limarka, poderíamos ter o seguinte conteúdo escrito em Markdown:
 
@@ -48,7 +48,7 @@ desenvolvido em uma infraestrutura de computação distribuída;
 eventos.
 ```
 
-A imagem a seguir mostra o texto no [gedit](https://github.com/abntex/limarka/wiki/Editores#gedit) (editor de texto do linux). Na parte inferior (*terminal*) foram executados dois comandos: o primeiro para gerar o pdf, e o segundo para abrir o pdf gerado.
+A imagem a seguir mostra o texto no [[gedit|Editores#gedit]] (editor de texto do linux). Na parte inferior (*terminal*) foram executados dois comandos: o primeiro para gerar o pdf, e o segundo para abrir o pdf gerado.
 
 ![](imagens/apresentacao-trabalho-academico-no-gedit.png)
 
