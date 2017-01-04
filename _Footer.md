@@ -1,4 +1,13 @@
-**Sintaxes**: [[Capítulos e Seções|Como criar elementos#capítulos-e-seções]] | [Parágrafos](https://github.com/abntex/limarka/wiki/Como criar elementos#par%C3%A1grafos) | [Itálico e Negrito](https://github.com/abntex/limarka/wiki/Como criar elementos#formata%C3%A7%C3%A3o-de-it%C3%A1lico-e-negrito) | [Listas](https://github.com/abntex/limarka/wiki/Como criar elementos#listas) | [Notas de Rodapé](https://github.com/abntex/limarka/wiki/Como criar elementos#notas-de-rodap%C3%A9) | [[Figuras|Como criar elementos#figuras]] | [Tabelas](https://github.com/abntex/limarka/wiki/Como criar elementos#tabelas) | [Anexos e Apdêncides](https://github.com/abntex/limarka/wiki/Como criar elementos#anexos-e-ap%C3%AAndices) | [Cronograma](https://github.com/abntex/limarka/wiki/Como-criar-elementos#cronograma) | [Código Latex](https://github.com/abntex/limarka/wiki/Como criar elementos#como-inserir-c%C3%B3digo-latex)
+**Sintaxes**: [[Capítulos e Seções|Como criar elementos#capítulos-e-seções]] | 
+[[Parágrafos|Como criar elementos#Parágrafos]] | 
+[[Itálico e Negrito|Como criar elementos#itálico e negrito]] | 
+[[Listas|Como criar elementos#listas]] | 
+[[Notas de Rodapé|Como criar elementos#notas-de-rodapé]] | 
+[[Figuras|Como criar elementos#figuras]] | 
+[[Tabelas|Como criar elementos#tabelas) | 
+[[Anexos e Apdêncides|Como criar elementos#anexos-e-apêndices]] | 
+[[Cronograma|Como-criar-elementos#cronograma]] | 
+[[Código Latex|Como criar elementos#como-inserir-código-latex]]
 
 **Referências**: [Configuração](https://github.com/abntex/limarka/wiki/Refer%C3%AAncias) |  [Livro](https://github.com/abntex/limarka/wiki/Adicionando-refer%C3%AAncias#livro) | [Capítulo de livro](https://github.com/abntex/limarka/wiki/Adicionando-refer%C3%AAncias#cap%C3%ADtulo-de-livro) | [Artigo](https://github.com/abntex/limarka/wiki/Adicionando-refer%C3%AAncias#artigo) | [Site](https://github.com/abntex/limarka/wiki/Adicionando-refer%C3%AAncias#site) | [Citando](https://github.com/abntex/limarka/wiki/Citando-as-refer%C3%AAncias)
 
