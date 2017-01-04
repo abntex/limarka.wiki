@@ -9,7 +9,7 @@
 [[Cronograma|Como-criar-elementos#cronograma]] | 
 [[Código Latex|Como criar elementos#como-inserir-código-latex]]
 
-**Referências**: [[Configuração|Referências]] |  [[Livro|Referências#livro]] | [[Capítulo de livro|Adicionando-referências#capítulo-de-livro]] | [[Artigo|Adicionando-referências#artigo) | [[Site|Adicionando-referências#site]] | [[Citando|Citando-as-referências]]
+**Referências**: [[Configuração|Referências]] |  [[Livro|Referências#livro]] | [[Capítulo de livro|Adicionando-referências#capítulo-de-livro]] | [[Artigo|Adicionando-referências#artigo]] | [[Site|Adicionando-referências#site]] | [[Citando|Citando-as-referências]]
 
 **Perfeis de contribuição**: [Professor](https://github.com/abntex/limarka/blob/master/CONTRIBUTING.md#professor) | [Estudante](https://github.com/abntex/limarka/blob/master/CONTRIBUTING.md#estudante) | [Desenvolverdor ruby](https://github.com/abntex/limarka/blob/master/CONTRIBUTING.md#desenvolvedor-ruby)
 
