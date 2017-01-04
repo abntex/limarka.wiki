@@ -4,5 +4,5 @@ O [limarka](https://github.com/abntex/limarka) é uma ferramenta de comando de l
 
 ![](imagens/markdown-configuracao-pdf-anbt.png)
 
-Bem vindo ao wiki do limarka. Por favor escolha seu tópico na barra lateral à direita.
+Bem vindo ao wiki do limarka. Por favor escolha seu tópico na barra lateral à direita ou os links de acesso rápido na nota de rodapé.
 
