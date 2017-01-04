@@ -1,4 +1,4 @@
-Para citar uma referência ela [necessita está cadastrada no arquivo referencias.bib](https://github.com/abntex/limarka/wiki/Adicionando-refer%C3%AAncias).
+Para citar uma referência ela [[necessita está cadastrada no arquivo referencias.bib|Adicionando-referências]].
 
 A citação de referências utiliza o mecanismo do Latex. Quando uma referência está cadastrada, utilizamos o primeiro elemento (a chave) com o comando \cite.
 
