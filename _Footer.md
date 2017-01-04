@@ -1,6 +1,6 @@
 **Sintaxes**: [[Capítulos e Seções|Como criar elementos#capítulos-e-seções]] | 
 [[Parágrafos|Como criar elementos#parágrafos]] | 
-[[Itálico e Negrito|Como criar elementos#itálico e negrito]] | 
+[[Itálico e Negrito|Como criar elementos#formatação-de-itálico-e-negrito]] | 
 [[Listas|Como criar elementos#listas]] | 
 [[Notas de Rodapé|Como criar elementos#notas-de-rodapé]] | 
 [[Figuras|Como criar elementos#figuras]] | 
