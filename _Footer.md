@@ -1,10 +1,10 @@
 **Sintaxes**: [[Capítulos e Seções|Como criar elementos#capítulos-e-seções]] | 
-[[Parágrafos|Como criar elementos#Parágrafos]] | 
+[[Parágrafos|Como criar elementos#parágrafos]] | 
 [[Itálico e Negrito|Como criar elementos#itálico e negrito]] | 
 [[Listas|Como criar elementos#listas]] | 
 [[Notas de Rodapé|Como criar elementos#notas-de-rodapé]] | 
 [[Figuras|Como criar elementos#figuras]] | 
-[[Tabelas|Como criar elementos#tabelas) | 
+[[Tabelas|Como criar elementos#tabelas]] | 
 [[Anexos e Apdêncides|Como criar elementos#anexos-e-apêndices]] | 
 [[Cronograma|Como-criar-elementos#cronograma]] | 
 [[Código Latex|Como criar elementos#como-inserir-código-latex]]
