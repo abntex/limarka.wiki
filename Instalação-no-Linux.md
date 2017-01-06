@@ -14,6 +14,8 @@ Para instalar as dependências do limarka com o texlive essencial abra um termin
 
     sudo apt-get install ruby-full pandoc pdftk poppler-utils xclip latexmk texlive texlive-publishers texlive-lang-portuguese texlive-latex-extra texlive-fonts-recommended texlive-xetex 
 
+**OBS**: Recomenda-se [instalar a última versão do pandoc manualmente](http://pandoc.org/installing.html).
+
 # Limarka
 
 Para instalar o limarka digite em um terminal:
