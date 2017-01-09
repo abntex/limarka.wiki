@@ -21,7 +21,7 @@ A adição de um livro é feita através de uma entrada @book no arquivo `refere
      isbn ={XX-XXX-XXXX-X},
      issn ={XXXX-XXXX},
      year ={1998}
-   }
+    }
 
 Para citar essa referência utilize no texto: `\cite{sobrenomeANO}`.
 
