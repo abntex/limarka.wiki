@@ -244,7 +244,52 @@ Consulte:
 
 As tabelas deverão ser **incluídas** e **referenciadas** com código Latex.
 
-Invoce o comando `limarka tab` para criar um código inicial para uma tabela.
+Invoque o comando `limarka tab` para criar um código inicial para uma tabela.
+
+
+```
+\begin{table}[htb]
+\ABNTEXfontereduzida
+\caption{Legenda da tabela.}
+\label{tab:71532}
+\begin{tabular}{p{2.6cm}|p{6.0cm}|p{2.25cm}|p{3.40cm}}
+  %\hline
+   \textbf{Nível de Investigação} & \textbf{Insumos}  & \textbf{Sistemas de Investigação}  & \textbf{Produtos}  \\
+    \hline
+    Meta-nível & Filosofia\index{filosofia} da Ciência  & Epistemologia &
+    Paradigma  \\
+    \hline
+    Nível do objeto & Paradigmas do metanível e evidências do nível inferior &
+    Ciência  & Teorias e modelos \\
+    \hline
+    Nível inferior & Modelos e métodos do nível do objeto e problemas do nível inferior & Prática & Solução de problemas  \\
+   % \hline
+\end{tabular}
+\legend{Fonte: Autor.}
+\end{table}
+
+\begin{table}[htb]
+\IBGEtab{%
+  \caption{Legenda da tabela.}%
+  \label{tab:71532}
+}{%
+  \begin{tabular}{ccc}
+  \toprule
+   Nome & Nascimento & Documento \\
+  \midrule \midrule
+   Maria da Silva & 11/11/1111 & 111.111.111-11 \\
+  \midrule 
+   João Souza & 11/11/2111 & 211.111.111-11 \\
+  \midrule 
+   Laura Vicuña & 05/04/1891 & 3111.111.111-11 \\
+  \bottomrule
+\end{tabular}%
+}{%
+  \fonte{Autor.}%
+}
+\end{table}
+```
+
 
 
 Consulte:
