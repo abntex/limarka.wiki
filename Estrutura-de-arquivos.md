@@ -55,5 +55,3 @@ Os arquivos `xxx-*` são arquivos temporário que são gerados durante a execuç
 
 
 [![Próxima página](imagens/proxima-pagina.png)](Configuração-inicial)
-
-![Arquivos utilizados pelo limarka](imagens/proxima-pagina.png)
