@@ -13,7 +13,4 @@ A maioria dos elementos digitados no texto deverão ser escritos utilizando a Si
 Na parte inferior do Wiki existem links que poderão fornecer acesso rápido para esses elementos.
 
 
-
-
-
-
+[![Próxima página](imagens/proxima-pagina.png)](Como-criar-elementos)

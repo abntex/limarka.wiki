@@ -9,3 +9,5 @@ A configuração inicial consiste em fornecer os dados para capa do trabalho, fo
 3. Salve o arquivo PDF com o mesmo nome `configuracao.pdf`.
 
 **OBS**: Certifique-se de que você abriu o arquivo PDF com um leitor que seja capaz de Editar e Salvar formulários.
+
+[![Próxima página](imagens/proxima-pagina.png)](Gerando-o-PDF)

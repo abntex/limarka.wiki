@@ -78,3 +78,5 @@ Como o limarka utilizar o abnTeX2, seus manuais são ótimas fontes documentaç�
 
 - `texdoc abntex2cite-alf` [manual abntex2cite-alf.pdf](http://linorg.usp.br/CTAN/macros/latex/contrib/abntex2/doc/abntex2cite-alf.pdf)
 - `texdoc abntex2cite` [manual abntex2cite.pdf](http://linorg.usp.br/CTAN/macros/latex/contrib/abntex2/doc/abntex2cite.pdf)
+
+[![Próxima página](imagens/proxima-pagina.png)](Adicionando-referências)

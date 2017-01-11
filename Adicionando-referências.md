@@ -79,3 +79,4 @@ A adição de um site é feita através de uma entrada @misc no arquivo `referen
 Para citar essa referência utilize no texto: `\cite{birds1998}`.
 
 
+[![Próxima página](imagens/proxima-pagina.png)](Citando-as-referências)

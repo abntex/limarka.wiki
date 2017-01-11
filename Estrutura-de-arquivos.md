@@ -53,3 +53,5 @@ O nome do arquivo de saída, o PDF gerado, depende do tipo de trabalho configura
 
 Os arquivos `xxx-*` são arquivos temporário que são gerados durante a execução do limarka.
 
+
+[![Próxima página](imagens/proxima-pagina.png)](Configuração-inicial)
