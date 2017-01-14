@@ -2,11 +2,19 @@
 
 O [[limarka|Home]] é uma ferramenta de comando de linha (*sem interface gráfica*) que gera PDFs em conformidade com as Normas da ABNT a partir de trabalhos acadêmicos escritos em arquivos somente texto, utilizando sintaxe de uma linguagem de marcação simples (Markdown).
 
+## É fácil escrever em Markdown
+
 ![Escrevendo com Markdown](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/escrevendo-objetivos-em-markdown.gif)
 
-Citando um artigo e criando as Referências com as Normas da ABNT:
+## Citando e gerando as Referências já com as normas
 
 ![Escrevendo com Markdown](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/citando-um-artigo.gif)
+
+## Configurando facilmente através de formulário
+
+![Escrevendo com Markdown](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/configuracao-pdf.gif)
+
+
 
 Para apresentar a utilização do limarka, imagine um trecho de trabalho acadêmico com as seções: "Introdução, Objetivos gerais e específicos". Para realizar isso no limarka, poderíamos ter o seguinte conteúdo escrito em Markdown:
 
