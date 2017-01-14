@@ -15,6 +15,9 @@ O [[limarka|Home]] é uma ferramenta de comando de linha (*sem interface gráfic
 
 ![Escrevendo com Markdown](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/citando-um-artigo.gif)
 
+- Seção de referências criada automaticamente
+- É fácil citar as referências
+
 ## A configuração é fácil através de um formulário
 
 ![Escrevendo com Markdown](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/configuracao-pdf.gif)
