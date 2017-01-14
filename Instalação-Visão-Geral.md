@@ -41,3 +41,5 @@ O limarka utiliza um arquivo de banco de dados de referências (bibtex). Embora 
 
 O limarka possui um arquivo de configuração implementado como formulário PDF. Para alterar a configuração será necessário utilizar um editor/leitor de PDF que seja capaz de alterar e salvar novos dados nesse arquivo. Serão apresentadas opções de leitores PDF que poderão ser utilizados com o limarka.
 
+**Próxima página**: [[Instalação no Windows]] | [[Instalação no 
+Linux]] | [[Instalação no OS X]]
