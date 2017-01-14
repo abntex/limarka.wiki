@@ -6,15 +6,13 @@ O [[limarka|Home]] é uma ferramenta de comando de linha (*sem interface gráfic
 
 ![Escrevendo com Markdown](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/escrevendo-objetivos-em-markdown.gif)
 
-## Citando e gerando as Referências já com as normas
+## As Referências e texto das citações gerados automaticamente
 
 ![Escrevendo com Markdown](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/citando-um-artigo.gif)
 
-## Configurando facilmente através de formulário
+## A configuração é fácil através de um formulário
 
 ![Escrevendo com Markdown](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/configuracao-pdf.gif)
-
-
 
 Para apresentar a utilização do limarka, imagine um trecho de trabalho acadêmico com as seções: "Introdução, Objetivos gerais e específicos". Para realizar isso no limarka, poderíamos ter o seguinte conteúdo escrito em Markdown:
 
