@@ -37,7 +37,7 @@ A adição de um livro é feita através de uma entrada @inbook no arquivo `refe
      address ={São Paulo},
      volume  =1,
      url     ={http://www.bdt.org.br/sma/entendendo/atual.htm},
-     urlaccessdate={8 mar. 1999},
+     urlaccessdate={8 mar. 2017},
      year =1999
     }
 
@@ -46,6 +46,25 @@ Para citar essa referência utilize no texto: `\cite{secretaria1999}`.
 # Artigo
 
 A adição de um artigo é feita através de uma entrada @article no arquivo `referencias.bib`. Copie o seguinte conteúdo para o arquivo e atualize-o conforme os dados da sua fonte:
+
+```
+@article{chave,
+ author  ={Fulano AND Cicrano},
+ title   ={titulo},
+ journal ={},
+ section ={},
+ address ={endereço},
+ pages   ={páginas},
+ number  ={},
+ volume  ={},
+ issn    ={},
+ url     ={},
+ urlaccessdate={8 jan. fev. mar. abr. mai. jun. jul. ago. set. out. nov. dez. 2017},
+ year    ={}
+}
+```
+
+Veja um exemplo dos valores preenchidos:
 
     @article{costa1998,
      author  ={V. R. Costa},
@@ -59,7 +78,7 @@ A adição de um artigo é feita através de uma entrada @article no arquivo `re
      pages   ={15-21},
      issn    ={0034-723X},
      url     ={http://www.brazilnet.com.br/contexts/brasilrevistas.htm},
-     urlaccessdate={28 nov. 1998},
+     urlaccessdate={28 nov. 2017},
      year    =1998
     }
 
