@@ -105,3 +105,5 @@ A ferramenta também possibilita facilidades para realizar citações e elabora 
 ## Público alvo da ferramenta
 
 O público alvo da ferramenta são alunos dos cursos de tecnologia, e que estão necessitando escrever um trabalho de conclusão de curso ou relatórios para disciplinas.
+
+[![Próxima página](imagens/proxima-pagina.png)](Instalação-Visão-Geral)
