@@ -17,6 +17,7 @@ O [[limarka|Home]] é uma ferramenta de comando de linha (*sem interface gráfic
 
 - Seção de referências criada automaticamente
 - É fácil citar as referências
+- A configuração das referências é mantida em arquivos separado do seu texto
 
 ## A configuração é fácil através de um formulário
 
