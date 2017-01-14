@@ -4,6 +4,8 @@ As instruções apresentadas aqui são para o Linux Ubuntu, a instalação em ou
 
 # Dependências
 
+**OBS**: Recomenda-se [instalar a última versão do pandoc manualmente](http://pandoc.org/installing.html#linux).
+
 **OBS**: A instalação do texlive (completo ou essencial) costuma demorar vários minutos, ou até horas, dependendo da sua conexão com a internet.
 
 Para instalar as dependências do limarka com o texlive completo (recomendado) abra um terminal e execute nele:
@@ -13,8 +15,6 @@ Para instalar as dependências do limarka com o texlive completo (recomendado) a
 Para instalar as dependências do limarka com o texlive essencial abra um terminal e execute nele:
 
     sudo apt-get install ruby-full pandoc pdftk poppler-utils xclip latexmk texlive texlive-publishers texlive-lang-portuguese texlive-latex-extra texlive-fonts-recommended texlive-xetex 
-
-**OBS**: Recomenda-se [instalar a última versão do pandoc manualmente](http://pandoc.org/installing.html#linux).
 
 # Limarka
 
