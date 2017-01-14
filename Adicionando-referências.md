@@ -37,7 +37,7 @@ A adição de um livro é feita através de uma entrada @inbook no arquivo `refe
      address ={São Paulo},
      volume  =1,
      url     ={http://www.bdt.org.br/sma/entendendo/atual.htm},
-     urlaccessdate={8 mar. 1999},
+     urlaccessdate={8 mar. 2017},
      year =1999
     }
 
@@ -59,7 +59,7 @@ A adição de um artigo é feita através de uma entrada @article no arquivo `re
      pages   ={15-21},
      issn    ={0034-723X},
      url     ={http://www.brazilnet.com.br/contexts/brasilrevistas.htm},
-     urlaccessdate={28 nov. 1998},
+     urlaccessdate={28 nov. 2017},
      year    =1998
     }
 
