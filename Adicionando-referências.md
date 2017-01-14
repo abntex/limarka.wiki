@@ -47,7 +47,7 @@ Para citar essa referência utilize no texto: `\cite{secretaria1999}`.
 
 A adição de um artigo é feita através de uma entrada @article no arquivo `referencias.bib`. Copie o seguinte conteúdo para o arquivo e atualize-o conforme os dados da sua fonte:
 
-```bibtex
+```bib
 @article{chave,
  author  ={Fulano AND Cicrano},
  title   ={titulo},
