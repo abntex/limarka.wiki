@@ -47,7 +47,7 @@ Para citar essa referência utilize no texto: `\cite{secretaria1999}`.
 
 A adição de um artigo é feita através de uma entrada @article no arquivo `referencias.bib`. Copie o seguinte conteúdo para o arquivo e atualize-o conforme os dados da sua fonte:
 
-```biblatex
+```
 @article{chave,
  author  ={Fulano AND Cicrano},
  title   ={titulo},
@@ -59,7 +59,7 @@ A adição de um artigo é feita através de uma entrada @article no arquivo `re
  volume  ={},
  issn    ={},
  url     ={},
- urlaccessdate={28 nov. 2017},
+ urlaccessdate={8 jan. fev. mar. abr. mai. jun. jul. ago. set. out. nov. dez. 2017},
  year    ={}
 }
 ```
