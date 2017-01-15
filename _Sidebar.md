@@ -50,6 +50,7 @@
 
 **Usuários Avançados**
 
+* [[Ajuda offline]]
 * [[Comandos]]
 * [[Esqueleto]]
 * [[Configuração]]
