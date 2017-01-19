@@ -2,7 +2,7 @@
 
 # Dependências
 
-* [Baixar e instalar o MiKTeX](https://tug.org/mactex/mactex-download.html) - o abnTeX2 [será baixado e instalado automaticamente na primeira utilização](https://github.com/abntex/abntex2/wiki/InstalacaoWindows).
+* [Baixar e instalar o MiKTeX](https://miktex.org/download) - o abnTeX2 [será baixado e instalado automaticamente na primeira utilização](https://github.com/abntex/abntex2/wiki/InstalacaoWindows).
 * [Baixar e instalar perl](http://www.activestate.com/activeperl/downloads) - necessário para execução do latexmk
 * [Baixar e instalar o pdftk](https://www.pdflabs.com/tools/pdftk-server/)
 * [Baixar e instalar o pandoc para Windows](https://github.com/jgm/pandoc/releases/latest)
