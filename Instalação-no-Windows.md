@@ -22,7 +22,8 @@ No Windows a primeira compilação do latex com o MiKTeX baixará o abnTeX e tod
 
 * Baixar e instalar um editor de texto:
     * [Notepad++](https://notepad-plus-plus.org/download/).
-    * Adicione um corretor ortográfico. Notepadd++: [plugin DSpellCheck](https://github.com/Predelnik/DSpellCheck/wiki/Manual)
+    * Adicione um corretor ortográfico. Notepadd++: [plugin DSpellCheck](https://github.com/Predelnik/DSpellCheck/wiki/Manual). Clique em *Plugins/Plugin Manager*. Escolha o DSpellCheck. Depois será necessário baixar e instalar o dicionário portugues. Vá em *Plugins/DSpellCheck/Settings*. Escolha "Download Dictionaries" e selecione o português brasileiro.
+
     * Adicione um complemento para reconhecer a sintaxe do Markdown. Notepadd++: [markdown_npp_zenburn](https://github.com/Edditoria/markdown_npp_zenburn).
 
 
