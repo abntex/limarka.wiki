@@ -57,6 +57,7 @@
 * [[Templates]]
 * [[Personalizando o template]]
 * [[Performance]]
+* [[Edição no emacs]]
 
 **Usuários Latex**
 
