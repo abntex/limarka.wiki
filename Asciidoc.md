@@ -163,6 +163,10 @@ Embora pareça estranho, o formulário permite diminuir a complexidade de config
 
 Sobre ser restrito, o limarka foi concebido inicialmente para produção de TCCs: monografia, dissertação e tese. Ele precisa ser extendido para outros tipos de trabalho. Embora não haja a opção de Relatório, atualmente é possível realizar um Relatório personalizando o campo "Propósito" em no formulário. O único contra-tempo é que o arquivo não é renomeado para "relatorio.pdf", mas todo o conteúdo será o mesmo de um relatório.
 
+Além disso, através da customização do template você tem acesso ilimitado ao Latex, diminuindo a limitação.
+
+Tenho planos futuros para possibilitar modelos para escrita de artigos também.
+
 > "Ate então, pelo que eu vi, ele [o limarka] tem os mesmos probelmas do markdown e que me fez querer ir pro Asciidoc: ele eh muito simples, e para algumas coisas mais sofisticadas precisa ir pra latex, gerando um codigo fonte bagunçado e pior q latex no fim das contas."
 
 Realmente, o Asciidoc é mais expressivo do que Markdown, principalmente em questão a tabelas. O limarka tenta simplificar o máximo possível. Realmente, para incluir Figuras e Tabelas no limarka será necessário incluir código Latex, mas a ferramenta tenta tornar esse experiência o mais simples possível. Por exemplo, no linux se você selecionar um arquivo no gerenciador de arquivos, pressionar CTRL+C e invocar `limarka fig -c` o comando irá retornar o código latex apropriado para inclusão dessa imagem. Embora o código pareça estranho, ele funciona.
