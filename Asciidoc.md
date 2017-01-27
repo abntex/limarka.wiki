@@ -185,8 +185,8 @@ Infelizmente tenho uma má notícia para você, essa alternativa é mais trabalh
 
 O Latex é solução segura. Se você optar por ela, com certeza terá sucesso. 
 
-Mas permita-me fazer uma analogia. No desenvolvimento WEB, muitos códigos Javascript precisam ser implementados. Os desenvolvedores Ruby porefem utilizar [Opal](http://opalrb.org) em vez de Javascript. Não é que não sabemos Javascript, é que preferimos escrever em Ruby do que escrever em Javascript, e Opal possibilita exportar o código Ruby para Javascript. De forma semelhante, apesar de saber Latex eu prefiro escrever em Markdown do que em Latex.
+Mas permita-me fazer uma analogia. No desenvolvimento WEB, muitos códigos Javascript precisam ser implementados. Os desenvolvedores Ruby porefem utilizar [Opal](http://opalrb.org, que permite exportar código ruby para Javascript em vez de Javascript. Não é que não sabemos Javascript, é que preferimos escrever em Ruby do que escrever em Javascript. De forma semelhante, *apesar de saber Latex eu prefiro escrever em Markdown ou Asciidoc do que em Latex*.
 
 # Palavras finais
 
-Adoro Asciidoc e espero um dia implementar uma solução que também seja capaz de gerar PDF em conformidade com as Normas da ABNT com ele. Mas o Markdown foi a solução que melhor se adaptou ao problema que tinha na época.
+Adoro Asciidoc e espero um dia implementar uma solução que também seja capaz de gerar PDF em conformidade com as Normas da ABNT com ele. No entanto, o Markdown foi a solução que melhor se adaptou ao problema que tinha na época.
