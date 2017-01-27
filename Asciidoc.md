@@ -189,4 +189,4 @@ Mas permita-me fazer uma analogia. No desenvolvimento WEB, muitos códigos Javas
 
 # Palavras finais
 
-Adoro Asciidoc e espero um dia implementar uma solução que também seja capaz de gerar PDF em conformidade com as Normas da ABNT com ele. No entanto, o Markdown foi a solução que melhor se adaptou ao problema que tinha na época.
+Adoro Asciidoc e espero um dia implementar uma solução que também seja capaz de gerar PDF em conformidade com as Normas da ABNT com ele. No entanto, o Markdown foi a solução que melhor se adaptou ao problema que tinha na época. Atualmente a [popularidade de Markdown é bem maior que Asciidoc](https://www.google.com.br/trends/explore?q=Markdown,Asciidoc), é a indústria de software tem adotado Markdown, com pandoc, como a solução padrão para escrita científica.
