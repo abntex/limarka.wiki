@@ -79,3 +79,6 @@
 * [[Desenvolvimento]]
 * [[Criando um novo esqueleto]]
 
+**Recursos externos**
+
+* [[Uso-do-Markdown]]
