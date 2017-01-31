@@ -8,6 +8,7 @@ O [[limarka|Home]] é uma ferramenta de comando de linha (*sem interface gráfic
 
 - É fácil escrever em Markdown;
 - Os capítulos e seções são criados com a numeração apropriada;
+- Ao executar limarka o PDF do trabalho é gerado;
 - O sumário é criado e atualizado automaticamente;
 - A numeração das páginas configuradas corretamente.
 
