@@ -25,14 +25,15 @@ O [[limarka|Home]] é uma ferramenta de comando de linha (*sem interface gráfic
 ![Escrevendo com Markdown](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/configuracao-pdf.gif)
 
 - Através do formulário é possível configurar: Capa, Folha de rosto, utilização de Apêndices e Anexos, Resumo, Abstract, Lista de Siglas e muito mais.
-- Tudo é autoexplicativo!
+- O formulário é autoexplicativo!
 
 ***
 
-# Ajuda e Suporte à ferramenta
+# Ajuda e Suporte da ferramenta
 
-- Informações sobre como utilizar a ferramenta podem ser acessadas no [wiki do projeto](https://github.com/abntex/limarka/wiki).
-- [Vários vídeos foram criados para ensinar sua utilização](https://www.youtube.com/playlist?list=PLTnAY6TvPRKK6OgGYy3UA0oFdfCfRZesY).
+- Este site contém a Ajuda do sistema, a ordem das páginas mostra como Instalar e utilizar o limarka.
+- Caso necessite de auxílio Humano, acesse o chat da ferramenta: [![Join the chat at https://gitter.im/abntex/limarka](https://badges.gitter.im/abntex/limarka.svg)](https://gitter.im/abntex/limarka?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+- [Vários vídeos foram criados para ensinar a utilização do limarka](https://www.youtube.com/playlist?list=PLTnAY6TvPRKK6OgGYy3UA0oFdfCfRZesY).
 
 ## Sobre a ferramenta
 
