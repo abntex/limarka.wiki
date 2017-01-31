@@ -1,4 +1,6 @@
-Um modelo de projeto contém:
+Essa página descreve o primeiro passo para utilização do limarka: **Baixar um modelo**.
+
+Os modelos de projeto contém:
 
 - Arquivos para edição do texto
 - Arquivo de configuração
@@ -8,7 +10,9 @@ Os modelos de projeto são disponibilizados através de uma pasta zip, que preci
 
 # Baixando o modelo
 
-Atualmente o limarka possui um único modelo de projeto que pode ser baixado de duas formas apresentadas a seguir.
+O modelo padrão é compatível com as normas da ABNT. Se sua instituição exigir uma configuração própria é possível criar um modelo customizado, que [serão disponibilizados aqui](https://github.com/limarka).
+
+**A seguir são descritas duas opções para baixar o modelo oficial**.
 
 ## Primeira opção: Baixando através do navegador
 
