@@ -51,9 +51,4 @@ O Evince, leitor de PDF padrão do Ubuntu, pode ser utilizado. Na realidade o li
 
 Um leitor mais completo é o [pdf-xchange-viewer](https://www.tracker-software.com/product/pdf-xchange-viewer), que pode ser instalado no Linux através do wine. É o leitor recomendado caso tenha optado por gerir as referências com o Docear.
 
-# Gravação da tela para o experimento
-
-Caso deseje participar [do experimento](https://github.com/abntex/limarka/wiki/Experimentos), instale também uma ferramenta para captura da tela do computador:
-
-    sudo apt-get install recordmydesktop
-
+[![Próxima página](imagens/proxima-pagina.png)](Baixando-um-modelo-de-projeto)
