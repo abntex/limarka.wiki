@@ -24,9 +24,10 @@ O [[limarka|Home]] é uma ferramenta de comando de linha (*sem interface gráfic
 
 ![Escrevendo com Markdown](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/configuracao-pdf.gif)
 
+- Através do formulário é possível configurar: Capa, Folha de rosto, utilização de Apêndices e Anexos, Resumo, Abstract, Lista de Siglas e muito mais.
+- Tudo é autoexplicativo!
 
 ***
-
 
 # Ajuda e Suporte à ferramenta
 
@@ -41,6 +42,6 @@ O [[limarka|Home]] é uma ferramenta de comando de linha (*sem interface gráfic
 
 ## Público alvo da ferramenta
 
-O público alvo da ferramenta são alunos dos cursos de tecnologia, e que estão necessitando escrever um trabalho de conclusão de curso ou relatórios para disciplinas.
+O público alvo da ferramenta são alunos com afinidade com tecnologias, e que estão necessitando escrever um trabalho de conclusão de curso ou relatórios para disciplinas.
 
 [![Próxima página](imagens/proxima-pagina.png)](Instalação-Visão-Geral)
