@@ -20,6 +20,8 @@ Clique no link a seguir para baixar o modelo de projeto oficial do limarka: [tra
 
 Baixe o arquivo, mova-o para aonde deseja salvar os arquivos do seu projeto e descompacte-o lá. Após descompactar você pode excluir o arquivo zip baixado.
 
+**ATENÇÃO**: Se você tiver no Windows, lembre-se que o arquivo ZIP precisa ser descompatado.
+
 ## Segunda opção: Executando comando para baixar o arquivo
 
 No Linux e OS X, talvez você prefira executar o comando para baixar e descompactar o modelo de projeto automaticamente:
