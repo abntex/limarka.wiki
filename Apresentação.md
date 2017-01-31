@@ -39,8 +39,6 @@ O [[limarka|Home]] é uma ferramenta de comando de linha (*sem interface gráfic
 - Ela funciona no Linux, Windows e OSX.
 - Você é Professor, Estudante, Desenvolvedor Ruby ou Usuário Latex? [Veja como você pode contribuir com o projeto](https://github.com/abntex/limarka#contribuindo-com-o-projeto).
 
-## Público alvo da ferramenta
-
-O público alvo da ferramenta são alunos com afinidade com tecnologias, e que estão necessitando escrever um trabalho de conclusão de curso ou relatórios para disciplinas.
+O público alvo da ferramenta são alunos com afinidade com tecnologias, e que estão necessitando escrever relatórios para disciplinas ou um trabalho de conclusão de curso.
 
 [![Próxima página](imagens/proxima-pagina.png)](Instalação-Visão-Geral)
