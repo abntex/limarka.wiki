@@ -27,8 +27,6 @@ O [[limarka|Home]] é uma ferramenta de comando de linha (*sem interface gráfic
 - Através do formulário é possível configurar: Capa, Folha de rosto, utilização de Apêndices e Anexos, Resumo, Abstract, Lista de Siglas e muito mais.
 - O formulário é autoexplicativo!
 
-***
-
 # Ajuda e Suporte da ferramenta
 
 - Este site contém a Ajuda do sistema, a ordem das páginas mostra como Instalar e utilizar o limarka.
