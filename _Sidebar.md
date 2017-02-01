@@ -34,6 +34,10 @@
 * [[Adicionando referências]]
 * [[Citando as referências]]
 
+**Tratando erros**
+
+* [[Detectando erros]]
+
 **A Pesquisa**
 
 * [[Pesquisa]]
