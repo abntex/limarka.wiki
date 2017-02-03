@@ -59,7 +59,7 @@
 * [[Esqueleto]]
 * [[Configuração]]
 * [[Templates]]
-* [[Personalizando o template]]
+* [[Customizando o template]]
 * [[Performance]]
 * [[Edição no emacs]]
 
