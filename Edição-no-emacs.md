@@ -38,4 +38,17 @@ O código gerado deve ser editado para adicionar a legenda e fonte. Mas você ta
 
 - `C-U M-S-! limarka fig -c -l "legenda da figura." -f "fonte."`
 
+# Entenda o Anel de Marcações
+
+- [Aprenda a marcar regiões no arquivo e mover/pular para os últimos locais editados](https://www.gnu.org/software/emacs/manual/html_node/emacs/Mark-Ring.html).
+
+
+`C-SPC C-SPC`
+
+: Set the mark, pushing it onto the mark ring, without activating it. 
+
+`C-u C-SPC`
+
+: Move point to where the mark was, and restore the mark from the ring of former marks. 
+
 
