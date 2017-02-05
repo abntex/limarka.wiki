@@ -8,6 +8,7 @@ O [[limarka|Home]] é uma ferramenta de comando de linha (*sem interface gráfic
 
 - É fácil escrever em Markdown;
 - Os capítulos e seções são criados com a numeração apropriada;
+- Ao executar limarka o PDF do trabalho é gerado;
 - O sumário é criado e atualizado automaticamente;
 - A numeração das páginas configuradas corretamente.
 
@@ -15,95 +16,22 @@ O [[limarka|Home]] é uma ferramenta de comando de linha (*sem interface gráfic
 
 ![Escrevendo com Markdown](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/citando-um-artigo.gif)
 
-- Seção de referências criada automaticamente
-- É fácil citar as referências
-- A configuração das referências é mantida em arquivos separado do seu texto
+- Seção de referências criada automaticamente;
+- É fácil citar as referências;
+- A configuração das referências é mantida em arquivo separado do seu texto.
 
-## A configuração é fácil através de um formulário
+## É fácil configurar o trabalho através do preenchimento de um formulário
 
 ![Escrevendo com Markdown](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/configuracao-pdf.gif)
 
-Para apresentar a utilização do limarka, imagine um trecho de trabalho acadêmico com as seções: "Introdução, Objetivos gerais e específicos". Para realizar isso no limarka, poderíamos ter o seguinte conteúdo escrito em Markdown:
+- Através do formulário é possível configurar: Capa, Folha de rosto, utilização de Apêndices e Anexos, Resumo, Abstract, Lista de Siglas e muito mais.
+- O formulário é autoexplicativo!
 
-```
-# Introdução
+# Ajuda e Suporte da ferramenta
 
-Historicamente, quando as organizações demandavam maior capacidade de 
-armazenamento de dados ou de poder de processamento para seus sistemas 
-havia duas opções a seguir: adquirir mais *hardware* ou tornar a operação 
-de tecnologia da informação (TI) mais eficiente (...). Ambas as opções 
-implicavam em aumentos significativos do s custos de aquisição, implantação, 
-operação e manutenção do *hardware* e de sua infraestrutura de rede.
-
-## Objetivos
-
-Essa seção discute os objetivos do trabalho. Inicialmente é descrito o 
-objetivo geral com o desígnio de apresentar a extensão do projeto. 
-Em seguida são abordados os objetivos específicos que visam tratar 
-das contribuições propostas.
-
-### Objetivo Geral
-
-Com o objetivo de maximizar as vantagens do uso de infraestruturas de
-Computação em Nuvem para execução de testes automáticos de *software*, 
-esse trabalho procura desenvolver um *framework* para automatizar o 
-processo de distribuição, controle de execução, coleta e apresentação 
-dos resultados da execução de testes de unidade de *software*.
-
-### Objetivos Específicos
-
-Pretende-se especificamente através dessa pesquisa alcançar os seguintes 
-objetivos específicos:
-
-1. Arquitetar uma abordagem para execução distribuída de conjuntos de 
-testes de *software* oferecendo baixa intrusividade, simplicidade e fácil 
-manutenção e alta flexibilidade;
-
-2. Desenvolver um protótipo de *framework* baseada na arquitetura proposta 
-para execução distribuída de conjuntos de testes de *software* na nuvem;
-
-3. Avaliar experimentalmente a abordagem proposta utilizando o protótipo 
-desenvolvido em uma infraestrutura de computação distribuída;
-
-4. Documentar o trabalho desenvolvido e publicar os resultados obtidos em 
-eventos.
-```
-
-A imagem a seguir mostra o texto no [[gedit|Editores#gedit]] (editor de texto do linux). Na parte inferior (*terminal*) foram executados dois comandos: o primeiro para gerar o pdf, e o segundo para abrir o pdf gerado.
-
-![](imagens/apresentacao-trabalho-academico-no-gedit.png)
-
-- Veja o resultado do PDF gerado com esse conteúdo: [xxx-Monografia-projeto.pdf](assets/apresentacao/xxx-Monografia-projeto.pdf)
-
-Características do PDF gerado:
-
-- Sumário criado automaticamente
-- Capítulos, títulos, espaçamento e paginação formatados segundos as normas da ABNT
-- A capa e folha de rosto estão com dados padrões que necessitam atualização
-
-## Atualizando dados da capa e folha de rosto
-
-As informações como *Nome do Autor, Orientador, Título do trabalho* etc., não são digitas no texto. Elas são fornecidas através da edição do arquivo `configuracao.pdf`. Esse arquivo contém um Formulário, que o usuário deve preencher com as informações corretas.
-
-A imagem a seguir mostra a edição do arquivo `configuracao.pdf`:
-
-![](imagens/apresentacao-editando-configuracao-pdf.png)
-
-- Veja o resultado do PDF gerado após edição da configuração: [xxx-Dissertacao-projeto.pdf](assets/apresentacao/xxx-Dissertacao-projeto.pdf)
-
-Características do PDF gerado:
-
-- A capa e folha de rosto estão atualizadas com os dados fornecidos através do formulário
-- O nome do arquivo mudou para representar um projeto de dissertação (alterado na configuração também)
-
-## Citações e referências
-
-A ferramenta também possibilita facilidades para realizar citações e elabora a seção de Referências automaticamente, formatadas segundo as normas da ABNT.
-
-# Ajuda e Suporte à ferramenta
-
-- Informações sobre como utilizar a ferramenta podem ser acessadas no [wiki do projeto](https://github.com/abntex/limarka/wiki).
-- [Vários vídeos foram criados para ensinar sua utilização](https://www.youtube.com/playlist?list=PLTnAY6TvPRKK6OgGYy3UA0oFdfCfRZesY).
+- Este site contém a Ajuda do sistema, a ordem das páginas mostra como Instalar e utilizar o limarka.
+- Caso necessite de auxílio Humano, acesse o chat da ferramenta: [![Join the chat at https://gitter.im/abntex/limarka](https://badges.gitter.im/abntex/limarka.svg)](https://gitter.im/abntex/limarka?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+- [Vários vídeos foram criados para ensinar a utilização do limarka](https://www.youtube.com/playlist?list=PLTnAY6TvPRKK6OgGYy3UA0oFdfCfRZesY).
 
 ## Sobre a ferramenta
 
@@ -111,8 +39,6 @@ A ferramenta também possibilita facilidades para realizar citações e elabora 
 - Ela funciona no Linux, Windows e OSX.
 - Você é Professor, Estudante, Desenvolvedor Ruby ou Usuário Latex? [Veja como você pode contribuir com o projeto](https://github.com/abntex/limarka#contribuindo-com-o-projeto).
 
-## Público alvo da ferramenta
-
-O público alvo da ferramenta são alunos dos cursos de tecnologia, e que estão necessitando escrever um trabalho de conclusão de curso ou relatórios para disciplinas.
+O público alvo da ferramenta são alunos com afinidade com tecnologias, e que estão necessitando escrever relatórios para disciplinas ou um trabalho de conclusão de curso.
 
 [![Próxima página](imagens/proxima-pagina.png)](Instalação-Visão-Geral)

@@ -52,3 +52,4 @@ Sugestões:
     * O login e a senha são apresentadas [no mesmo site](http://www.osboxes.org/ubuntu).
 * Depois de baixado a máquina virtual, abra ela com o Virtual Box. Depois siga as instruções de instalação no linux normalmente.
 
+[![Próxima página](imagens/proxima-pagina.png)](Baixando-um-modelo-de-projeto)

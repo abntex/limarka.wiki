@@ -46,6 +46,12 @@ Formatação: *palavras em itálico*, **palavras em negrito**.
 
 **Normas da ABNT**: O negrito não é obrigatório. Se desejar pode utilizar apenas itálico para destacar as palavras.
 
+# Travessão
+
+```
+Texto -- exemplo de travessão.
+```
+
 # Listas
 
 ## Listas não ordenadas
