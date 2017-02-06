@@ -1,6 +1,6 @@
 # Artigos
 
-- [Limarka: making possible Brazilian students writing dissertation and thesis with Markdown](http://joss.theoj.org/papers/5aa10bb69bfbfc3faa0b799f9654e0c1) - The Journal of Open Source Software
+- [Limarka: making possible Brazilian students writing dissertation and thesis with Markdown](http://joss.theoj.org/papers/5aa10bb69bfbfc3faa0b799f9654e0c1) - *The Journal of Open Source Software*
 
 
 # Objetivos da pesquisa
