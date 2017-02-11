@@ -123,13 +123,23 @@ Inclusive dentro do parágrafo, como podemos ver: \sqrt{81}.
 
 As normas da ABNT exigem que as Figuras e Tabelas obrigatoriamente possuam legenda, fonte e sejam referenciadas o mais próximo possível.
 
-**IMPORTANTE**: Infelizmente a sintaxe do Markdown não é expressiva suficientemente para atender essas exigências para as Imagens e Tabelas. A solução temporária é incluir e referenciar **as imagens e tabelas através de códigos em Latex**.
+**IMPORTANTE**: Infelizmente a sintaxe do Markdown não é expressiva suficientemente para atender essas exigências para as Imagens e Tabelas. A solução temporária *era* incluir e referenciar **as imagens e tabelas através de códigos em Latex**. No entanto, com a criação do filtro [pandoc_abnt](https://github.com/limarka/pandoc_abnt) agora é possível utilizar uma sintaxe mais simples para imagens.
 
 As seções seguintes apresentam como inserir Imagens e Tabelas com o abnTeX2 para produzir documentos em conformidade com a ABNT.
 
 # Figuras
 
 As Figuras deverão ser salvas no diretório `imagens` e **incluídas**, **referenciadas** e **descritas** com código Latex.
+
+```
+![Título](imagens/passaro.png){#passarinho width=30%}
+
+Fonte: Autor.
+
+Ver \autoref{passarinho}.
+```
+
+**OBS**: Essa sintaxe funciona a partir da versão `v0.7.0` do limarka, com pandoc_abnt `v0.1.2`.
 
 ## Figura segundo as normas da ABNT
 
