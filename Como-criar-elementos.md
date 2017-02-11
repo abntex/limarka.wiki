@@ -131,6 +131,18 @@ As seções seguintes apresentam como inserir Imagens e Tabelas com o abnTeX2 pa
 
 As Figuras deverão ser salvas no diretório `imagens` e **incluídas**, **referenciadas** e **descritas** com código Latex.
 
+
+```
+![Título](imagens/imagempng){#rotulo width=100%}
+
+Fonte: Autor.
+
+Ver \autoref{rotulo}.
+```
+
+Nessa sintaxe é importante que `Fonte:` seja digitado no próximo parágrafo após a imagem. O `width` é opcional, equivale ao tamanho da figura. O `autoref` deve ser utilizado no texto para referenciar a imagem através de seu rótulo.
+
+
 ```
 ![Título](imagens/passaro.png){#passarinho width=30%}
 
@@ -138,6 +150,8 @@ Fonte: Autor.
 
 Ver \autoref{passarinho}.
 ```
+
+
 
 **OBS**: Essa sintaxe funciona a partir da versão `v0.7.0` do limarka, com pandoc_abnt `v0.1.2`.
 
