@@ -4,7 +4,7 @@ As instruções apresentadas aqui são para o Linux Ubuntu, a instalação em ou
 
 # Dependências
 
-**OBS**: Recomenda-se [instalar a última versão do pandoc manualmente](http://pandoc.org/installing.html#linux).
+**OBS**: Recomenda-se [instalar a última versão do pandoc manualmente](http://pandoc.org/installing.html#linux). A partir da versão `v0.7.1` o limarka requer pandoc >= `v1.19.1`.
 
 **OBS**: A instalação do texlive (completo ou essencial) costuma demorar vários minutos, ou até horas, dependendo da sua conexão com a internet.
 
