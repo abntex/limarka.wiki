@@ -131,17 +131,29 @@ As seções seguintes apresentam como inserir Imagens e Tabelas com o abnTeX2 pa
 
 As Figuras deverão ser salvas no diretório `imagens` e **incluídas**, **referenciadas** e **descritas** com código Latex.
 
+Segundo as normas da ABNT todas as figuras devem obrigatoriamente:
+
+- Conter uma legenda que a descreva
+- Conter sua fonte
+- Ser referenciada no texto o mais próximo possível (para referenciar é necessário criar um *rótulo*)
+
+
+## Figura sintaxe do Markdown
+
+Nessa sintaxe é necessário que `Fonte:` seja digitado no próximo parágrafo após a imagem. O `width` é opcional, equivale ao tamanho da figura em relação a largura da página. O `\autoref` deve ser utilizado no texto para referenciar a imagem através de seu rótulo.
 
 ```
 ![Título](imagens/imagempng){#rotulo width=100%}
 
 Fonte: Autor.
 
+Referenciando no texto: 
 Ver \autoref{rotulo}.
+Ou 
+Ver Figura \ref{rotulo}.
 ```
 
-Nessa sintaxe é importante que `Fonte:` seja digitado no próximo parágrafo após a imagem. O `width` é opcional, equivale ao tamanho da figura. O `autoref` deve ser utilizado no texto para referenciar a imagem através de seu rótulo.
-
+Exemplo:
 
 ```
 ![Título](imagens/passaro.png){#passarinho width=30%}
@@ -151,19 +163,11 @@ Fonte: Autor.
 Ver \autoref{passarinho}.
 ```
 
+**OBS**: Essa sintaxe funciona a partir da versão `v0.7.0` do limarka, com pandoc_abnt `v0.1.2` ou superior.
 
+## Gerando código latex para incluir e referenciar uma Figura
 
-**OBS**: Essa sintaxe funciona a partir da versão `v0.7.0` do limarka, com pandoc_abnt `v0.1.2`.
-
-## Figura segundo as normas da ABNT
-
-Todas as figuras devem obrigatoriamente:
-
-- Conter uma legenda que a descreva
-- Conter sua fonte
-- Ser referenciada no texto o mais próximo possível (para referenciar é necessário criar um *rótulo*)
-
-## Gerando código para incluir e referenciar uma Figura
+Nas versões do limarka anteriores a `v0.7.0` as figuras eram inseridas com código latex, as seções a seguir descrevem funcionalidades para auxiliar a inserção de figuras com código latex.
 
 ### Informando o arquivo da imagem
 
