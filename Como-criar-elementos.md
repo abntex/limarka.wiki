@@ -95,6 +95,8 @@ b) Segundo item da lista;
 c) Terceiro item da lista.
 ```
 
+O limarka através do subprojeto [pandoc_abnt](https://github.com/limarka/pandoc_abnt) implementa diversas correções automáticas, consulte a documentação desse subprojeto para entendê-las.
+
 # Notas de rodapé
 
 Exemplo de nota de rodapé:
