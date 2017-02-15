@@ -21,9 +21,9 @@ Please report a bug if this causes problems.
 
 ```
 
-Agora edite qualquer arquivo `.md` (pode ser `trabalho-academico.md`) e salve-o. Após o salvamento o PDF do trabalho será gerado automaticamente. O mesmo ocorre se o arquivo `configuracao.pdf` for alterado. 
+Agora edite e salve as alterações de qualquer arquivo `*.md` (pode ser `trabalho-academico.md`) e **aguarde** a geração do PDF que será iniciada automaticamente. O mesmo ocorre se o arquivo `configuracao.pdf` for alterado.
 
-A configuração da geração automática é realizada no arquivo [Guardfile](https://github.com/abntex/trabalho-academico-limarka/blob/master/Guardfile). Para compreender seu funcionamento consulte:
+A configuração da geração automática é realizada no arquivo [Guardfile](https://github.com/abntex/trabalho-academico-limarka/blob/master/Guardfile). Caso deseje compreender seu funcionamento consulte:
 
 - https://github.com/guard/guard-shell#readme
 - https://github.com/guard/guard#readme
