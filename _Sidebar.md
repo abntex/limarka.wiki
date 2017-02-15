@@ -54,6 +54,7 @@
 
 **Usuários Avançados**
 
+* [[Compilação automática]]
 * [[Ajuda offline]]
 * [[Comandos]]
 * [[Esqueleto]]
