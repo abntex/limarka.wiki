@@ -1,3 +1,5 @@
+**Este experimento encontra-se encerrado.**.
+
 # Convite e instruções para execução do experimento
 
 O limarka é fruto de uma [pesquisa de mestrado](https://github.com/edusantana/dissertacao-limarka), e estamos convidado-o a contribuir com ela: *você gostaria de contribuir com a pesquisa realizando este experimento*?
