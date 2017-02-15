@@ -1,11 +1,10 @@
 # Geração automática do PDF ao editar o arquivo texto
 
-O modelo oficial possui permite a geração automática do PDF ao alterar (salvar) um arquivo.
+O modelo oficial possui permite a geração automática do PDF ao salvar as alterações dos arquivos.
 
 Para isso é necessário instalar o guard:
 
-    sudo gem install guard
-    sudo gem install guard-shell
+    sudo gem install guard guard-shell
 
 Em seguida execute o `guard` (ignore os erros):
 
