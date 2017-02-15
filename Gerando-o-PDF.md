@@ -60,5 +60,4 @@ Caso você esteja utilizando linhas de comando no Ubuntu, o comando `xdg-open` �
 
 Você também pode abrir no gerenciador de arquivos.
 
-
-[![Próxima página](imagens/proxima-pagina.png)](Editando-o-texto)
+[![Próxima página](imagens/proxima-pagina.png)](Chat-do-limarka)
