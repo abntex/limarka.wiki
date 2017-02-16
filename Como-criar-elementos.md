@@ -54,7 +54,7 @@ Texto -- exemplo de travessão.
 
 # Comentários
 
-Os comentários notas invisíveis são conteúdos que não irão aparecer no texto. Você pode utilizá-los para adicionar lembretes, informações adicionais, textos dos textos citados, etc. Veja a sintaxe através do seguinte exemplo:
+Os comentários ou notas invisíveis são conteúdos que não irão aparecer no texto. Você pode utilizá-los para adicionar lembretes, informações adicionais, textos dos textos citados, etc. Veja a sintaxe através do seguinte exemplo:
 
 ```
 <!-- Lembra de adicionar uma imagem aqui -->
