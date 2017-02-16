@@ -440,12 +440,12 @@ Para saber como incluir rótulo em seções consulte:
 
 - A **seção** \ref{sec:exemplo-de-rotulo} ou  
 - ou \autoref{sec:exemplo-de-rotulo} ou ainda
-- \Autoref{sec:exemplo-de-rotulo} - \nameref{sec:exemplo-de-rotulo}
+- \autoref{sec:exemplo-de-rotulo} - \nameref{sec:exemplo-de-rotulo}
 
 Os rótulos de capítulos são similares, consulte o Capítulo \ref{cap:rotulos}
 ```
 
-Os comandos `\ref`, `\autoref` e `\nameref` são instruções Latex. Para saber mais opções consulte documentações específicas: [Labels_and_Cross-referencing](https://en.wikibooks.org/wiki/LaTeX/Labels_and_Cross-referencing#The_hyperref_package) e [hyperref](https://www.ctan.org/pkg/hyperref).
+Os comandos `\ref`, `\autoref`, e `\nameref` são instruções Latex. Para saber mais opções consulte documentações específicas: [Labels_and_Cross-referencing](https://en.wikibooks.org/wiki/LaTeX/Labels_and_Cross-referencing#The_hyperref_package) e [hyperref](https://www.ctan.org/pkg/hyperref).
 
 # Anexos e Apêndices
 
