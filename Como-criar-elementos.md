@@ -155,7 +155,7 @@ Segundo as normas da ABNT todas as figuras devem obrigatoriamente:
 
 Nessa sintaxe é necessário que `Fonte:` seja digitado no próximo parágrafo após a imagem. O `width` é opcional, equivale ao tamanho da figura em relação a largura da página. O `\autoref` deve ser utilizado no texto para referenciar a imagem através de seu rótulo.
 
-```
+```markdown
 ![Título](imagens/imagem.png){#rotulo width=100%}
 
 Fonte: Autor.
