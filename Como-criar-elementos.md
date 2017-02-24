@@ -153,10 +153,10 @@ Segundo as normas da ABNT todas as figuras devem obrigatoriamente:
 
 ## Figura sintaxe do Markdown
 
-Nessa sintaxe é necessário que `Fonte:` seja digitado no próximo parágrafo após a imagem. O `width` é opcional, equivale ao tamanho da figura em relação a largura da página. O `\autoref` deve ser utilizado no texto para referenciar a imagem através de seu rótulo.
+Nessa sintaxe é necessário que `Fonte:` seja digitado no próximo parágrafo após a imagem. O `largura` é opcional, equivale ao tamanho da figura em relação a largura da página. O `\autoref` deve ser utilizado no texto para referenciar a imagem através de seu rótulo.
 
 ```markdown
-![Título](imagens/imagem.png){#rotulo width=100%}
+![Título](imagens/imagem.png){#rotulo largura=100%}
 
 Fonte: Autor.
 
@@ -169,7 +169,7 @@ Ver Figura \ref{rotulo}.
 Exemplo:
 
 ```
-![Título](imagens/passaro.png){#passarinho width=30%}
+![Título](imagens/passaro.png){#passarinho largura=30%}
 
 Fonte: Autor.
 
