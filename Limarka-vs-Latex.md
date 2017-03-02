@@ -21,7 +21,7 @@ Se você respondeu afirmativamente a algumas dessas perguntas, aprender uma ling
 
 # O seu trabalho é na área de Matemática?
 
-Se o seu trabalho é da área de Matemática e provavelmente irá escrever várias fórmulas e teoremas, provavelmente o Latex é a melhor opção para você. As ferramentas disponíveis atualmente ofertam diversas funcionalidades para facilitar a produção do seu trabalho.
+Se o seu trabalho é da área de Matemática e provavelmente irá escrever várias fórmulas e teoremas, provavelmente o Latex é a melhor opção para você. Os editores disponíveis atualmente ofertam diversas funcionalidades para facilitar a produção do seu trabalho.
 
 # Qual a relação do limarka com o abnTeX?
 
