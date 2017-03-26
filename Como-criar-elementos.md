@@ -289,6 +289,26 @@ Consulte:
 
 # Tabelas
 
+## Tabelas em Markdown
+
+Exemplo de utilização de sintaxe de tabela:
+
+```
+: Perfil dos voluntários do experimento \label{tabperfil}
+
+|Vol.|Formação acadêmica           |Experiência c/ Latex| Expeiência c/ Markdown|
+|:-:|:----------------------------:|:------------------:|:--------------------:|
+|1  |Ciência da Computação         |ShareLatex          | Readme/Github|
+|2  |Engenharia da Computação      |Viu prof. utilizando|-|
+|3  |Engenheiro elétrico (mestrando)|Utiliza para tudo  |-|
+
+Fonte: Autor.
+
+Referenciando a tabela: \autoref{tabperfil}
+```
+
+## Tabelas em Latex
+
 As tabelas deverão ser **incluídas** e **referenciadas** com código Latex.
 
 Invoque o comando `limarka tab` para criar um código inicial para uma tabela.
@@ -376,7 +396,52 @@ O seguinte código gera o cronograma acima:
       \legend{Fonte: Autor.}
     \end{table}
 
+## Quadro
+
+Sintaxe de quadro:
+
+```
+Quadro nome-do-quadro: Título do quadro
+
+QUALQUER TABELA AQUI
+
+Fonte: Texto da fonte.
+
+Para referenciar o quadro: \autoref{nome-do-quadro}
+```
+
+
+Exemplo de quadro:
+
+```
+Quadro perfil: Perfil dos voluntários do experimento
+
+|Vol.|Formação acadêmica           |Experiência c/ Latex| Expeiência c/ Markdown|
+|:-:|:----------------------------:|:------------------:|:--------------------:|
+|1  |Ciência da Computação         |ShareLatex          | Readme/Github|
+|2  |Engenharia da Computação      |Viu prof. utilizando|-|
+|3  |Engenheiro elétrico (mestrando)|Utiliza para tudo  |-|
+
+Fonte: Autor.
+
+Para referenciar esse quadro: \autoref{perfil}
+```
+
 ## Cronograma com atividades
+
+```
+Quadro cronograma: Cronograma de atividades
+
+| Fase | Março | Abril | Maio | Junho |
+|:----:| :----:|:-----:|:----:|:-----:|
+| 1    | X     |  X    |      |       |
+
+Fonte: Autor.
+
+Para referenciar esse quadro no texto: \autoref{cronograma}
+```
+
+### Cronograma com Latex
 
 ![cronograma2](imagens/cronograma-atividades.png)
 
@@ -399,10 +464,6 @@ O seguinte código gera o cronograma acima:
       \end{tabular}
       \legend{Fonte: Autor.}
     \end{table}
-
-
-
-
 
 # Referências
 
