@@ -419,8 +419,8 @@ Quadro perfil: Perfil dos voluntários do experimento
 |Vol.|Formação acadêmica           |Experiência c/ Latex| Expeiência c/ Markdown|
 |:-:|:----------------------------:|:------------------:|:--------------------:|
 | 1  |Ciência da Computação         |ShareLatex          | Readme/Github|
-|\hline 2  |Engenharia da Computação      |Viu prof. utilizando|-|
-|\hline 3  |Engenheiro elétrico (mestrando)|Utiliza para tudo  |-|
+| 2  |Engenharia da Computação      |Viu prof. utilizando|-|
+| 3  |Engenheiro elétrico (mestrando)|Utiliza para tudo  |-|
 
 Fonte: Autor.
 
@@ -428,6 +428,19 @@ Para referenciar esse quadro: \autoref{perfil}
 ```
 
 Para adicionar linhas horizotais, inicie a primeira coluna com `\hline ` a partir da segunda linha:
+
+
+```
+Quadro perfil2: Perfil dos voluntários do experimento
+
+|Vol.|Formação acadêmica           |Experiência c/ Latex| Expeiência c/ Markdown|
+|:-:|:----------------------------:|:------------------:|:--------------------:|
+| 1  |Ciência da Computação         |ShareLatex          | Readme/Github|
+|\hline 2  |Engenharia da Computação      |Viu prof. utilizando|-|
+|\hline 3  |Engenheiro elétrico (mestrando)|Utiliza para tudo  |-|
+
+Fonte: Autor.
+```
 
 
 ![Quadros são exibidos com linhas verticais](imagens/quadros-perfil.png)
