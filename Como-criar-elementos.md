@@ -427,6 +427,10 @@ Fonte: Autor.
 Para referenciar esse quadro: \autoref{perfil}
 ```
 
+![Quadros são exibidos com linhas verticais](imagens/quadro-perfil.png)
+
+Para adicionar linhas horizotais, inicie a primeira coluna com `\hline `
+
 ## Cronograma com atividades
 
 ```
