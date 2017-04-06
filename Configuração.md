@@ -50,6 +50,8 @@ siglas:
 
 Explicação: `s` (sigla). `d` (descrição).
 
+Caso esteja utilizando siglas grandes, [será necessário incluir espaços horizontais manualmente para mantê-las alinhadas](https://github.com/abntex/limarka/issues/139).
+
 ## Lista de tabelas
 
 Para habilitar a lista de tabelas:
