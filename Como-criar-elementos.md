@@ -527,6 +527,23 @@ Os rótulos de capítulos são similares, consulte o Capítulo \ref{cap:rotulos}
 
 Os comandos `\ref`, `\autoref`, e `\nameref` são instruções Latex. Para saber mais opções consulte documentações específicas: [Labels_and_Cross-referencing](https://en.wikibooks.org/wiki/LaTeX/Labels_and_Cross-referencing#The_hyperref_package) e [hyperref](https://www.ctan.org/pkg/hyperref).
 
+# Capítulos ou seções não numeradas
+
+Para criar um capítulo não numerado utilize `{-}` após o título do capítulo:
+
+```
+# Introdução {-}
+
+Texto da introdução, capítulo não numerado.
+
+# Primeiro capítulo
+
+Texto do primeiro capítulo aqui.
+```
+
+![introducao-nao-numerada](https://cloud.githubusercontent.com/assets/3603111/24776671/3717cf72-1af8-11e7-9a74-dbde04561bf4.png)
+
+
 # Anexos e Apêndices
 
 Os anexos e apêndices são digitados nos arquivos `anexos.md` e `apendices.md` respectivamente. A sintaxe de edição é semelhante ao do arquivo `trabalho-academico.md`. A diferença é que nesses arquivos os capítulos tornam-se Anexos ou Apêndices.
