@@ -21,6 +21,7 @@ Para instalar o limarka digite em um terminal:
 **Altere o caminho para corresponder ao arquivo da sua instalação**:
 
     setx PANDOC_ABNT_BAT C:\Ruby23\bin\pandoc_abnt.bat
+    Ou
     setx PANDOC_ABNT_BAT C:\Ruby23-x64\bin\pandoc_abnt.bat
 
 - **Feche o terminal**, abra outro e verifique que a configuração foi realizada: `echo %PANDOC_ABNT_BAT%`
