@@ -14,6 +14,13 @@ Para instalar o limarka digite em um terminal:
 
         gem install limarka
 
+## PANDOC_ABNT_BAT
+
+**IMPORTANTE**: Para executar o limarka no Windows é necessário configurar a variável de ambiente `PANDOC_ABNT_BAT` apontando para o local do arquivo `pandoc_abnt.bat`. [Sem essa configuração o pandoc não encontrará este filtro](https://github.com/abntex/limarka/issues/143).
+
+- `setx PANDOC_ABNT_BAT C:\Ruby23\bin\pandoc_abnt.bat`  -- altere o caminho para corresponder ao arquivo da sua instalação
+- **Feche o terminal**, abra outro e verifique que a configuração foi realizada: `echo %PANDOC_ABNT_BAT%`
+
 ## Demora na primeira execução no Windows
 
 No Windows a primeira compilação do latex com o MiKTeX baixará o abnTeX e todas suas dependências, o que irá demorar alguns minutos. O limarka não irá apresentar nenhuma informação disso, apenas parecerá que não responde. Fique atento para este fato.
