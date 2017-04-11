@@ -53,9 +53,10 @@
 * [[Cronograma]]
 -->
 
+
 **Usuários Avançados**
 
-* [[Perguntas frequentes]]
+* [[Configurações avançadas]]
 * [[Compilação automática]]
 * [[Ajuda offline]]
 * [[Comandos]]
