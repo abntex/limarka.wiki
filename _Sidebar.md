@@ -55,6 +55,7 @@
 
 **Usuários Avançados**
 
+* [[Perguntas frequentes]]
 * [[Compilação automática]]
 * [[Ajuda offline]]
 * [[Comandos]]
