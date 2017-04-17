@@ -6,8 +6,7 @@ Nesta seção apresenta-se como criar algoritmos no Limarka, utilizando códigos
 
 Neste exemplo, utilizaremos a biblioteca `algorithm2e`, porém existem diversas outras como `algorithm` (Básica), `algorithms`, `algorithmicx` e `algpseudocode`. Cada uma possui suas peculiaridades de configurações e estilização.
 
-A [documentação da biblioteca trás todos os comandos e exemplos de utilização](https://www.tug.org/texlive/Contents/live/texmf-dist/doc/latex/algorithm2e/algorithm2e.pdf), recomendo consultá-la quando surgir algum problema.
-
+A [documentação da biblioteca trás todos os comandos e exemplos de utilização](https://www.tug.org/texlive/Contents/live/texmf-dist/doc/latex/algorithm2e/algorithm2e.pdf), é recomendável a sua leitura.
 O primeiro passo é editar o aquivo `latexcustomizacao.sty` e adicionar a importação:
 
 ```
