@@ -37,12 +37,9 @@
 
 **Latex**
 
+* [[Detectando-erros]]
 * [[Customizando o template]]
 * [[Elementos em Latex]]
-
-**Tratando erros**
-
-* [[Detectando-erros]]
 
 **A Pesquisa**
 
