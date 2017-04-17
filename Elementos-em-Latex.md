@@ -2,7 +2,7 @@ O propósito desta página é reunir informações sobre como implementar elemen
 
 # Algoritmos
 
-Nesta seção alguém relata como escreveu algoritmos no trabalho.
+Nesta seção apresenta-se como criar algoritmos no Limarka, utilizando códigos Latex:
 
 No meu caso, utilizei a biblioteca `algorithm2e`, porém existe a `algorithm` (Básica), `algorithms`, `algorithmicx` e `algpseudocode`. Cada uma possui suas peculiaridades. Eu acho a `algorithm2e` mais fácil de entender e o código gerado fica mais bonito. 
 
