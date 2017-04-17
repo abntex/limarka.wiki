@@ -2,10 +2,11 @@ O propósito desta página é reunir informações sobre como implementar elemen
 
 # Algoritmos
 
-> @edusantana  No meu caso, utilizei a biblioteca `algorithm2e`, porém existe a `algorithm` (Básica), `algorithms`, `algorithmicx` e `algpseudocode`. Cada uma possui suas peculiaridades. Eu acho a `algorithm2e` mais fácil de entender e o código gerado fica mais bonito. 
+Nesta seção alguém relata como escreveu algoritmos no trabalho.
+
+No meu caso, utilizei a biblioteca `algorithm2e`, porém existe a `algorithm` (Básica), `algorithms`, `algorithmicx` e `algpseudocode`. Cada uma possui suas peculiaridades. Eu acho a `algorithm2e` mais fácil de entender e o código gerado fica mais bonito. 
 
 A [documentação da biblioteca trás todos os comandos e exemplos de utilização](https://www.tug.org/texlive/Contents/live/texmf-dist/doc/latex/algorithm2e/algorithm2e.pdf), recomendo dar uma nela quando surgir algum problema.
-
 
 Bom, o primeiro passo é editar o aquivo `latexcustomizacao.sty` e adicionar o import:
 
