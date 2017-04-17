@@ -35,6 +35,11 @@
 * [[Adicionando referências]]
 * [[Citando as referências]]
 
+**Latex**
+
+* [[Customizando o template]]
+* [[Elementos em Latex]]
+
 **Tratando erros**
 
 * [[Detectando-erros]]
@@ -63,7 +68,6 @@
 * [[Esqueleto]]
 * [[Configuração]]
 * [[Templates]]
-* [[Customizando o template]]
 * [[Performance]]
 * [[Edição no emacs]]
 
