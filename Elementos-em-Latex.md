@@ -91,4 +91,4 @@ Observações:
 
 - É possível utilizar o `\listofalgorithms` (como o list of figures) normalmente no início do documento. A descrição do algoritmo no list será o texto introduzido em `\caption{}` de cada algoritmo:
 
-![](http://imgh.us/Captura_de_Tela_(274).png)
+![](https://i.imgur.com/ghng8Ag.png)
