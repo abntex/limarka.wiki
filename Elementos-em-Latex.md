@@ -99,4 +99,4 @@ Observações:
 
 - A Lista de algoritmos é gerado com os conteúdos de `\caption{}`:
 
-![](https://i.imgur.com/ghng8Ag.png)
+![](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/listas-de-algoritmos.png)
