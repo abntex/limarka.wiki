@@ -100,4 +100,4 @@ Observações:
              
 - Para mais detalhes de personalização, consultar a [documentação](https://www.tug.org/texlive/Contents/live/texmf-dist/doc/latex/algorithm2e/algorithm2e.pdf).
 
-- Os comandos de atribuição e invocação de funções podem ser escritos naturalmente no bloco do algoritmo,  desde que circundados por $ (`$ N = 2 $`) e SEMPRE termine com o `;` (caso não adicionar o ponto e virgula, as instruções serão geradas na frente da instrução anterior), utilizando as marcações LaTeX padrão, como `\leftarrow`,  `\neq`, `\bf`, etc.
+- Os comandos de atribuição e invocação de funções podem ser escritos naturalmente no bloco do algoritmo,  desde que circundados por `$` (`$ N = 2 $`) e SEMPRE termine com o `;` (caso não adicionar o ponto e virgula, as instruções serão geradas na mesma linha da instrução anterior), utilizando as marcações LaTeX padrão, como `\leftarrow`,  `\neq`, `\bf`, etc.
