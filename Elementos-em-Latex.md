@@ -159,3 +159,17 @@ Outro exemplo:
 ## Ajuda
 
 - [Documentação oficial - subfigure.pdf](http://mirrors.ctan.org/obsolete/macros/latex/contrib/subfigure/subfigure.pdf)
+
+# Autoref em maiúsculo
+
+Ao utilizar \autoref{label} um texto é gerado conforme o tipo do label: Capítulo, Apêndice, seção, etc. Por padrão o texto de seção é gerado em minúsculo e de capítulo é gerado em maiúsculo. Você pode alterar o texto que será gerado da seguinte forma:
+
+```tex
+% Especifica o texto que será utilizado pelo \autoref
+\addto\extrasbrazil{%
+\def\chaptername{Capítulo}
+\def\sectionautorefname{Seção}%
+\def\subsectionautorefname{Subseção}%
+\def\subsubsectionname{Subseção}
+}
+```
