@@ -12,10 +12,10 @@ O primeiro passo é editar o aquivo `latexcustomizacao.sty` e adicionar a import
 
 ```latex
 \usepackage[ruled,vlined]{algorithm2e}
-\renewcommand{\listalgorithmcfname}{Lista de algoritmos}%
-\renewcommand{\algorithmautorefname}{Algoritmo}%
+\renewcommand{\algorithmautorefname}{Algoritmo}% para utilizar \autoref
 
-% Configuração para gerar a lista de algoritmos
+% Adicione o trecho a seguir somente se desejar incluir uma Lista de algoritmos (opcional)
+\renewcommand{\listalgorithmcfname}{Lista de algoritmos}%
 \renewcommand{\listasdousuario}{
   \pdfbookmark[0]{\listalgorithmcfname}{loa}
   \listofalgorithms
@@ -23,7 +23,7 @@ O primeiro passo é editar o aquivo `latexcustomizacao.sty` e adicionar a import
 }
 ```
 
-As instruções dentro do [ ] são os parâmetros de estilização da biblioteca, neste caso, estamos adicionando as linhas de intervalo das instruções e o cabeçalho. Porém poderíamos adicionar `linesnumbered` para numerar as linhas, `boxed` para fechar o algoritmo em um caixa e etc.
+As instruções dentro do [ ] (`ruled,vlined`) são os parâmetros de estilização da biblioteca, neste caso, estamos adicionando as linhas de intervalo das instruções e o cabeçalho. Porém poderíamos adicionar `linesnumbered` para numerar as linhas, `boxed` para fechar o algoritmo em um caixa e etc.
 
 
 Para utilizar no texto, basta invocar um `\begin{algorithm}[H]`  (o parâmetro H força o algoritmo a aparecer onde é invocado no texto):
@@ -54,6 +54,11 @@ Resultado:
 
 ![](https://files.gitter.im/abntex/limarka/JVNz/Captura-de-Tela-_271_.png)
 
+A Lista de algoritmos é gerado com os conteúdos de `\caption{}`:
+
+![](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/listas-de-algoritmos.png)
+
+## Comandos para escrita dos algoritmos
 
 Os comandos que podem ser utilizados estão na documentação, mas segue abaixo um pequeno resumo de alguns dos mais úteis:
 
@@ -95,8 +100,13 @@ Observações:
              
 - Para mais detalhes de personalização, consultar a [documentação](https://www.tug.org/texlive/Contents/live/texmf-dist/doc/latex/algorithm2e/algorithm2e.pdf).
 
-- Os comandos de atribuição e invocação de funções podem ser escritos naturalmente no bloco do algoritmo,  desde que circundados por $ (`$ N = 2 $`) e SEMPRE termine com o `;` (caso não adicionar o ponto e virgula, as instruções serão geradas na frente da instrução anterior), utilizando as marcações LaTeX padrão, como `\leftarrow`,  `\neq`, `\bf`, etc.
+- Os comandos de atribuição e invocação de funções podem ser escritos naturalmente no bloco do algoritmo,  desde que circundados por `$` (`$ N = 2 $`) e SEMPRE termine com o `;` (caso não adicionar o ponto e virgula, as instruções serão geradas na mesma linha da instrução anterior), utilizando as marcações LaTeX padrão, como `\leftarrow`,  `\neq`, `\bf`, etc.
 
-- A Lista de algoritmos é gerado com os conteúdos de `\caption{}`:
+# Hifenização
 
-![](https://i.imgur.com/ghng8Ag.png)
+Para evitar Hifenização nas palavras adicione o seguinte código no `latexcustomizacao.sty` e inclua suas palavras na lista. Consulte [ajuda](https://en.wikibooks.org/wiki/LaTeX/Text_Formatting#Hyphenation) se necessário.
+
+```
+% Hifenizacao - Colocar lista de palavras que não devem ser separadas e que não estão no dicionario português.
+\hyphenation{ Markdown Asciidoc }
+```
