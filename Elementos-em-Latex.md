@@ -23,7 +23,7 @@ O primeiro passo é editar o aquivo `latexcustomizacao.sty` e adicionar a import
 }
 ```
 
-As instruções dentro do [ ] são os parâmetros de estilização da biblioteca, neste caso, estamos adicionando as linhas de intervalo das instruções e o cabeçalho. Porém poderíamos adicionar `linesnumbered` para numerar as linhas, `boxed` para fechar o algoritmo em um caixa e etc.
+As instruções dentro do [ ] (`ruled,vlined`) são os parâmetros de estilização da biblioteca, neste caso, estamos adicionando as linhas de intervalo das instruções e o cabeçalho. Porém poderíamos adicionar `linesnumbered` para numerar as linhas, `boxed` para fechar o algoritmo em um caixa e etc.
 
 
 Para utilizar no texto, basta invocar um `\begin{algorithm}[H]`  (o parâmetro H força o algoritmo a aparecer onde é invocado no texto):
