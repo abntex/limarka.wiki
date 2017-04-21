@@ -30,7 +30,7 @@ Para utilizar no texto, basta invocar um `\begin{algorithm}[H]`  (o parâmetro H
 
 ```latex
 \begin{algorithm}[H]
-
+\caption{Como escrever algoritmos  em \LaTeX2e\label{meualgoritmo}}
 	\KwData{\Delta i, S}
 	\KwResult{N}
 		\While{\Delta i > N}{
@@ -45,8 +45,6 @@ Para utilizar no texto, basta invocar um `\begin{algorithm}[H]`  (o parâmetro H
 			
 			$N \leftarrow N + 1$ \;
 		}
-		
-\caption{Como escrever algoritmos  em \LaTeX2e\label{meualgoritmo}}
 \end{algorithm}
 
 Referenciando-o no texto \autoref{meualgoritmo}.
