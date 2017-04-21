@@ -58,7 +58,7 @@ A Lista de algoritmos é gerado com os conteúdos de `\caption{}`:
 
 ![](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/listas-de-algoritmos.png)
 
-## Comandos
+## Comandos para escrita dos algoritmos
 
 Os comandos que podem ser utilizados estão na documentação, mas segue abaixo um pequeno resumo de alguns dos mais úteis:
 
