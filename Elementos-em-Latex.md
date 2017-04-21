@@ -138,6 +138,24 @@ Apresentação das figuras:
 
 ![](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/subfiguras.png)
 
+Outro exemplo:
+
+```tex
+\begin{figure}[htbp]
+  \caption{Soluções onerosas de formatações extraídos de TCCs reais durante o processo de Orientação\label{fig:problemas:formatacao}}
+  \centering
+  \subfloat[Tentativa de implementar espaçamento de títulos]{{\includegraphics[width=8cm]{imagens/problema-sem-numeracao-sem-estilo.png} }}%
+  \quad
+  \subfloat[Tentativa de realizar quebra de página]{{\includegraphics[width=7cm]{imagens/problema-referencias-quebra-de-pagina-com-enters.png} }}%
+  \quad
+  \subfloat[Sumário elaborado manualmente]{{\includegraphics[width=8cm]{imagens/problema-sumario-nao-automatizado.png} }}%
+  \legend{Fonte: Autor.}
+\end{figure}
+```
+
+![](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/subfiguras2.png)
+
+
 ## Ajuda
 
 - [Documentação oficial - subfigure.pdf](http://mirrors.ctan.org/obsolete/macros/latex/contrib/subfigure/subfigure.pdf)
