@@ -8,10 +8,19 @@ Neste exemplo, utilizaremos a biblioteca `algorithm2e`, porém existem diversas 
 
 A [documentação da biblioteca trás todos os comandos e exemplos de utilização](https://www.tug.org/texlive/Contents/live/texmf-dist/doc/latex/algorithm2e/algorithm2e.pdf), é recomendável a sua leitura.
 
-O primeiro passo é editar o aquivo `latexcustomizacao.sty` e adicionar a importação:
+O primeiro passo é editar o aquivo `latexcustomizacao.sty` e adicionar a importação e o código para geração da lista (opcional):
 
 ```
 \usepackage[ruled,vlined]{algorithm2e}
+\renewcommand{\listalgorithmcfname}{Lista de algoritmos}%
+\renewcommand{\algorithmautorefname}{Algoritmo}%
+
+% Configuração para gerar a lista de algoritmos
+\renewcommand{\listasdousuario}{
+  \pdfbookmark[0]{\listalgorithmcfname}{loa}
+  \listofalgorithms
+  \cleardoublepage
+}
 ```
 
 As instruções dentro do [ ] são os parâmetros de estilização da biblioteca, neste caso, estamos adicionando as linhas de intervalo das instruções e o cabeçalho. Porém poderíamos adicionar `linesnumbered` para numerar as linhas, `boxed` para fechar o algoritmo em um caixa e etc.
@@ -37,9 +46,10 @@ Para utilizar no texto, basta invocar um `\begin{algorithm}[H]`  (o parâmetro H
 			$N \leftarrow N + 1$ \;
 		}
 		
-\caption{Como escrever algoritmos  em \LaTeX2e}
+\caption{Como escrever algoritmos  em \LaTeX2e\label{meualgoritmo}}
 \end{algorithm}
 
+Referenciando-o no texto \autoref{meualgoritmo}.
 ```
 
 Resultado: 
