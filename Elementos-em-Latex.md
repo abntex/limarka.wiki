@@ -54,6 +54,9 @@ Resultado:
 
 ![](https://files.gitter.im/abntex/limarka/JVNz/Captura-de-Tela-_271_.png)
 
+A Lista de algoritmos é gerado com os conteúdos de `\caption{}`:
+
+![](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/listas-de-algoritmos.png)
 
 Os comandos que podem ser utilizados estão na documentação, mas segue abaixo um pequeno resumo de alguns dos mais úteis:
 
@@ -96,7 +99,3 @@ Observações:
 - Para mais detalhes de personalização, consultar a [documentação](https://www.tug.org/texlive/Contents/live/texmf-dist/doc/latex/algorithm2e/algorithm2e.pdf).
 
 - Os comandos de atribuição e invocação de funções podem ser escritos naturalmente no bloco do algoritmo,  desde que circundados por $ (`$ N = 2 $`) e SEMPRE termine com o `;` (caso não adicionar o ponto e virgula, as instruções serão geradas na frente da instrução anterior), utilizando as marcações LaTeX padrão, como `\leftarrow`,  `\neq`, `\bf`, etc.
-
-- A Lista de algoritmos é gerado com os conteúdos de `\caption{}`:
-
-![](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/listas-de-algoritmos.png)
