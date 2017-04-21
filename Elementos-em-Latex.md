@@ -99,6 +99,6 @@ Observações:
 
 - Os comandos de atribuição e invocação de funções podem ser escritos naturalmente no bloco do algoritmo,  desde que circundados por $ (`$ N = 2 $`) e SEMPRE termine com o `;` (caso não adicionar o ponto e virgula, as instruções serão geradas na frente da instrução anterior), utilizando as marcações LaTeX padrão, como `\leftarrow`,  `\neq`, `\bf`, etc.
 
-- É possível utilizar o `\listofalgorithms` (como o list of figures) normalmente no início do documento. A descrição do algoritmo no list será o texto introduzido em `\caption{}` de cada algoritmo:
+- A Lista de algoritmos é gerado com os conteúdos de `\caption{}`:
 
 ![](https://i.imgur.com/ghng8Ag.png)
