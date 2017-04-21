@@ -12,10 +12,10 @@ O primeiro passo é editar o aquivo `latexcustomizacao.sty` e adicionar a import
 
 ```latex
 \usepackage[ruled,vlined]{algorithm2e}
-\renewcommand{\listalgorithmcfname}{Lista de algoritmos}%
-\renewcommand{\algorithmautorefname}{Algoritmo}%
+\renewcommand{\algorithmautorefname}{Algoritmo}% para utilizar \autoref
 
-% Configuração para gerar a lista de algoritmos
+% Adicione o trecho a seguir somente se desejar incluir uma Lista de algoritmos (opcional)
+\renewcommand{\listalgorithmcfname}{Lista de algoritmos}%
 \renewcommand{\listasdousuario}{
   \pdfbookmark[0]{\listalgorithmcfname}{loa}
   \listofalgorithms
