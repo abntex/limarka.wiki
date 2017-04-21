@@ -10,7 +10,7 @@ A [documentação da biblioteca trás todos os comandos e exemplos de utilizaç�
 
 O primeiro passo é editar o aquivo `latexcustomizacao.sty` e adicionar a importação e o código para geração da lista (opcional):
 
-```
+```latex
 \usepackage[ruled,vlined]{algorithm2e}
 \renewcommand{\listalgorithmcfname}{Lista de algoritmos}%
 \renewcommand{\algorithmautorefname}{Algoritmo}%
