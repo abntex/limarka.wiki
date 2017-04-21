@@ -110,3 +110,36 @@ Para evitar Hifenização nas palavras adicione o seguinte código no `latexcust
 % Hifenizacao - Colocar lista de palavras que não devem ser separadas e que não estão no dicionario português.
 \hyphenation{ Markdown Asciidoc }
 ```
+
+# Subfiguras
+
+Possibilita incluir várias figuras ao lado da outra.
+
+Adicionar em `latexcustomizacao.sty`:
+
+```tex
+\usepackage{subfig}
+```
+
+Para incluir figuras:
+
+```tex
+\begin{figure}[htbp]
+	\caption{Soluções onerosas de formatações extraídos de TCCs reais durante o processo de Orientação\label{fig:problemas:formatacao}}
+	\centering
+    \subfloat[Tentativa de implementar espaçamento de títulos]{{\includegraphics[width=8cm]{imagens/problema-sem-numeracao-sem-estilo.png} }}%
+    \quad
+    \subfloat[Tentativa de realizar quebra de página]{{\includegraphics[width=7cm]{imagens/problema-referencias-quebra-de-pagina-com-enters.png} }}%
+    \quad
+    \subfloat[Sumário elaborado manualmente]{{\includegraphics[width=8cm]{imagens/problema-sumario-nao-automatizado.png} }}%
+\legend{Fonte: Autor.}
+\end{figure}
+```
+
+Apresentação das figuras:
+
+![](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/subfiguras.png)
+
+## Ajuda
+
+- [Documentação oficial - subfigure.pdf](http://mirrors.ctan.org/obsolete/macros/latex/contrib/subfigure/subfigure.pdf)
