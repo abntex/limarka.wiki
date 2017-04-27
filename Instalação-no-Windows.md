@@ -6,7 +6,8 @@
 * [Baixar e instalar perl](http://www.activestate.com/activeperl/downloads) - necessário para execução do latexmk
 * [Baixar e instalar o pdftk](https://www.pdflabs.com/tools/pdftk-server/)
 * [Baixar e instalar o pandoc para Windows](https://github.com/jgm/pandoc/releases/latest)
-* [Baixar e instalar o ruby](https://rubyinstaller.org/downloads/)
+* [Baixar e instalar o ruby](https://rubyinstaller.org/downloads/) (a versão de desenvolvimento)
+    ![versao de desenvolvimento](https://files.gitter.im/abntex/limarka/GuAp/Captura-de-Tela-_2_.png)
 
 # Limarka
 
