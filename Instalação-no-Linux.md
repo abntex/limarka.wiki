@@ -52,6 +52,7 @@ O linux possui vários editores de texto que podem ser utilizados:
 - emacs, com [markdown-mode](http://jblevins.org/projects/markdown-mode/) e flyspell é fantástico.
 - vim
 - sublime
+- [atom](https://atom.io) (excelente para edição de código, porém **não recomendado** porque não possui corretor ortográfico para português)
 
 # Editores de referências
 
