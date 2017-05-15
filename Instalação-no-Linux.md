@@ -20,6 +20,24 @@ Para instalar as dependências do limarka com o texlive essencial abra um termin
 
 # Limarka
 
+## Checando dependências
+
+Antes de prosseguir, certifique-se que todas as dependências estão instaladas:
+
+```
+pandoc --version
+xelatex --version 
+atexmk --version
+pdftk --version 
+ruby --version
+
+```
+
+**OBS**: Atenção especial deve ser dada a versão do pandoc, que deve ser superior ou igual a **1.19.1**.
+
+
+## Instalando o limarka
+
 Para instalar o limarka digite em um terminal:
 
     sudo gem install limarka
