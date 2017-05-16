@@ -22,11 +22,11 @@ No arch linux o processo é um pouco diferente. É preciso duas etapas: uma com 
 
 1. Instalando pacotes do repositório oficial:
 
-    sudo pacman -S ruby pandoc poppler xclip texlive-core texlive-bin texlive-latexextra
+    <code>sudo pacman -S ruby pandoc poppler xclip texlive-core texlive-bin texlive-latexextra</code>
 
 2. Instalando pacotes do AUR (repositório da comunidade):
 
-    yaourt -S pdftk-bin abntex2
+    <code>yaourt -S pdftk-bin abntex2</code>
 
 **OBS:** Utilizamos o gerenciador de pacotes *yaourt* apenas como um exemplo. Sobre pacotes **AUR**, [leia a documentação](https://wiki.archlinux.org/index.php/Arch_User_Repository) do Arch Linux.
 
