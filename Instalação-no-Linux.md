@@ -20,17 +20,17 @@ Para instalar as dependências do limarka com o texlive essencial abra um termin
 
 No arch linux o processo é um pouco diferente. É preciso duas etapas: uma com pacotes no repositório oficial e outra com o repositório da comunidade (AUR).
 
-1. Instalando pacotes do repositório oficial
+1. Instalando pacotes do repositório oficial:
 
     sudo pacman -S ruby pandoc poppler xclip texlive-core texlive-bin texlive-latexextra
 
-2. Instalando pacotes do AUR (repositório da comunidade)
+2. Instalando pacotes do AUR (repositório da comunidade):
 
     yaourt -S pdftk-bin abntex2
 
-**OBS:** Utilizamos o gerenciador de pacotes *yaourt* apenas como um exemplo. Sobre pacotes AUR, [leia a documentação](https://wiki.archlinux.org/index.php/Arch_User_Repository) do Arch Linux.
+**OBS:** Utilizamos o gerenciador de pacotes *yaourt* apenas como um exemplo. Sobre pacotes **AUR**, [leia a documentação](https://wiki.archlinux.org/index.php/Arch_User_Repository) do Arch Linux.
 
-**OBS:** Recomendamos utilizar o pacote <code>pdftk-bin</code> ao invés do <code>pdftk</code>, pois tem a compilação mais rápida e atende às necessidades do Limarka.
+**OBS:** Recomenda-se utilizar o pacote <code>pdftk-bin</code> ao invés do <code>pdftk</code>, pois tem a compilação mais rápida e atende às necessidades do Limarka.
 
 # Limarka
 
