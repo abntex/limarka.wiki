@@ -21,7 +21,9 @@ Habilite [o visual-line-mode](https://www.emacswiki.org/emacs/VisualLineMode) qu
 
 -->
 
-# Aprenda a invoca o limarka através de comandos
+# Aprenda a invocar o limarka através de comandos
+
+Recomendo a utilização do [guard](https://github.com/abntex/limarka/wiki/Compila%C3%A7%C3%A3o-autom%C3%A1tica) para geração automática. Mas caso prefira, você pode invocar o limarka diretamente do emacs:
 
 Ler [emacs/Single-Shell](https://www.gnu.org/software/emacs/manual/html_node/emacs/Single-Shell.html)
 
