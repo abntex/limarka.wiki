@@ -8,6 +8,7 @@
 
 - Atenção especial para o **SHIFT+TAB** para mover entre as seções. **Essencial!**.
 
+![Exemplo de Visão de tópicos no emacs](https://github.com/abntex/limarka/wiki/imagens/emacs-visao-de-topicos.png)
 
 # Habilite o visual-line-mode
 
