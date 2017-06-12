@@ -80,9 +80,9 @@
 
 **O Projeto limarka**
 
+* [[Carta aos orientadores]]
 * [[Métricas]]
 * [[Imprensa]]
-* [[Carta aos orientadores]]
 
 **Desenvolvimento**
 
