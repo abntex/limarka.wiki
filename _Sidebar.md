@@ -82,6 +82,7 @@
 
 * [[Métricas]]
 * [[Imprensa]]
+* [[Carta aos orientadores]]
 
 **Desenvolvimento**
 
