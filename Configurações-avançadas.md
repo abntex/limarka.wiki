@@ -6,3 +6,35 @@ Para utilizar [notas de rodapé contínuas](http://tex.stackexchange.com/questio
 \usepackage{chngcntr}
 \counterwithout{footnote}{chapter}
 ```
+
+## Escrevendo texto em grego
+
+Ver documentação de ajuda aqui:
+
+Adicionar em `latexcustomizacao.sty`:
+
+```tex
+\usepackage{ucs}
+```
+
+Inclua o idioma grego (`greek`) no template. Edite `templates/trabalho-academico.latex`:
+
+```tex
+  % -- opções do pacote babel --
+  greek,	
+  english,			% idioma adicional para hifenização
+  french,				% idioma adicional para hifenização
+  spanish,			% idioma adicional para hifenização
+  brazil				% o último idioma é o principal do documento
+  ]{abntex2}
+```
+
+No arquivo de texto:  
+
+```
+# Testando grego
+
+Escrevendo em grego: \textgreek{Texto legal} aqui.
+```
+
+![texto em grego](https://files.gitter.im/abntex/limarka/SN6t/Captura-de-tela-de-2017-06-28-20-16-10.png)
