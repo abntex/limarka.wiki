@@ -9,8 +9,6 @@ Para utilizar [notas de rodapé contínuas](http://tex.stackexchange.com/questio
 
 ## Escrevendo texto em grego
 
-Ver [documentação oficial](ftp://ftp.dante.de/tex-archive/language/greek/doc/usage.pdf).
-
 Adicionar em `latexcustomizacao.sty`:
 
 ```tex
@@ -38,3 +36,5 @@ Escrevendo em grego: \textgreek{Texto legal} aqui.
 ```
 
 ![texto em grego](https://files.gitter.im/abntex/limarka/SN6t/Captura-de-tela-de-2017-06-28-20-16-10.png)
+
+Para mais detalhes consulte a [documentação oficial](ftp://ftp.dante.de/tex-archive/language/greek/doc/usage.pdf).
