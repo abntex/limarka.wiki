@@ -9,7 +9,7 @@ Para utilizar [notas de rodapé contínuas](http://tex.stackexchange.com/questio
 
 ## Escrevendo texto em grego
 
-Ver documentação de ajuda aqui:
+Ver [documentação oficial](ftp://ftp.dante.de/tex-archive/language/greek/doc/usage.pdf).
 
 Adicionar em `latexcustomizacao.sty`:
 
