@@ -21,7 +21,7 @@ Inclua o idioma grego (`greek`) no template. Edite `templates/trabalho-academico
 
 ```tex
   % -- opções do pacote babel --
-  greek,	
+  greek,     % adicionando suporte ao idioma grego
   english,			% idioma adicional para hifenização
   french,				% idioma adicional para hifenização
   spanish,			% idioma adicional para hifenização
