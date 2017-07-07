@@ -1,6 +1,6 @@
 Esta página contém soluções **fora da ABNT**.
 
-## Imagens sem fonte {#sem-fonte}
+## Imagens sem fonte
 
 A ABNT exige a especificação das fontes das ilustrações, mesmo quando elas são elaboradas pelo autor.
 
