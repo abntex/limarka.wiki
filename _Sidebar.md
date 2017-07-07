@@ -68,6 +68,7 @@
 * [[Performance]]
 * [[Edição no emacs]]
 * [[Elaboração de artigos]]
+* [[Fora da ABNT]]
 
 
 **Outras linguagens**
