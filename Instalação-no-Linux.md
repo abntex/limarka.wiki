@@ -10,11 +10,11 @@ As instruções apresentadas aqui são para o Linux Ubuntu, a instalação em ou
 
 Para instalar as dependências do limarka com o texlive completo (recomendado) abra um terminal e execute nele:
 
-    sudo apt-get install ruby-full pandoc pdftk poppler-utils xclip latexmk texlive-full
+    sudo apt-get install ruby-full pandoc pdftk poppler-utils xclip latexmk texlive-full make gcc
 
 Para instalar as dependências do limarka com o texlive essencial abra um terminal e execute nele:
 
-    sudo apt-get install ruby-full pandoc pdftk poppler-utils xclip latexmk texlive texlive-publishers texlive-lang-portuguese texlive-latex-extra texlive-fonts-recommended texlive-xetex 
+    sudo apt-get install ruby-full pandoc pdftk poppler-utils xclip latexmk texlive texlive-publishers texlive-lang-portuguese texlive-latex-extra texlive-fonts-recommended texlive-xetex make gcc
 
 ## Arch Linux
 
