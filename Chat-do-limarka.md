@@ -4,6 +4,6 @@ O suporte aos usuários do limarka é realizado [através de chat no gitter](htt
 
 [Considere entrar no chat do limarka](https://gitter.im/abntex/limarka).
 
-[![Chat do limarka](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/forum-suporte-limarka.png)](https://gitter.im/limarka)
+[![Chat do limarka](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/forum-suporte-limarka.png)](https://gitter.im/abntex/limarka)
 
 [![Próxima página](imagens/proxima-pagina.png)](Editando-o-texto)
