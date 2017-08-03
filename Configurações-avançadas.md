@@ -1,3 +1,11 @@
+## Alterar a fonte do texto
+
+O AbnTeX2 utiliza a fonte padrão do Latex. Para alterar a fonte, basta incluir o pacote da fonte deseja. Por exemplo, para utilizar Times new roman adicione o seguinte código Latex em `templates/trabalho-academico.latex`:
+
+```tex
+\usepackage{times}
+```
+
 ## Notas de rodapé
 
 Para utilizar [notas de rodapé contínuas](http://tex.stackexchange.com/questions/10448/continuous-footnote-numbering) (sem reiniciar por capítulo) adicione o seguinte código Latex em `templates/trabalho-academico.latex`:
