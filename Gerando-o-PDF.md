@@ -1,5 +1,13 @@
 A geração do PDF consiste em invocar o limarka no diretório do projeto. O conteúdo do arquivo [trabalho-academico.md](https://raw.githubusercontent.com/abntex/trabalho-academico-limarka/master/trabalho-academico.md) será utilizado para gerar o PDF.
 
+# Utilizando o docker
+
+Caso você tenha optado pela instalação com o docker, segue instruções para execução do limarka no Linux. No windows troque ``pwd`` pelo direitório atual:
+
+```
+docker run --mount src=`pwd`,target=/trabalho,type=bind edusantana/limarka exec
+```
+
 # Invocando o limarka
 
 Existem duas formas de invocar o limarka: através do menu interativo (mais fácil) ou através da linha de comando, escolha uma das delas.
