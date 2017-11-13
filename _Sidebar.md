@@ -11,6 +11,7 @@
 
 **Instalação**
 
+* [[Limarka com Docker]]
 * [[Instalação Visão Geral]]
 * [[Instalação no Linux]]
 * [[Instalação no Windows]]
