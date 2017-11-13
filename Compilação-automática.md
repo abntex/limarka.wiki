@@ -25,3 +25,23 @@ A configuração da geração automática é realizada no arquivo [Guardfile](ht
 - https://github.com/guard/guard-shell#readme
 - https://github.com/guard/guard#readme
 
+# Compilação automática com o Docker
+
+Com o Docker, a compilação automática é acionada através do seguinte comando:
+
+```
+$ docker run -it --mount src=`pwd`,target=/trabalho,type=bind --entrypoint guard edusantana/limarka
+18:37:32 - INFO - Guard is now watching at '/trabalho'
+[1] guard(main)> 
+```
+
+Caso você altera algum arquivo, a compilação é iniciada automaticamente:
+
+```
+$ docker run -it --mount src=`pwd`,target=/trabalho,type=bind --entrypoint guard edusantana/limarka
+18:37:32 - INFO - Guard is now watching at '/trabalho'
+18:39:52 trabalho-academico.md foi alterado. Iniciando geracao do PDF
+18:40:11 trabalho-academico.md compilacao terminou.
+[1] guard(main)> 
+
+```
