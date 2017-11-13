@@ -2,11 +2,13 @@ A geração do PDF consiste em invocar o limarka no diretório do projeto. O con
 
 # Utilizando o docker
 
-Caso você tenha optado pela instalação com o docker, segue instruções para execução do limarka no Linux. No windows troque `` `pwd` `` pelo direitório atual (sem espaços):
+Caso você tenha optado pela instalação com o docker, segue instruções para execução do limarka no Linux:
 
 ```
 docker run --mount src=`pwd`,target=/trabalho,type=bind edusantana/limarka exec
 ```
+
+> No windows troque `` `pwd` `` pelo direitório atual (sem espaços)
 
 # Invocando o limarka
 
