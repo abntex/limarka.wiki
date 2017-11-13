@@ -70,4 +70,8 @@ Caso você esteja utilizando linhas de comando no Ubuntu, o comando `xdg-open` �
 
 Você também pode abrir no gerenciador de arquivos.
 
+# Compilação automática
+
+- Consulte também: [[Compilação automática]]
+
 [![Próxima página](imagens/proxima-pagina.png)](Chat-do-limarka)
