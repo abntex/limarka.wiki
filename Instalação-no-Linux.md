@@ -2,34 +2,9 @@
 
 As instruções apresentadas aqui são para o Linux Ubuntu, a instalação em outros sistemas ocorre de forma similar.
 
-# Instalação utilizando container Docker
+# Utilizando Docker
 
-O [docker](https://www.docker.com) é uma ferramenta que permite executar um aplicativo dentro de um container, similar a uma máquina virtual, mas de forma 
-
-O método de instalação utilizando um Docker é o mais recomendado, uma vez que não afeta o seu sistema. A solução consiste em baixar e utilizar uma imagem Docker com o limarka e todas as dependências, inclusive o LatexLive 2017 completo.
-
-- [Instalação do Docker](https://docs.docker.com/engine/installation/)
-- Baixando imagem do limarka com TexLive 2017 completo (4 GB):
-
-```
-docker pull edusantana/limarka
-```
-
-- Verificando instalação:
-
-```
-$ docker run edusantana/limarka
-Commands:
-  limarka configuracao help  # Exporta e atualiza configurações
-  limarka cronograma         # Imprime código para facilitar elaboração de Cr...
-  limarka exec               # Executa o sistema para geração do documento la...
-  limarka fig ARQUIVO        # Imprime códigos para inclusão de imagens em co...
-  limarka help [COMMAND]     # Describe available commands or one specific co...
-  limarka importa ARQUIVO    # Cria um arquivo trabalho-academico.md com o co...
-  limarka menu               # Inicia um menu interativo, aceita TAB para aut...
-  limarka ref                # Adiciona ou referencia bibliografia
-  limarka tab                # Imprime códigos para inclusão de tabelas em co...
-```
+Atualmente, a [utilização do limarka através do docker](Limarka-com-Docker) é a alternativa mais recomendada.
 
 # Dependências (instalação no sistema)
 
