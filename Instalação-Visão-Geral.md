@@ -2,6 +2,12 @@ Essa página apresenta uma visão geral da instalação e os aplicativos que ser
 
 ![Dependências e aplicativos necessários para utilizar o limarka](https://raw.githubusercontent.com/wiki/abntex/limarka/imagens/limarka-dependencias.png)
 
+# Utilização com o Docker
+
+O limarka também é distribuído através de uma imagem docker, com todas as dependências previamente configuradas. [Este método de utilização é o mais recomendado](Limarka-com-Docker), no entanto ainda é experimental.
+
+O texto a seguir explica as demais instalações do limarka em um sistema.
+
 # Dependências
 
 O Limarka possui as seguintes dependências:
@@ -42,4 +48,4 @@ O limarka utiliza um arquivo de banco de dados de referências (bibtex). Embora 
 
 O limarka possui um arquivo de configuração implementado como formulário PDF. Para alterar a configuração será necessário utilizar um editor/leitor de PDF que seja capaz de alterar e salvar novos dados nesse arquivo. Serão apresentadas opções de leitores PDF que poderão ser utilizados com o limarka.
 
-**Próxima página**: [[Instalação no Windows]] | [[Instalação no Linux]] | [[Instalação no OS X]]
+**Próxima página**: [[Limarka com Docker]] [[Instalação no Windows]] | [[Instalação no Linux]] | [[Instalação no OS X]]
