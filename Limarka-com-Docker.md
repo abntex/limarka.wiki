@@ -95,6 +95,9 @@ Downloads   Imagens  M??sica  VirtualBox VMs  bin      w
 
 Neste caso, podemos ver que o comando `ls` retornou o conteúdo do diretório atual do meu sistema. A montagem ocorreu utilizando o tipo `bind`, que liga o diretório atual com o volume `/trabalho` no container. Existem outras formas de ligações, mas esta é a forma mais simples. [Consulte o documentação do docker se desejar obter mais informações de montagem](https://docs.docker.com/engine/reference/commandline/run/#add-bind-mounts-or-volumes-using-the-mount-flag).
 
+# Editores de texto Markdown
+
+Mesmo utilizando um container docker, você precisará de um editor de texto para editar os arquivos Markdown. Consulte as demais páginas de instalação (no canto direito) para instalar um editor de texto.
 
 
 # Baixando e descompactando o modelo
