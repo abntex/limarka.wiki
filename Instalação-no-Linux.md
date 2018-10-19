@@ -51,7 +51,7 @@ ruby --version
 
 ```
 
-**OBS**: Atenção especial deve ser dada a versão do pandoc, que deve ser superior ou igual a **1.19.1**.
+**OBS**: Atenção especial deve ser dada a versão do pandoc, que deve ser superior ou igual a **1.19.1**, mas inferior a versão *2.X*.
 
 
 ## Instalando o limarka
