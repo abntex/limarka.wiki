@@ -8,7 +8,7 @@ Atualmente, a [utilização do limarka através do docker](Limarka-com-Docker) �
 
 # Dependências (instalação no sistema)
 
-**OBS**: Recomenda-se [instalar versão  1.19.2.4  do pandoc manualmente](http://pandoc.org/installing.html#linux). Não instalar a versão 2.x ainda, o limarka não é compatível com as versões mais novas ainda.
+**OBS**: Recomenda-se instalar versão  [1.19.2.1](https://github.com/jgm/pandoc/releases/tag/1.19.2.1)  do pandoc [manualmente](http://pandoc.org/installing.html#linux). Não instalar a versão 2.x ainda, o limarka não é compatível com as versões mais novas ainda.
 
 **OBS**: A instalação do texlive (completo ou essencial) costuma demorar vários minutos, ou até horas, dependendo da sua conexão com a internet.
 
@@ -51,7 +51,7 @@ ruby --version
 
 ```
 
-**OBS**: Atenção especial deve ser dada a versão do pandoc, que deve ser superior ou igual a **1.19.1**, mas inferior a versão *2.X*.
+**OBS**: Atenção especial deve ser dada a versão do [pandoc](https://github.com/jgm/pandoc/releases/tag/1.19.2.1) que deve ser inferior a versão *2.X*.
 
 
 ## Instalando o limarka
