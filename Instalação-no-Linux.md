@@ -65,6 +65,8 @@ Esse é o mesmo comando para atualizar o limarka, caso possua uma versão anteri
 ## Verificando instalação
 
 ```
+$ limarka check
+OK.
 $ limarka --version
 limarka 0.8.0
 pandoc 1.19.2.1
