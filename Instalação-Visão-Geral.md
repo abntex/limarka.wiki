@@ -17,7 +17,7 @@ O Limarka possui as seguintes dependências:
 - abntex2 (`texlive-publishers texlive-lang-portuguese texlive-latex-extra texlive-fonts-recommended`)
 - xelatex (`texlive-xetex`)
 - latexmk (`latexmk`)
-- pandoc (`pandoc`) versão 1.19.2.4 (não instalar a versão 2.x ainda)
+- pandoc (`pandoc`) (instalar a versão mais nova manualmente)
 - pdftk (`pdftk`)
 - xclip (`xclip`) -- para uso avançado no Linux
 - pandoc_abnt (`pandoc_abnt`)

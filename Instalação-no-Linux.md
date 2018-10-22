@@ -8,7 +8,7 @@ Atualmente, a [utilização do limarka através do docker](Limarka-com-Docker) �
 
 # Dependências (instalação no sistema)
 
-**OBS**: Recomenda-se instalar versão  [1.19.2.1](https://github.com/jgm/pandoc/releases/tag/1.19.2.1)  do pandoc [manualmente](http://pandoc.org/installing.html#linux). Não instalar a versão 2.x ainda, o limarka não é compatível com as versões mais novas ainda.
+**OBS**: Recomenda-se instalar a última versão do pandoc [manualmente](http://pandoc.org/installing.html#linux).
 
 **OBS**: A instalação do texlive (completo ou essencial) costuma demorar vários minutos, ou até horas, dependendo da sua conexão com a internet.
 
@@ -36,6 +36,10 @@ No arch linux o processo é um pouco diferente. É preciso duas etapas: uma com 
 
 **OBS:** Recomenda-se utilizar o pacote <code>pdftk-bin</code> ao invés do <code>pdftk</code>, pois tem a compilação mais rápida e atende às necessidades do Limarka.
 
+## Ubuntu 17.10.1
+
+[Foi notificado](https://github.com/abntex/limarka/issues/160) que nesse sistema as bibliotecas `libffi6 libffi-dev` também são necessárias para compilação.
+
 # Limarka
 
 ## Checando dependências
@@ -50,9 +54,6 @@ pdftk --version
 ruby --version
 
 ```
-
-**OBS**: Atenção especial deve ser dada a versão do [pandoc](https://github.com/jgm/pandoc/releases/tag/1.19.2.1) que deve ser inferior a versão *2.X*.
-
 
 ## Instalando o limarka
 
