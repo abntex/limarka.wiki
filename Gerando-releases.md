@@ -1,7 +1,9 @@
-**Este artigo está em construção**: ainda não possui instruções válidas.
+# Configurando o travis para gerar o PDF para você
+
+Este artigo mostra como configurar o [travis](https://docs.travis-ci.com) para gerar o PDF e enviar para o releases do github.
 
 
-# Primeiro passo, configurar o [deployment no travis](https://docs.travis-ci.com/user/deployment/releases#using-travis-ci-client-to-populate-initial-deployment-configuration):
+Primeiro passo, configurar o [deployment no travis](https://docs.travis-ci.com/user/deployment/releases#using-travis-ci-client-to-populate-initial-deployment-configuration):
 
 ## Instalar o travis-cli
 
@@ -19,12 +21,13 @@
         Detected repository as edusantana/minha-monografia, is this correct? |yes| yes
         repository not known to https://api.travis-ci.org/: edusantana/minha-monografia
 
-Esse erro ocorreu porque não habilitamos o build no travis. Entre na [sua conta no travis](https://travis-ci.org/account/repositories), clique em `Sync account` para atualizar os seus repositórios:
+Esse erro ocorreu porque não habilitamos o build no travis. Entre na [sua conta no travis](https://travis-ci.org/account/repositories), clique em `Sync account` para atualizar os seus repositórios.
 
+![](imagens/sync-account.png)
 
 Habilite o repositório do seu trabalho do acadêmico:
 
-![](img/habilite-seu-repositorio.png)
+![](imagens/habilite-seu-repositorio.png)
 
 Agora execute novamente o setup:
 
@@ -48,6 +51,7 @@ Agora execute novamente o setup:
           file: xxx-Monografia-projeto.pdf
           on:
             repo: edusantana/minha-monografia
+
 
 Agora atualize o arquivo `.travis.yml` para ficar parecido com o seguinte:
 
@@ -89,3 +93,23 @@ after_failure:
 - cat /usr/local/texlive/2018/install-tl.log
 - cat *.log
 ```
+
+
+Envie as alterações para o github:
+
+        $ git add .travis.yml 
+        $ git commit -m "configuração"
+        $ git push
+
+Abra o link do seu repositório no travis, exemplo: https://travis-ci.org/edusantana/minha-monografia
+
+![](imagens/travis-running.png)
+
+
+Verifique que o build foi realizado com sucesso:
+
+![](imagens/build-sucesso.png)
+
+Por fim, acesso a seção de *releases* do seu projeto no github e verifique que o PDF gerado foi publicado lá:
+
+![](imagens/github-release.png)
