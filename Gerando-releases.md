@@ -1,4 +1,4 @@
-**Este artigo está em contrução**
+**Este artigo está em construção**: ainda não possui instruções válidas.
 
 
 # Primeiro passo, configurar o [deployment no travis](https://docs.travis-ci.com/user/deployment/releases#using-travis-ci-client-to-populate-initial-deployment-configuration):
