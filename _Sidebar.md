@@ -69,6 +69,7 @@
 * [[Edição no emacs]]
 * [[Elaboração de artigos]]
 * [[Fora da ABNT]]
+* [[Gerando releases]]
 
 
 **Outras linguagens**
