@@ -49,7 +49,7 @@ Agora execute novamente o setup:
           on:
             repo: edusantana/minha-monografia
 
-Ao final, o arquivo `.travis.yml` ficou assim:
+Agora atualize o arquivo `.travis.yml` para ficar parecido com o seguinte:
 
 ```yaml
 before_deploy:
