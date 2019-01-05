@@ -2,9 +2,11 @@
 
 As instruções apresentadas aqui são para o Linux Ubuntu, a instalação em outros sistemas ocorre de forma similar.
 
+<!--
 # Utilizando Docker
 
 Atualmente, a [utilização do limarka através do docker](Limarka-com-Docker) é a alternativa mais recomendada.
+-->
 
 # Dependências (instalação no sistema)
 
