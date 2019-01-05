@@ -12,6 +12,8 @@ Atualmente, a [utilização do limarka através do docker](Limarka-com-Docker) �
 
 **OBS**: A instalação do texlive (completo ou essencial) costuma demorar vários minutos, ou até horas, dependendo da sua conexão com a internet.
 
+**OBS para usuários do Ubuntu 18.04**: O pacote pdftk está faltando no repositório oficial. Uma alternativa é adicionar um repositório que contem um fork do pacote: `sudo add-apt-repository ppa:malteworld/ppa`, atualizar as dependências `sudo apt update` e continuar com uma das opções abaixo.
+
 Para instalar as dependências do limarka com o texlive completo (recomendado) abra um terminal e execute nele:
 
     sudo apt-get install ruby-full pandoc pdftk poppler-utils xclip latexmk texlive-full make gcc
