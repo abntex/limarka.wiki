@@ -13,14 +13,14 @@ O texto a seguir explica as demais instalações do limarka em um sistema.
 O Limarka possui as seguintes dependências:
 
 - ruby (`ruby-full`)
-- `texlive` (instalação manual. Antigamente era necessário o `texlive`)
+- texlive ( requer instalação manual) -- Antigamente era necessário o `texlive`
 - abntex2 (`texlive-publishers texlive-lang-portuguese texlive-latex-extra texlive-fonts-recommended`)
 - xelatex (`texlive-xetex`)
 - latexmk (`latexmk`)
 - pandoc (`pandoc`) (instalar a versão mais nova manualmente)
 - pdftk (`pdftk`)
 - xclip (`xclip`) -- para uso avançado no Linux
-- pandoc_abnt (`pandoc_abnt`)
+- pandoc_abnt
 
 Isto significa que será necessário instalar esses aplicativos para poder executar o limarka. As instalação dessas dependências são diferentes para cada sistema, e as instruções estão presentes na página de instalação do seu sistema operacional (Windows, Linux ou OS X).
 
