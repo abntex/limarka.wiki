@@ -13,7 +13,7 @@ O texto a seguir explica as demais instalações do limarka em um sistema.
 O Limarka possui as seguintes dependências:
 
 - ruby (`ruby-full`)
-- texlive ( requer instalação manual) -- Antigamente era necessário o `texlive`
+- tinytex ( instalação manual) -- Antigamente era necessário o `texlive`
 - abntex2 (`texlive-publishers texlive-lang-portuguese texlive-latex-extra texlive-fonts-recommended`)
 - xelatex (`texlive-xetex`)
 - latexmk (`latexmk`)
