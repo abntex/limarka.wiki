@@ -12,11 +12,26 @@ Atualmente, a [utilização do limarka através do docker](Limarka-com-Docker) �
 
 **OBS**: Recomenda-se instalar a última versão do pandoc [manualmente](http://pandoc.org/installing.html#linux).
 
+**OBS**: A partir de 2019, a versão oficial de latex limarka deixou de ser o texlive (4 GB) e passou a ser **TinyTeX (183 mb)**.
+
 **OBS**: A instalação do texlive (completo ou essencial) costuma demorar vários minutos, ou até horas, dependendo da sua conexão com a internet.
 
-**OBS para usuários do Ubuntu 18.04**: O pacote pdftk está [faltando](https://bugs.launchpad.net/ubuntu/+source/pdftk/+bug/1757314) no repositório oficial. Uma alternativa é adicionar um repositório que contém um fork do pacote: `sudo add-apt-repository ppa:malteworld/ppa`, atualizar as dependências `sudo apt update` e continuar com uma das opções abaixo.
+**OBS para usuários do Ubuntu 18.04**: O pacote pdftk está [faltando](https://bugs.launchpad.net/ubuntu/+source/pdftk/+bug/1757314) no repositório oficial. Uma alternativa é adicionar um repositório que contém um fork do pacote: `sudo add-apt-repository ppa:malteworld/ppa`, atualizar as dependências `sudo apt update` e continuar com uma das opções abaixo. [Pretendemos no futuro não precisar mais dele](https://github.com/abntex/limarka/issues/169).
 
-Para instalar as dependências do limarka com o texlive completo (recomendado) abra um terminal e execute nele:
+## Instalação com o TinyTeX (experimental)
+
+Desde 2019 atualizamos os testes para funcionar com o [tinytex/](https://yihui.name/tinytex/), que é um distribuição menor do texlive. Para instalar, execute:
+
+    wget -qO- "https://yihui.name/gh/tinytex/tools/install-unx.sh" | sh
+    tlmgr install memoir abntex2 lastpage microtype lipsum pdfpages ifetex textcase enumitem xcolor babel-portuges listings
+
+Instação com demais dependências:
+
+    sudo apt-get install ruby-full pdftk poppler-utils xclip make gcc
+
+## Instalação com o texlive
+
+Para instalar as dependências do limarka com o texlive completo (4 GB) abra um terminal e execute nele:
 
     sudo apt-get install ruby-full pandoc pdftk poppler-utils xclip latexmk texlive-full make gcc
 
