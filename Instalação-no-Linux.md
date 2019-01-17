@@ -37,7 +37,7 @@ Instalação das demais dependências:
 
     sudo apt-get install ruby-full pdftk poppler-utils xclip make gcc
 
-Próximo passo: [verificar instalação](#Limarka)
+Próximo passo: [instalar o limarka](#Limarka)
 
 ## Instalação com o texlive
 
