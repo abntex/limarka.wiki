@@ -100,40 +100,40 @@ Esse é o mesmo comando para atualizar o limarka, caso possua uma versão anteri
 $ limarka check
 OK.
 $ limarka --version
-limarka 0.8.0
-pandoc 1.19.2.1
-Compiled with pandoc-types 1.17.0.4, texmath 0.9, skylighting 0.1.1.4
+limarka 1.0.1
+pandoc 2.5
+Compiled with pandoc-types 1.17.5.4, texmath 0.11.1.2, skylighting 0.7.4
 Default user data directory: /home/eduardo/.pandoc
-Copyright (C) 2006-2016 John MacFarlane
+Copyright (C) 2006-2018 John MacFarlane
 Web:  http://pandoc.org
 This is free software; see the source for copying conditions.
 There is no warranty, not even for merchantability or fitness
 for a particular purpose.
-ruby 2.4.0p0 (2016-12-24 revision 57164) [x86_64-linux]
+ruby 2.5.1p57 (2018-03-29 revision 63029) [x86_64-linux]
 
 pdftk 2.02 a Handy Tool for Manipulating PDF Documents
 Copyright (c) 2003-13 Steward and Lee, LLC - Please Visit: www.pdftk.com
 This is free software; see the source code for copying conditions. There is
 NO warranty, not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 
-Latexmk, John Collins, 1 January 2015. Version 4.41
-XeTeX 3.14159265-2.6-0.99992 (TeX Live 2015/Debian)
-kpathsea version 6.2.1
-Copyright 2015 SIL International, Jonathan Kew and Khaled Hosny.
+Latexmk, John Collins, 25 October 2018. Version 4.61
+XeTeX 3.14159265-2.6-0.99999 (TeX Live 2018)
+kpathsea version 6.3.0
+Copyright 2018 SIL International, Jonathan Kew and Khaled Hosny.
 There is NO warranty.  Redistribution of this software is
 covered by the terms of both the XeTeX copyright and
 the Lesser GNU General Public License.
 For more information about these matters, see the file
 named COPYING and the XeTeX source.
 Primary author of XeTeX: Jonathan Kew.
-Compiled with ICU version 55.1; using 55.1
-Compiled with zlib version 1.2.8; using 1.2.8
-Compiled with FreeType2 version 2.5.5; using 2.5.5
-Compiled with Graphite2 version 1.3.6; using 1.3.6
-Compiled with HarfBuzz version 1.0.1; using 1.0.1
-Compiled with libpng version 1.6.17; using 1.6.17
-Compiled with poppler version 0.41.0
-Compiled with fontconfig version 2.11.1; using 2.11.94
+Compiled with ICU version 61.1; using 61.1
+Compiled with zlib version 1.2.11; using 1.2.11
+Compiled with FreeType2 version 2.9.0; using 2.9.0
+Compiled with Graphite2 version 1.3.11; using 1.3.11
+Compiled with HarfBuzz version 1.7.6; using 1.7.6
+Compiled with libpng version 1.6.34; using 1.6.34
+Compiled with poppler version 0.63.0
+Compiled with fontconfig version 2.11.0; using 2.11.94
 ```
 
 As versões mostradas provavelmente serão diferentes das suas, mas certifique-se que elas atendem as configurações mínimas.
