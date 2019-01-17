@@ -37,6 +37,8 @@ Instalação das demais dependências:
 
     sudo apt-get install ruby-full pdftk poppler-utils xclip make gcc
 
+Próximo passo: [verificar instalação](#Limarka)
+
 ## Instalação com o texlive
 
 **OBS**: A instalação do texlive (completo ou essencial) costuma demorar vários minutos, ou até horas, dependendo da sua conexão com a internet. Porém você não precisará se preocupar de instalar qualquer outro pacote manualmente.
