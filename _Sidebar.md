@@ -11,11 +11,11 @@
 
 **Instalação**
 
-* [[Limarka com Docker]]
 * [[Instalação Visão Geral]]
 * [[Instalação no Linux]]
 * [[Instalação no Windows]]
 * [[Instalação no OS X]]
+* [[Limarka com Docker]]
 
 **Iniciando utilização**
 
