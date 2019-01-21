@@ -3,6 +3,7 @@
 **Introdução**
 
 1. [[Apresentação]]
+1. [[Experimentando sem instalar]]
 
 <!--
 1. [[Você conhece as Normas da ABNT?]]
