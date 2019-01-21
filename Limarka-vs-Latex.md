@@ -1,3 +1,5 @@
+Esta página tem o propósito de ajudá-lo a decidir se deve investir em Markdown ou Latex (ou ambos).
+
 # Por que escrever em Markdown em vez de Latex?
 
 O LaTeX é ótimo e bastante útil para quem deseja percorrer uma carreira de Pesquisador. Muitos *journals* disponibilizam modelos somente em LaTeX para produção de artigos, aprender LaTeX irá ser útil nessa carreira. Mas se você não pretende utilizar LaTeX após a conclusão do seu curso, por que investir na longa curva de aprendizado do LaTeX?
