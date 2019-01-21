@@ -2,7 +2,19 @@ O propósito desta página é facilitar que os possíveis usuários experimentem
 
 **NOTE**: Caso você venha a utilizar o limarka provavelmente irá instalá-lo e usá-lo localmente. O método descrito a seguir **NÃO é método mais ágil** porém agiliza a experimentação do limarka.
 
-## Experimentar sem instalar
+## Instruções
+
+Para executar 
+
+### Fazendo um login no Github
+
+Caso você ainda não tenha, faça [crie uma conta no github](https://github.com/join).
+
+### Faça um fork do modelo oficial do limarka
+
+Acesse [https://github.com/abntex/trabalho-academico-limarka](https://github.com/abntex/trabalho-academico-limarka) e clique em **Fork**. Ou simplesmente [clique aqui](https://github.com/abntex/trabalho-academico-limarka/fork) para realizar o fork.
+
+Isto irá criar uma cópia (*um fork*) desse repositório no seu espaço, aonde somente você terá permissão para alterar.
 
 
 
