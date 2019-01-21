@@ -2,7 +2,7 @@ O propósito desta página é facilitar que os possíveis usuários experimentem
 
 **NOTE**: Caso você venha a utilizar o limarka provavelmente irá instalá-lo e usá-lo localmente. O método descrito a seguir **NÃO é método mais ágil** porém agiliza a experimentação do limarka.
 
-# Experimentar sem instalar
+## Experimentar sem instalar
 
 
 
