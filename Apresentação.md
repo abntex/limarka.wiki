@@ -41,4 +41,4 @@ O [[limarka|Home]] é uma ferramenta de comando de linha (*sem interface gráfic
 
 O público alvo da ferramenta são alunos com afinidade com tecnologias, e que estão necessitando escrever relatórios para disciplinas ou um trabalho de conclusão de curso.
 
-[![Próxima página](imagens/proxima-pagina.png)](Instalação-Visão-Geral)
+[![Próxima página](imagens/proxima-pagina.png)](Experimentar-sem-instalar)
