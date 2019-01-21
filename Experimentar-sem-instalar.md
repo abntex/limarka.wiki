@@ -14,7 +14,7 @@ Caso você ainda não tenha, faça [crie uma conta no github](https://github.com
 
 Acesse [https://github.com/abntex/trabalho-academico-limarka](https://github.com/abntex/trabalho-academico-limarka) e clique em **Fork**. Ou simplesmente [clique aqui](https://github.com/abntex/trabalho-academico-limarka/fork) para realizar o fork.
 
-Isto irá criar uma cópia (*um fork*) desse repositório no seu espaço, aonde somente você terá permissão para alterar.
+> Isto irá criar uma cópia (*um fork*) desse repositório no seu espaço, aonde somente você terá permissão para alterar.
 
 
 
