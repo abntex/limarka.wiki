@@ -8,14 +8,13 @@ O [Markdown](https://pt.wikipedia.org/wiki/Markdown) é uma [linguagem simples d
 
 Após ou durante conclusão do seu curso, você pretende:
 
-- Interagir através da escrita em redes sociais ou fóruns de discussão?
 - Editar Wikis ou formatar mensagens?
-- Participar em projetos no Github?
+- Participar em projetos ou em fóruns no Github? 
 - Escrever documentações de softwares?
 - Gerar código HTML a partir de texto?
 - Elaborar *ebooks*?
 
-Se você respondeu afirmativamente a algumas dessas perguntas, aprender uma linguagem simples de marcação (como o Markdown) é um investimento rentável.
+Se você respondeu afirmativamente a algumas dessas perguntas, aprender uma linguagem Markdown certamente será proveitoso.
 
 **OBS:** A implementação atual do limarka ainda exige aprender conhecimentos mínimos do Latex.
 
