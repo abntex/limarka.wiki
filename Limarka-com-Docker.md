@@ -49,7 +49,8 @@ A imagem docker do limarka vem com o [TinyTex](https://yihui.name/tinytex/) (uma
 Para verificar os pacotes disponíveis na imagem do limarka digite:
 
 ```bash
-$ docker run --entrypoint=tlmgr limarka/limarka list --only-installed | tr -d ':' | cut -f 2 -d ' ' | column
+$ docker run --entrypoint=tlmgr limarka/limarka list --only-installed \
+  | tr -d ':' | cut -f 2 -d ' ' | column
 abntex2				hyperref			metafont.x86_64-linux
 amscls				hyphen-base			mfware
 amsfonts			ifetex				mfware.x86_64-linux
