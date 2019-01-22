@@ -16,6 +16,8 @@ Acesse [https://github.com/abntex/trabalho-academico-limarka](https://github.com
 
 > Isto irá criar uma cópia (*um fork*) desse repositório no seu espaço, aonde somente você terá permissão para alterar.
 
+![forking](https://user-images.githubusercontent.com/3603111/51504741-54cb1600-1dc1-11e9-881e-bd1d96bafccf.png)
+
 
 
 
