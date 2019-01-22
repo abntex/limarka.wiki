@@ -35,7 +35,7 @@ Depois copie o token gerado, ele será utilizado mais adiante.
 
 ![ativando-repo](https://user-images.githubusercontent.com/3603111/51505302-8db8ba00-1dc4-11e9-8cee-8469a01d2873.png)
 
-- Clique em Settings (ao lado do repositório). Configure as seguintes variáveis de ambiente:
+- Clique em Settings (ao lado do repositório) e configure as seguintes variáveis de ambiente:
 
 ```yaml
 EMAIL: O seu e-mail
