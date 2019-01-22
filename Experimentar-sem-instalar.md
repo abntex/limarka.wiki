@@ -20,6 +20,7 @@ Acesse [https://github.com/abntex/trabalho-academico-limarka](https://github.com
 
 ### Criando token de acesso
 
-Vamos você precisará [criar um token de acesso através desse link](https://github.com/settings/tokens/new).
+Vamos você precisará [criar um token de acesso através desse link](https://github.com/settings/tokens/new). Dê qualquer nome, e marque **repo**.
 
+![token-tcc](https://user-images.githubusercontent.com/3603111/51504921-63fe9380-1dc2-11e9-9e5a-15eff2a82ae5.png)
 
