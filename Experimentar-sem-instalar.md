@@ -82,7 +82,9 @@ Vá para a página inicial do repositório, clique `trabalho-academico.md` e dep
 
 Atualize o texto inserindo qualquer coisa, depois clique em **Commit changes**.
 
-![clique-em-trabalho-academico](https://user-images.githubusercontent.com/3603111/51506436-1e929400-1dcb-11e9-88ed-c7fb31a8e29c.png)
+Atualize o texto inserindo qualquer coisa, depois clique em **Commit changes**.
+
+![editando](https://user-images.githubusercontent.com/3603111/51506702-6534be00-1dcc-11e9-985f-5bd0e645c89b.png)
 
 ### Verifique nova geração
 
