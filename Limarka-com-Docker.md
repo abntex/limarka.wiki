@@ -1,11 +1,11 @@
 # Utilizando o limarka através de um container
 
-A utilização do limarka através do docker possui as seguintes vantagens:
+A utilização do limarka através do docker possui as seguintes vantagens para o usuário:
 
+- Instalação fácil e rápida.
+- Evita conflitos de dependências.
 - Possibilita instalação isolada.
-- Não causa conflitos de dependências.
-- Melhor desempenho que máquina virtual.
-- Remover a aplicação consiste apenas em remover a imagem do limarka.
+- Possibilita fácil remoção.
 
 # Instalação do Docker
 
