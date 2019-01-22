@@ -10,7 +10,7 @@ O texto abaixo contém as instruções para experimentar o limarka sem instalar 
 
 ## Registre-se e faça um login no Github
 
-Caso você ainda não tenha, faça [crie uma conta no github](https://github.com/join).
+Caso você ainda não tenha, [crie uma conta no github](https://github.com/join).
 
 ## Faça um fork do modelo oficial do limarka
 
@@ -22,7 +22,7 @@ Caso você ainda não tenha, faça [crie uma conta no github](https://github.com
 
 ## Crie um token de acesso
 
-> Vamos você precisará [criar um token de acesso através desse link](https://github.com/settings/tokens/new). Dê qualquer nome, e marque **repo**. Clique em **Generate Token**.
+> Crie um [token de acesso através desse link](https://github.com/settings/tokens/new). Dê qualquer nome, e marque **repo**. Clique em **Generate Token**.
 
 ![token-tcc](https://user-images.githubusercontent.com/3603111/51504921-63fe9380-1dc2-11e9-9e5a-15eff2a82ae5.png)
 
@@ -50,11 +50,11 @@ PDF: O nome do arquivo PDF que será publicado
 
 ## Gerando o PDF
 
-> Inicie o build
+> Inicie o build do repositório a partir do travis:
 
 ![iniciando-build](https://user-images.githubusercontent.com/3603111/51505797-7f1fd200-1dc7-11e9-9a80-6e7d6f3ec9db.png)
 
-> Depois clique em Trigger.
+> Depois clique em Trigger para iniciar o build:
 
 ![iniciar](https://user-images.githubusercontent.com/3603111/51505873-edfd2b00-1dc7-11e9-91ff-a9798aac7a9b.png)
 
