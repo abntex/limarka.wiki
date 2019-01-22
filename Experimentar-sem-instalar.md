@@ -27,3 +27,26 @@ Vamos você precisará [criar um token de acesso através desse link](https://gi
 Depois copie o token gerado, ele será utilizado mais adiante.
 
 ![show-token](https://user-images.githubusercontent.com/3603111/51505006-eedf8e00-1dc2-11e9-9ab7-74520eb69033.png)
+
+### Configurando o travis para geração do PDF
+
+- Faça o login [no travis com a conta do github](https://travis-ci.org/signin).
+- [Ative o build do repositório do seu fork](https://travis-ci.org/account/repositories)
+
+![ativando-repo](https://user-images.githubusercontent.com/3603111/51505302-8db8ba00-1dc4-11e9-8cee-8469a01d2873.png)
+
+- Clique em Settings (ao lado do repositório). Configure as seguintes variáveis de ambiente:
+
+```yaml
+EMAIL: O seu e-mail
+NOME: O seu nome completo
+TOKEN: Cole o token gerado
+PDF: O nome do arquivo PDF que será publicado
+```
+
+![env](https://user-images.githubusercontent.com/3603111/51505655-a6c26a80-1dc6-11e9-8e3c-98afcf4428ed.png)
+
+
+
+
+
