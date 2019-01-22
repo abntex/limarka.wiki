@@ -1,5 +1,3 @@
-[Existe um vídeo apresentado a instalação no Linux](https://www.youtube.com/watch?v=loDwpKsT6Do&list=PLTnAY6TvPRKK6OgGYy3UA0oFdfCfRZesY&index=1), recomendo assistir em velocidade rápida.
-
 As instruções apresentadas aqui são para o Linux Ubuntu, a instalação em outros sistemas ocorre de forma similar.
 
 <!--
@@ -41,7 +39,7 @@ Próximo passo: [instalar o limarka](#Limarka)
 
 ## Instalação com o texlive
 
-**OBS**: A instalação do texlive (completo ou essencial) costuma demorar vários minutos, ou até horas, dependendo da sua conexão com a internet. Porém você não precisará se preocupar de instalar qualquer outro pacote manualmente.
+**OBS**: A instalação do texlive (completo ou essencial) costuma demorar vários minutos, ou até horas, dependendo da sua conexão com a internet. A vantagem é que você não terá erros caso deseje utilizar pacotes não presentes na distribuição do limarka.
 
 Para instalar as dependências do limarka com o texlive completo (4 GB) abra um terminal e execute nele:
 
@@ -50,6 +48,8 @@ Para instalar as dependências do limarka com o texlive completo (4 GB) abra um 
 Para instalar as dependências do limarka com o texlive essencial abra um terminal e execute nele:
 
     sudo apt-get install ruby-full pdftk poppler-utils xclip latexmk texlive texlive-publishers texlive-lang-portuguese texlive-latex-extra texlive-fonts-recommended texlive-xetex make gcc
+
+Próximo passo: [instalar o limarka](#Limarka)
 
 ## Arch Linux
 
@@ -163,7 +163,7 @@ Caso a versão do pandoc não for compatível, você poderá ver o erro acima. I
 
 O linux possui vários editores de texto que podem ser utilizados:
 
-- gedit (vá vem instalado no Ubuntu, fácil utilização)
+- gedit com plugins (no Ubuntu a instalação vem sem os plugins)
 - emacs, com [markdown-mode](http://jblevins.org/projects/markdown-mode/) e flyspell é fantástico.
 - vim
 - sublime
