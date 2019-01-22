@@ -138,7 +138,7 @@ alias limarka='docker run --mount src=`pwd`,target=/trabalho,type=bind limarka:c
 
 Feche o terminal e abra novamente. Teste as invocações dos comandos `limarka_build` e `limarka`.
 
-**NOTE**: Caso você se deparou com o erro `Unable to find image 'limarka:customizada' locally` é porque você está invocado a imagem customizada sem ter criado ela antes.
+**NOTE**: Caso você se deparou com o erro *Unable to find image 'limarka:customizada' locally* é porque você está invocado a imagem customizada do limarka sem ter criada ela antes. Invoque o `limarka_build`.
 
 Se você **não pretende utilizar uma imagem customizada**, adicione as seguintes linhas ao arquivo `~/.bash_aliases`:
 
