@@ -2,15 +2,11 @@ O propósito desta página é facilitar que os possíveis usuários experimentem
 
 **NOTE**: Caso você venha a utilizar o limarka provavelmente irá instalá-lo e usá-lo localmente. O método descrito a seguir **NÃO é método mais ágil** porém agiliza a experimentação do limarka.
 
-## Instruções
-
-Para executar 
-
-### Fazendo um login no Github
+## Registre-se e faça um login no Github
 
 Caso você ainda não tenha, faça [crie uma conta no github](https://github.com/join).
 
-### Faça um fork do modelo oficial do limarka
+## Faça um fork do modelo oficial do limarka
 
 Acesse [https://github.com/abntex/trabalho-academico-limarka](https://github.com/abntex/trabalho-academico-limarka) e clique em **Fork**. Ou simplesmente [clique aqui](https://github.com/abntex/trabalho-academico-limarka/fork) para realizar o fork.
 
@@ -18,7 +14,7 @@ Acesse [https://github.com/abntex/trabalho-academico-limarka](https://github.com
 
 ![forking](https://user-images.githubusercontent.com/3603111/51504741-54cb1600-1dc1-11e9-881e-bd1d96bafccf.png)
 
-### Criando token de acesso
+## Crie um token de acesso
 
 Vamos você precisará [criar um token de acesso através desse link](https://github.com/settings/tokens/new). Dê qualquer nome, e marque **repo**. Clique em **Generate Token**.
 
@@ -28,7 +24,7 @@ Depois copie o token gerado, ele será utilizado mais adiante.
 
 ![show-token](https://user-images.githubusercontent.com/3603111/51505006-eedf8e00-1dc2-11e9-9ab7-74520eb69033.png)
 
-### Configurando o travis para geração do PDF
+## Configure o travis para geração do PDF
 
 - Faça o login [no travis com a conta do github](https://travis-ci.org/signin).
 - [Ative o build do repositório do seu fork](https://travis-ci.org/account/repositories)
@@ -46,7 +42,7 @@ PDF: O nome do arquivo PDF que será publicado
 
 ![env](https://user-images.githubusercontent.com/3603111/51505655-a6c26a80-1dc6-11e9-8e3c-98afcf4428ed.png)
 
-### Gerando o PDF
+## Gerando o PDF
 
 Inicie o build
 
@@ -60,7 +56,7 @@ Depois clique em Trigger.
 
 ![aguarde](https://user-images.githubusercontent.com/3603111/51505918-2bfa4f00-1dc8-11e9-92f5-a71187da9d86.png)
 
-#### Acessando o PDF
+### Acessando o PDF
 
 Clique no ícone do Github para voltar ao seu repositório
 
@@ -74,7 +70,7 @@ O PDF do trabalho foi gerado, clique no link para acessá-lo.
 
 ![draft](https://user-images.githubusercontent.com/3603111/51506138-77f9c380-1dc9-11e9-9d3a-40f17b3f3d8e.png)
 
-### Editar o texto
+## Editar o texto
 
 Vá para a página inicial do repositório, clique `trabalho-academico.md` e depois no lápis para editar o arquivo.
 
@@ -84,7 +80,7 @@ Atualize o texto inserindo qualquer coisa, depois clique em **Commit changes**.
 
 ![editando](https://user-images.githubusercontent.com/3603111/51506702-6534be00-1dcc-11e9-985f-5bd0e645c89b.png)
 
-### Verifique nova geração
+## Verifique nova geração
 
 Volte ao travis, clique em **builds** e perceba que um novo build foi iniciado para geração do PDF.
 
@@ -94,13 +90,13 @@ Aguarde a geração do PDF finalizar e depois volte aos releases do repositório
 
 ![2-draft](https://user-images.githubusercontent.com/3603111/51506626-f6effb80-1dcb-11e9-9cda-251f9487f7a5.png)
 
-### Verifique as alterações
+## Verifique as alterações
 
 Abra o PDF e verifique as alterações.
 
 ![pdf](https://user-images.githubusercontent.com/3603111/51506814-e8561400-1dcc-11e9-96f0-2f6e2e06ff7b.png)
 
-## Resumo técnico
+# Resumo técnico
 
 Este processo é mesmo utilizado por desenvolvedores de software. Você configurou um servidor de integração contínua para iniciar um **build** (gerar o PDF) sempre que houver alterações submetidas ao repositório.
 
