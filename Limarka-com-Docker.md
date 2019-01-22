@@ -1,18 +1,35 @@
 # Utilizando o limarka através de um container
 
-A utilização do limarka através de um container Docker permite instalação isolada do seu sistema. Requer apenas baixar uma imagem e utilizá-la, não precisa instalar as dependências em seu sistema. Depois, se quiser, pode remover a imagem.
+A utilização do limarka através do docker possui as seguintes vantagens:
 
-# Instalação utilizando container Docker
+- Possibilita instalação isolada.
+- Não causa conflitos de dependências.
+- Melhor desempenho que máquina virtual.
+- Remover a aplicação consiste apenas em remover a imagem do limarka.
 
-O [docker](https://www.docker.com) é uma ferramenta que permite executar um aplicativo dentro de um container, similar a uma máquina virtual, mas de forma 
+# Instalação do Docker
 
-O método de instalação utilizando um Docker é o mais recomendado, uma vez que não afeta o seu sistema. A solução consiste em baixar e utilizar uma imagem Docker com o limarka e todas as dependências, inclusive o LatexLive 2017 completo.
+O método de [Instalação do Docker](https://docs.docker.com/engine/installation/) depende do seu sistema operacional. 
 
-- [Instalação do Docker](https://docs.docker.com/engine/installation/)
-- Baixando imagem do limarka com TexLive 2017 completo (4 GB):
+**Ubuntu**: Para instalar o [Docker Community Edition no Ubuntu siga essas instruções](https://docs.docker.com/install/linux/docker-ce/ubuntu/). Certifique-se de realizar [essas configurações após a instalação](https://docs.docker.com/install/linux/linux-postinstall/).
+
+Para baixar a imagem do limarka digite:
 
 ```
-docker pull edusantana/limarka
+docker pull limarka/limarka
+```
+
+Aguarde o download. Para testar o limarka digite: `docker run limarka/limarka --version`
+
+```
+$ docker run limarka/limarka --version
+limarka 1.0.2
+pandoc 2.5
+(...)
+pdftk 2.02 a Handy Tool for Manipulating PDF Documents
+Latexmk, John Collins, 25 October 2018. Version 4.61
+XeTeX 3.14159265-2.6-0.99999 (TeX Live 2018)
+kpathsea version 6.3.0
 ```
 
 > *O download da imagem demora, pois a imagem contém a instalação completa do TexLive. Mas você só precisará fazer isso uma única vez*.
