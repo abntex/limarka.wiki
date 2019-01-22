@@ -7,6 +7,8 @@ A utilização do limarka através do docker possui as seguintes vantagens para 
 - Possibilita instalação isolada.
 - Possibilita fácil remoção.
 
+**NOTE**: Se você estiver estudando desenvolvimento de aplicações WEB conhecer o Docker possibilitará que você desenvolva aplicações com agilidade e com mais segurança.
+
 # Instalação do Docker
 
 O método de [Instalação do Docker](https://docs.docker.com/engine/installation/) depende do seu sistema operacional. 
