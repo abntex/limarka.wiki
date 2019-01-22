@@ -50,31 +50,39 @@ Para verificar os pacotes disponíveis na imagem do limarka digite:
 
 ```bash
 $ docker run --entrypoint=tlmgr limarka/limarka list --only-installed | tr -d ':' | cut -f 2 -d ' ' | column
-abntex2				geometry			latexconfig			plain
-amscls				glyphlist			latexmk				scheme-infraonly
-amsfonts			graphics			latexmk.x86_64-linux		tetex
-amsmath				graphics-cfg			lipsum				tetex.x86_64-linux
-babel				graphics-def			listings			tex
-babel-portuges			gsftopk				lm				tex-ini-files
-bibtex				gsftopk.x86_64-linux		lualibs				tex.x86_64-linux
-bibtex.x86_64-linux		helvetic			luaotfload			texlive.infra
-booktabs			hyperref			luaotfload.x86_64-linux		texlive.infra.x86_64-linux
-caption				hyphen-base			luatex				textcase
-cm				ifetex				luatex.x86_64-linux		times
-dehyph				ifluatex			makeindex			tipa
-dvipdfmx			iftex				makeindex.x86_64-linux		titling
-dvipdfmx.x86_64-linux		ifxetex				mathspec			tools
-dvips				inconsolata			memoir				unicode-data
-dvips.x86_64-linux		knuth-lib			metafont			upquote
-ec				kpathsea			metafont.x86_64-linux		url
-enumitem			kpathsea.x86_64-linux		mfware				xcolor
-eso-pic				l3kernel			mfware.x86_64-linux		xetex
-etex				l3packages			microtype			xetex.x86_64-linux
-etoolbox			lastpage			natbib				xetexconfig
-euenc				latex				oberdiek			xkeyval
-fancyvrb			latex-bin			pdfpages			xunicode
-fontspec			latex-bin.x86_64-linux		pdftex				zapfding
-framed				latex-fonts			pdftex.x86_64-linux
+abntex2				hyperref			metafont.x86_64-linux
+amscls				hyphen-base			mfware
+amsfonts			ifetex				mfware.x86_64-linux
+amsmath				ifluatex			microtype
+babel				iftex				natbib
+babel-portuges			ifxetex				oberdiek
+bibtex				inconsolata			pdfpages
+bibtex.x86_64-linux		knuth-lib			pdftex
+booktabs			kpathsea			pdftex.x86_64-linux
+caption				kpathsea.x86_64-linux		plain
+cm				l3kernel			scheme-infraonly
+dehyph				l3packages			tetex
+dvipdfmx			lastpage			tetex.x86_64-linux
+dvipdfmx.x86_64-linux		latex				tex
+dvips				latex-bin			tex-ini-files
+dvips.x86_64-linux		latex-bin.x86_64-linux		tex.x86_64-linux
+ec				latex-fonts			texlive.infra
+enumitem			latexconfig			texlive.infra.x86_64-linux
+eso-pic				latexmk				textcase
+etex				latexmk.x86_64-linux		times
+etoolbox			lipsum				tipa
+euenc				listings			titling
+fancyvrb			lm				tools
+fontspec			lualibs				unicode-data
+framed				luaotfload			upquote
+geometry			luaotfload.x86_64-linux		url
+glyphlist			luatex				xcolor
+graphics			luatex.x86_64-linux		xetex
+graphics-cfg			makeindex			xetex.x86_64-linux
+graphics-def			makeindex.x86_64-linux		xetexconfig
+gsftopk				mathspec			xkeyval
+gsftopk.x86_64-linux		memoir				xunicode
+helvetic			metafont			zapfding
 ```
 
 
