@@ -18,6 +18,8 @@ Acesse [https://github.com/abntex/trabalho-academico-limarka](https://github.com
 
 ![forking](https://user-images.githubusercontent.com/3603111/51504741-54cb1600-1dc1-11e9-881e-bd1d96bafccf.png)
 
+### Criando token de acesso
 
+Vamos você precisará [criar um token de acesso através desse link](https://github.com/settings/tokens/new).
 
 
