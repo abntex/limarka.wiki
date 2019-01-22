@@ -59,3 +59,9 @@ Depois clique em Trigger.
 **Aguarde a geração do PDF**
 
 ![aguarde](https://user-images.githubusercontent.com/3603111/51505918-2bfa4f00-1dc8-11e9-92f5-a71187da9d86.png)
+
+#### Acessando o PDF
+
+Clique no ícone do Github para voltar ao seu repositório
+
+![volte-ao-repositorio](https://user-images.githubusercontent.com/3603111/51506013-be025780-1dc8-11e9-9732-65f26c9ea14a.png)
