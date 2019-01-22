@@ -42,6 +42,18 @@ XeTeX 3.14159265-2.6-0.99999 (TeX Live 2018)
 kpathsea version 6.3.0
 ```
 
+## Gerando uma imagem customizada
+
+A imagem docker do limarka vem com o [TinyTex](https://yihui.name/tinytex/) (uma distribuição mínima do LaTeX) e alguns pacotes básicos para compilação do modelo baseado no [abntex2](http://www.abntex.net.br/). Esta imagem é suficiente para gerar a maioria dos trabalhos, mas você não está limitado a ela.
+
+Nossa solução para possibilitar utilização de outros pacotes LaTeX é a geração uma imagem customizada com o Limarka.
+
+Para instalar novos pacotes do LaTeX
+
+esses pacotespara destravar o potencial do LaTeX 
+
+
+
 ## Configure um alias para executar o limarka através do docker
 
 Adicione a seguinte linha ao arquivo `~/.bash_aliases`
