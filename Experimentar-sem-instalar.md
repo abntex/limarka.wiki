@@ -73,3 +73,9 @@ Clique em **releases**:
 O PDF do trabalho foi gerado, clique no link para acessá-lo.
 
 ![draft](https://user-images.githubusercontent.com/3603111/51506138-77f9c380-1dc9-11e9-9d3a-40f17b3f3d8e.png)
+
+### Editar o texto
+
+Vá para a página inicial do repositório, clique `trabalho-academico.md` e depois no lápis para editar o arquivo.
+
+![clique-em-trabalho-academico](https://user-images.githubusercontent.com/3603111/51506324-a0ce8880-1dca-11e9-8dba-ffffac959a8d.png)
