@@ -100,7 +100,7 @@ Aguarde a geração do PDF finalizar e depois volte aos releases do repositório
 
 Abra o PDF e verifique as alterações.
 
-![pdf](https://user-images.githubusercontent.com/3603111/51506785-c197dd80-1dcc-11e9-884c-a2ec9fef5fd0.png)
+![pdf](https://user-images.githubusercontent.com/3603111/51506814-e8561400-1dcc-11e9-96f0-2f6e2e06ff7b.png)
 
 
 
