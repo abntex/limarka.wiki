@@ -13,13 +13,23 @@ O método de [Instalação do Docker](https://docs.docker.com/engine/installatio
 
 **Ubuntu**: Para instalar o [Docker Community Edition no Ubuntu siga essas instruções](https://docs.docker.com/install/linux/docker-ce/ubuntu/). Certifique-se de realizar [essas configurações após a instalação](https://docs.docker.com/install/linux/linux-postinstall/).
 
-Para baixar a imagem do limarka digite:
+Digite o comando a seguir para baixar a imagem do limarka e aguarde o download:
 
 ```
 docker pull limarka/limarka
 ```
 
-Aguarde o download. Para testar o limarka digite: `docker run limarka/limarka --version`
+Verifique o tamanho da imagem do limarka:
+
+```
+$ docker images
+REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
+limarka             custom              69df204e77d5        15 hours ago        794MB
+limarka/limarka     latest              dc1454c894c4        15 hours ago        793MB
+ruby                2-slim              3adca3f881c0        11 days ago         126MB
+```
+
+Para testar o limarka digite: `docker run limarka/limarka --version`
 
 ```
 $ docker run limarka/limarka --version
@@ -32,73 +42,21 @@ XeTeX 3.14159265-2.6-0.99999 (TeX Live 2018)
 kpathsea version 6.3.0
 ```
 
-> *O download da imagem demora, pois a imagem contém a instalação completa do TexLive. Mas você só precisará fazer isso uma única vez*.
+## Configure um alias para executar o limarka através do docker
 
-- Verificando instalação:
-
-```
-$ docker run edusantana/limarka
-Commands:
-  limarka configuracao help  # Exporta e atualiza configurações
-  limarka cronograma         # Imprime código para facilitar elaboração de Cr...
-  limarka exec               # Executa o sistema para geração do documento la...
-  limarka fig ARQUIVO        # Imprime códigos para inclusão de imagens em co...
-  limarka help [COMMAND]     # Describe available commands or one specific co...
-  limarka importa ARQUIVO    # Cria um arquivo trabalho-academico.md com o co...
-  limarka menu               # Inicia um menu interativo, aceita TAB para aut...
-  limarka ref                # Adiciona ou referencia bibliografia
-  limarka tab                # Imprime códigos para inclusão de tabelas em co...
-```
-
-# Entendendo execução do docker
-
-
-## Entrypoint
-
-Quando o comando `docker run edusantana/limarka` é executado sem parâmetros, o comando `limarka` com parâmetro `--help` é invocado e você obtém a resposta apresentada acima. Segundo a nomenclatura do Docker, o comando `limarka` é o [entrypoint da imagem](https://docs.docker.com/engine/reference/builder/#entrypoint).
-
-## 
-
-Sempre que for necessário inserir dados da entrada padrão (digitar algo), será necessário adicionar o comando com o parâmetro `-it`. Por exemplo, o comando `limarka menu` seria executado da seguinte forma:
+Adicione a seguinte linha ao arquivo `~/.bash_aliases`
 
 ```
-$ docker run -it edusantana/limarka menu
-+------------+---------------------------------------------+
-|             Menu interativo - limarka v0.7.2             |
-|                        /trabalho                         |
-+------------+---------------------------------------------+
-| Comando    | Descrição                                   |
-+------------+---------------------------------------------+
-| exec       | Executa o limarka.                          |
-| figura     | Imprime código para adição de Figura.       |
-| tabela     | Imprime código para adição de Tabela.       |
-| cronograma | Imprime código para inclusão de Cronograma. |
-| rascunho   | Executa o limarka lendo de rascunho.md      |
-| web        | Imprime o endereço da documentação online.  |
-| menu       | Imprime esse menu.                          |
-| sair       | Termina o menu interativo.                  |
-+------------+---------------------------------------------+
-Pressione TAB para completar o comando ao digitar: 'sa'+TAB completa para 'sair'
-Qual comando deseja executar? [exec, figura, tabela, cronograma, rascunho, web, menu, sair] sair
+alias limarka='docker run --mount src=`pwd`,target=/trabalho,type=bind limarka/limarka $@'
 ```
 
-## Executando um comando diferente no container
+NOTE: Feche o terminal e abra novamente para o alias poder funcionar.
 
-Para executar um comando diferente do `limarka` no container, é necessário informar um outro comando para o `entrypoint`. O exemplo a seguir mostra a execução do shell `/bin/sh`:
+### Entendendo o comando
 
-```
-$ docker run -it --entrypoint /bin/sh edusantana/limarka
-# ls
-# pwd
-/trabalho
-# exit
-```
+Dentro do docker, para o limarka ter acesso aos arquivos do computador é necessário montar o volume `/trabalho` com o diretório do seu trabalho.
 
-> **É importante ressaltar a importância do parâmetro `-it` nesse caso, pois como a execução do shell requer interação do usuário, sem esse parâmetro o programa é executado e terminado automaticamente**.
-
-## Montando o volume /trabalho
-
-O container é configurado para execução dentro do volume (diretório) `/trabalho`, criado no container. Como pode ser visto na saída do comando `ls` executado anteriormente, esse diretório está vazio. Nós precisaremos *montar* o diretório atual dentro do volume `/trabalho`. Isto é feito através do comando `--mount`:
+<!--
 
 ```
 $ docker run -it --entrypoint /bin/sh --mount src=`pwd`,target=/trabalho,type=bind edusantana/limarka
@@ -111,6 +69,9 @@ Downloads   Imagens  M??sica  VirtualBox VMs  bin      w
 ```
 
 Neste caso, podemos ver que o comando `ls` retornou o conteúdo do diretório atual do meu sistema. A montagem ocorreu utilizando o tipo `bind`, que liga o diretório atual com o volume `/trabalho` no container. Existem outras formas de ligações, mas esta é a forma mais simples. [Consulte o documentação do docker se desejar obter mais informações de montagem](https://docs.docker.com/engine/reference/commandline/run/#add-bind-mounts-or-volumes-using-the-mount-flag).
+
+-->
+
 
 # Editores de texto Markdown
 
