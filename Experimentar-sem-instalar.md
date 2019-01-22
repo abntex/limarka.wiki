@@ -70,6 +70,6 @@ Clique em **releases**:
 
 ![clique-releases](https://user-images.githubusercontent.com/3603111/51506063-23564880-1dc9-11e9-86ce-43e0698f4625.png)
 
-O seu PDF foi gerado, clique no link para acessá-lo.
+O PDF do trabalho foi gerado, clique no link para acessá-lo.
 
 ![draft](https://user-images.githubusercontent.com/3603111/51506138-77f9c380-1dc9-11e9-9d3a-40f17b3f3d8e.png)
