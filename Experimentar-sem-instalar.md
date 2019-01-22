@@ -102,4 +102,10 @@ Abra o PDF e verifique as alterações.
 
 ![pdf](https://user-images.githubusercontent.com/3603111/51506814-e8561400-1dcc-11e9-96f0-2f6e2e06ff7b.png)
 
+## Resumo técnico
+
+Este processo é mesmo utilizado por desenvolvedores de software. Você configurou um servidor de integração contínua para iniciar um **build** (gerar o PDF) sempre que houver alterações submetidas ao repositório.
+
+**NOTE**: Caso tenha ficado curioso(a) sobre este processo ele está configurado no arquivo [.travis.yml](https://github.com/abntex/trabalho-academico-limarka/blob/master/.travis.yml). Neste processo utilizamos o limarka através de uma imagem docker, uma forma moderna de distribuir aplicações.
+
 [![Próxima página](imagens/proxima-pagina.png)](Instalação-Visão-Geral)
