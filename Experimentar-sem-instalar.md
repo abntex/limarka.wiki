@@ -96,6 +96,11 @@ Aguarde a geração do PDF finalizar e depois volte aos releases do repositório
 
 ![2-draft](https://user-images.githubusercontent.com/3603111/51506626-f6effb80-1dcb-11e9-9cda-251f9487f7a5.png)
 
+### Verifique as alterações
+
+Abra o PDF e verifique as alterações.
+
+![pdf](https://user-images.githubusercontent.com/3603111/51506785-c197dd80-1dcc-11e9-884c-a2ec9fef5fd0.png)
 
 
 
