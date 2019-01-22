@@ -46,7 +46,10 @@ kpathsea version 6.3.0
 
 A imagem docker do limarka vem com o [TinyTex](https://yihui.name/tinytex/) (uma distribuição mínima do LaTeX) e alguns pacotes básicos para compilação do modelo baseado no [abntex2](http://www.abntex.net.br/). Esta imagem é suficiente para gerar a maioria dos trabalhos, mas você não está limitado a ela.
 
-Nossa solução para possibilitar utilização de outros pacotes LaTeX é a geração uma imagem customizada com o Limarka.
+Nossa solução para possibilitar utilização de outros pacotes LaTeX é a geração uma imagem customizada com o Limarka. Por exemplo, o pacote `subfig` possibilita inserir figuras uma a lado da outra ou em mosaico, como mostrado a seguir:
+
+![subfig](https://user-images.githubusercontent.com/3603111/51533267-106f6280-1e21-11e9-8f74-19870a1b3e2b.png)
+
 
 Para instalar novos pacotes do LaTeX
 
