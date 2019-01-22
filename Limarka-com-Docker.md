@@ -42,11 +42,9 @@ XeTeX 3.14159265-2.6-0.99999 (TeX Live 2018)
 kpathsea version 6.3.0
 ```
 
-## Gerando uma imagem customizada
+## Solução com imagem docker customizada
 
-A imagem docker do limarka vem com o [TinyTex](https://yihui.name/tinytex/) (uma distribuição mínima do LaTeX) e alguns pacotes básicos para compilação do modelo baseado no [abntex2](http://www.abntex.net.br/). Esta imagem é suficiente para gerar a maioria dos trabalhos.
-
-Para verificar os pacotes disponíveis na imagem do limarka digite:
+A imagem docker do limarka vem com o [TinyTex](https://yihui.name/tinytex/) (uma distribuição mínima do LaTeX) e alguns pacotes básicos para compilação do modelo baseado no [abntex2](http://www.abntex.net.br/). Esta imagem é suficiente para gerar a maioria dos trabalhos. Para verificar os pacotes disponíveis na imagem do limarka digite:
 
 ```bash
 $ docker run --entrypoint=tlmgr limarka/limarka list --only-installed \
@@ -57,46 +55,83 @@ amsfonts			ifetex				mfware.x86_64-linux
 amsmath				ifluatex			microtype
 babel				iftex				natbib
 babel-portuges			ifxetex				oberdiek
-bibtex				inconsolata			pdfpages
-bibtex.x86_64-linux		knuth-lib			pdftex
-booktabs			kpathsea			pdftex.x86_64-linux
-caption				kpathsea.x86_64-linux		plain
-cm				l3kernel			scheme-infraonly
-dehyph				l3packages			tetex
-dvipdfmx			lastpage			tetex.x86_64-linux
-dvipdfmx.x86_64-linux		latex				tex
-dvips				latex-bin			tex-ini-files
-dvips.x86_64-linux		latex-bin.x86_64-linux		tex.x86_64-linux
-ec				latex-fonts			texlive.infra
-enumitem			latexconfig			texlive.infra.x86_64-linux
-eso-pic				latexmk				textcase
-etex				latexmk.x86_64-linux		times
-etoolbox			lipsum				tipa
-euenc				listings			titling
-fancyvrb			lm				tools
-fontspec			lualibs				unicode-data
-framed				luaotfload			upquote
-geometry			luaotfload.x86_64-linux		url
-glyphlist			luatex				xcolor
-graphics			luatex.x86_64-linux		xetex
-graphics-cfg			makeindex			xetex.x86_64-linux
-graphics-def			makeindex.x86_64-linux		xetexconfig
-gsftopk				mathspec			xkeyval
+(...)
 gsftopk.x86_64-linux		memoir				xunicode
 helvetic			metafont			zapfding
 ```
 
-
- mas você não está limitado a ela.
-
-Nossa solução para possibilitar utilização de outros pacotes LaTeX é a geração uma imagem customizada com o Limarka. Por exemplo, o pacote `subfig` possibilita inserir figuras uma a lado da outra ou em mosaico, como mostrado a seguir:
+Mas você não está limitado a utilizar apenas esses pacotes. Nossa solução para possibilitar utilização de outros pacotes LaTeX é a geração uma imagem customizada com o Limarka. Por exemplo, o pacote `subfig` possibilita inserir figuras ao lado da outra ou em mosaico, como mostrado a seguir:
 
 ![subfig](https://user-images.githubusercontent.com/3603111/51533267-106f6280-1e21-11e9-8f74-19870a1b3e2b.png)
 
+Verifique que o pacote não está instalado:
+
+```bash
+$ docker run --entrypoint=tlmgr limarka/limarka list --only-installed | grep fig
+i graphics-cfg: Sample configuration files for LaTeX color and graphics
+i latexconfig: configuration files for LaTeX-related formats
+i xetexconfig: crop.cfg for XeLaTeX
+```
 
 Para instalar novos pacotes do LaTeX
 
 esses pacotespara destravar o potencial do LaTeX 
+
+### Gerando uma imagem customizada
+
+A instalação de novos pacotes, no TinyTeX, é realizada da seguinte forma:
+
+    tlmgr install pacote1 pacote2 ... pacoteN
+
+Inspecione [esse arquivo Dockerfile](https://github.com/abntex/trabalho-academico-limarka/blob/master/Dockerfile) e verifique que o comando `tlmgr install subfig` está contido dentro dele.
+
+O nosso próximo passo será construir uma nova imagem docker, que será intitulada `limarka:customizada`, construída com base na do limarka:
+
+
+Para gerar uma nova imagem digite:
+
+```bash
+$ docker build -t limarka:customizada - < Dockerfile
+Sending build context to Docker daemon  2.048kB
+Step 1/2 : FROM limarka/limarka:latest
+ ---> dc1454c894c4
+Step 2/2 : RUN tlmgr install subfig
+ ---> Running in aa8eb6883ceb
+tlmgr: package repository http://mirror.las.iastate.edu/tex-archive/systems/texlive/tlnet (verified)
+[1/1, ??:??/??:??] install: subfig [7k]
+running mktexlsr ...
+done running mktexlsr.
+tlmgr: package log updated: /root/.TinyTeX/texmf-var/web2c/tlmgr.log
+Removing intermediate container aa8eb6883ceb
+ ---> c09e489465ac
+Successfully built c09e489465ac
+Successfully tagged limarka:customizada
+```
+
+Agora verifique a nova imagem foi criada:
+
+```bash
+$ docker images
+REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
+limarka             customizada         c09e489465ac        2 minutes ago       808MB
+limarka/limarka     tinytex             3572a0e12522        20 hours ago        793MB
+limarka/limarka     latest              dc1454c894c4        26 hours ago        793MB
+ruby                2-slim              3adca3f881c0        11 days ago         126MB
+```
+
+
+
+
+
+$ cat Dockerfile 
+# Utilize esse arquivo para gerar uma imagem docker customizada do limarka
+# Documentação: https://github.com/abntex/limarka/wiki/Limarka-com-Docker
+
+FROM limarka/limarka:latest
+
+# Adicione os pacotes que precisa instalar nessa imagem customizada:
+RUN tlmgr install subfig
+
 
 
 
