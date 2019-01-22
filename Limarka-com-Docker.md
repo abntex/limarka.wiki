@@ -60,7 +60,7 @@ gsftopk.x86_64-linux		memoir				xunicode
 helvetic			metafont			zapfding
 ```
 
-Mas você não está limitado a utilizar apenas esses pacotes. Nossa solução para possibilitar utilização de outros pacotes LaTeX é a geração uma imagem customizada com o Limarka. Por exemplo, o pacote `subfig` possibilita inserir figuras ao lado da outra ou em mosaico, como mostrado a seguir:
+Mas você não está limitado a utilizar apenas esses pacotes. Nossa solução para possibilitar utilização de outros pacotes LaTeX é a geração uma imagem customizada com o Limarka. Por exemplo, o pacote [subfig](https://ctan.org/pkg/subfig) possibilita inserir figuras ao lado da outra (ou em mosaico), como mostrado a seguir:
 
 ![subfig](https://user-images.githubusercontent.com/3603111/51533267-106f6280-1e21-11e9-8f74-19870a1b3e2b.png)
 
@@ -73,22 +73,11 @@ i latexconfig: configuration files for LaTeX-related formats
 i xetexconfig: crop.cfg for XeLaTeX
 ```
 
-Para instalar novos pacotes do LaTeX
-
-esses pacotespara destravar o potencial do LaTeX 
-
 ### Gerando uma imagem customizada
 
-A instalação de novos pacotes, no TinyTeX, é realizada da seguinte forma:
+A instalação de novos pacotes, no TinyTeX, é realizada da seguinte forma: `tlmgr install pacote1 pacote2 ... pacoteN`. Inspecione [esse arquivo Dockerfile](https://github.com/abntex/trabalho-academico-limarka/blob/master/Dockerfile) e verifique que o comando `tlmgr install subfig` está contido dentro dele.
 
-    tlmgr install pacote1 pacote2 ... pacoteN
-
-Inspecione [esse arquivo Dockerfile](https://github.com/abntex/trabalho-academico-limarka/blob/master/Dockerfile) e verifique que o comando `tlmgr install subfig` está contido dentro dele.
-
-O nosso próximo passo será construir uma nova imagem docker, que será intitulada `limarka:customizada`, construída com base na do limarka:
-
-
-Para gerar uma nova imagem digite:
+O nosso próximo passo será construir uma nova imagem intitulada `limarka:customizada`:
 
 ```bash
 $ docker build -t limarka:customizada - < Dockerfile
@@ -108,7 +97,7 @@ Successfully built c09e489465ac
 Successfully tagged limarka:customizada
 ```
 
-Agora verifique a nova imagem foi criada:
+Podemos verificar que a nova imagem foi criada:
 
 ```bash
 $ docker images
@@ -119,35 +108,49 @@ limarka/limarka     latest              dc1454c894c4        26 hours ago        
 ruby                2-slim              3adca3f881c0        11 days ago         126MB
 ```
 
+Agora vamos verificar que o pacote está disponível na imagem customizada:
 
+```bash
+$ docker run --entrypoint=tlmgr limarka:customizada list --only-installed | grep fig
+i graphics-cfg: Sample configuration files for LaTeX color and graphics
+i latexconfig: configuration files for LaTeX-related formats
+i subfig: Figures broken into subfigures
+i xetexconfig: crop.cfg for XeLaTeX
+```
 
+Agora vamos remover a imagem customizada:
 
+```
+$ docker rmi limarka:customizada 
+Untagged: limarka:customizada
+Deleted: sha256:97e05471c85a7a18ea668e726364d0f2ed9040b4657b251a004b4e233f8e3554
+Deleted: sha256:9f054d6a1ebf1d12930660e700a2829f151c33724a0b45afda59206e74137d79
+```
 
-$ cat Dockerfile 
-# Utilize esse arquivo para gerar uma imagem docker customizada do limarka
-# Documentação: https://github.com/abntex/limarka/wiki/Limarka-com-Docker
+## Configure aliases para executar o limarka
 
-FROM limarka/limarka:latest
+Agora vamos configurar *aliases* para facilitar a construção da imagem customizada e a execução do limarka a partir dela. Adicione as seguintes linhas ao arquivo `~/.bash_aliases`:
 
-# Adicione os pacotes que precisa instalar nessa imagem customizada:
-RUN tlmgr install subfig
+```
+alias limarka_build='docker build -t limarka:customizada - < Dockerfile'
+alias limarka='docker run --mount src=`pwd`,target=/trabalho,type=bind limarka:customizada $@'
+```
 
+Feche o terminal e abra novamente. Teste as invocações dos comandos `limarka_build` e `limarka`.
 
+**NOTE**: Caso você se deparou com o erro `Unable to find image 'limarka:customizada' locally` é porque você está invocado a imagem customizada sem ter criado ela antes.
 
-
-## Configure um alias para executar o limarka através do docker
-
-Adicione a seguinte linha ao arquivo `~/.bash_aliases`
+Se você **não pretende utilizar uma imagem customizada**, configure o seguinte alias:
 
 ```
 alias limarka='docker run --mount src=`pwd`,target=/trabalho,type=bind limarka/limarka $@'
-```
+``` 
 
-NOTE: Feche o terminal e abra novamente para o alias poder funcionar.
+<!--
+### Entendendo a opção mount
 
-### Entendendo o comando
-
-Dentro do docker, para o limarka ter acesso aos arquivos do computador é necessário montar o volume `/trabalho` com o diretório do seu trabalho.
+Dentro do docker, para o limarka ter acesso aos arquivos do computador é necessário montar o volume `/trabalho` com o diretório contendo seu trabalho. 
+-->
 
 <!--
 
