@@ -46,7 +46,6 @@ PDF: O nome do arquivo PDF que será publicado
 
 ![env](https://user-images.githubusercontent.com/3603111/51505655-a6c26a80-1dc6-11e9-8e3c-98afcf4428ed.png)
 
+Inicie o build:
 
-
-
-
+![iniciando-build](https://user-images.githubusercontent.com/3603111/51505797-7f1fd200-1dc7-11e9-9a80-6e7d6f3ec9db.png)
