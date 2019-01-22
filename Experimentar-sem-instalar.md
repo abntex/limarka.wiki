@@ -65,3 +65,7 @@ Depois clique em Trigger.
 Clique no ícone do Github para voltar ao seu repositório
 
 ![volte-ao-repositorio](https://user-images.githubusercontent.com/3603111/51506013-be025780-1dc8-11e9-9732-65f26c9ea14a.png)
+
+Clique em **releases**:
+
+![clique-releases](https://user-images.githubusercontent.com/3603111/51506063-23564880-1dc9-11e9-86ce-43e0698f4625.png)
