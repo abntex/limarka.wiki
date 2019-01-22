@@ -79,3 +79,14 @@ O PDF do trabalho foi gerado, clique no link para acessá-lo.
 Vá para a página inicial do repositório, clique `trabalho-academico.md` e depois no lápis para editar o arquivo.
 
 ![clique-em-trabalho-academico](https://user-images.githubusercontent.com/3603111/51506324-a0ce8880-1dca-11e9-8dba-ffffac959a8d.png)
+
+Atualize o texto inserindo qualquer coisa, depois clique em **Commit changes**.
+
+![clique-em-trabalho-academico](https://user-images.githubusercontent.com/3603111/51506436-1e929400-1dcb-11e9-88ed-c7fb31a8e29c.png)
+
+### Verifique nova geração
+
+Volte ao travis, clique em **builds** e perceba que um novo build foi iniciado para geração do PDF.
+
+![build-history](https://user-images.githubusercontent.com/3603111/51506548-93fe6480-1dcb-11e9-9041-46aad3738fd9.png)
+
