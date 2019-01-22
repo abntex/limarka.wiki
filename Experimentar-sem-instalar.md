@@ -1,6 +1,12 @@
-O propósito desta página é permitir os usuários experimentem o limarka rapidamente, sem precisar instalar software. Se não desejar experimentá-lo desta forma pode avançar para próxima seção: [[Instalação Visão Geral]].
+O propósito desta página é permitir os usuários experimentem o limarka rapidamente, sem precisar instalar software. 
 
-**NOTE**: Caso você venha a utilizar o limarka provavelmente irá instalá-lo e usá-lo localmente. O método descrito a seguir **NÃO é método mais ágil** porém agiliza a experimentação do limarka.
+**NOTA**: Caso você venha a utilizar o limarka provavelmente irá instalá-lo e usá-lo localmente. O método descrito a seguir **NÃO é método mais ágil** apenas agiliza a experimentação do limarka.
+
+> Se não desejar experimentá-lo desta forma pode avançar para próxima seção: [[Instalação Visão Geral]].
+
+**NOTA2**: Se você se interessa por desenvolvimento de aplicações recomendo que siga as instruções deste guia, pois ele apresenta como utilizar o github para hospedar projetos e um servidor de integração contínua para gerar artefatos e publicá-lo no github.
+
+O texto abaixo contém as instruções para experimentar o limarka sem instalar nada.
 
 ## Registre-se e faça um login no Github
 
