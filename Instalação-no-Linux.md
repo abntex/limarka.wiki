@@ -1,10 +1,6 @@
-As instruções apresentadas aqui são para o Linux Ubuntu, a instalação em outros sistemas ocorre de forma similar.
+Atualmente a [utilização do limarka através do docker](Limarka-com-Docker) é a alternativa mais fácil e recomendada, experimente ela antes!
 
-<!--
-# Utilizando Docker
-
-Atualmente, a [utilização do limarka através do docker](Limarka-com-Docker) é a alternativa mais recomendada.
--->
+A seguir estão as instruções da instalação do limarka no Linux.
 
 # Dependências (instalação no sistema)
 
@@ -14,24 +10,24 @@ Atualmente, a [utilização do limarka através do docker](Limarka-com-Docker) �
 
 ## pandoc
 
-**OBS**: Deve-se instalar a última versão do pandoc [manualmente](http://pandoc.org/installing.html#linux). Não utilize a da sua distribuição.
+**OBS**: Deve-se instalar a última versão do pandoc [manualmente](http://pandoc.org/installing.html#linux). Não utilize a da sua distribuição pois pode está desatualizada.
 
 Vá para [a página de releases do pandoc](https://github.com/jgm/pandoc/releases/latest) e baixe a última versão e instale. Exemplo:
 
     wget https://github.com/jgm/pandoc/releases/download/2.5/pandoc-2.5-1-amd64.deb
     sudo dpkg -i pandoc-*.deb
 
-## Instalação com o TinyTeX (recomendado e experimental)
+## Instalação com o TinyTeX (preferível)
 
-Desde 2019 atualizamos os testes para funcionar com o [tinytex](https://yihui.name/tinytex/), que é um distribuição menor do texlive. Para instalar, execute:
+Desde 2019 atualizamos os testes para funcionar com o [tinytex](https://yihui.name/tinytex/), que é um distribuição menor do texlive. Para instalá-lo execute:
 
     wget -qO- "https://yihui.name/gh/tinytex/tools/install-unx.sh" | sh
 
-Instalação manual dos pacotes latex:
+Instale os pacotes utilizados pelo modelo do limarka digitando:
 
     tlmgr install memoir abntex2 lastpage microtype lipsum pdfpages ifetex textcase enumitem xcolor babel-portuges listings
 
-Instalação das demais dependências:
+Instale as demais dependências:
 
     sudo apt-get install ruby-full pdftk poppler-utils xclip make gcc
 
@@ -39,7 +35,7 @@ Próximo passo: [instalar o limarka](#Limarka)
 
 ## Instalação com o texlive
 
-**OBS**: A instalação do texlive (completo ou essencial) costuma demorar vários minutos, ou até horas, dependendo da sua conexão com a internet. A vantagem é que você não terá erros caso deseje utilizar pacotes não presentes na distribuição do limarka.
+**OBS**: A instalação do texlive (completo ou essencial) costuma demorar vários minutos, ou até horas, dependendo da sua conexão com a internet. A vantagem é que você não terá erros caso deseje utilizar pacotes não instalados previamente.
 
 Para instalar as dependências do limarka com o texlive completo (4 GB) abra um terminal e execute nele:
 
@@ -92,7 +88,7 @@ Para instalar o limarka digite em um terminal:
 
     sudo gem install limarka
     
-Esse é o mesmo comando para atualizar o limarka, caso possua uma versão anterior instalada.
+**NOTE**: Este é o mesmo comando para atualizar o limarka, caso possua uma versão anterior instalada.
 
 ## Verificando instalação
 
@@ -185,6 +181,6 @@ Escolha apenas um desses:
 
 O Evince, leitor de PDF padrão do Ubuntu, pode ser utilizado. Na realidade o limarka é intensivamente testado com ele.
 
-Um leitor mais completo é o [pdf-xchange-viewer](https://www.tracker-software.com/product/pdf-xchange-viewer), que pode ser instalado no Linux através do wine. É o leitor recomendado caso tenha optado por gerir as referências com o Docear.
+Um leitor mais completo é o [pdf-xchange-viewer](https://www.tracker-software.com/product/pdf-xchange-viewer), que pode ser instalado no Linux através do wine. É o leitor recomendado caso tenha optado por gerir as referências de sua pesquisa com o Docear.
 
 [![Próxima página](imagens/proxima-pagina.png)](Baixando-um-modelo-de-projeto)
