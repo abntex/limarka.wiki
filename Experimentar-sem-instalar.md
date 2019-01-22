@@ -90,3 +90,10 @@ Volte ao travis, clique em **builds** e perceba que um novo build foi iniciado p
 
 ![build-history](https://user-images.githubusercontent.com/3603111/51506548-93fe6480-1dcb-11e9-9041-46aad3738fd9.png)
 
+Aguarde a geração do PDF finalizar e depois volte aos releases do repositório. Perceba que um outro PDF foi publicado:
+
+![2-draft](https://user-images.githubusercontent.com/3603111/51506626-f6effb80-1dcb-11e9-9cda-251f9487f7a5.png)
+
+
+
+
