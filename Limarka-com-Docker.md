@@ -11,7 +11,7 @@ A utilização do limarka através do docker possui as seguintes vantagens para 
 
 # Resumo rápido
 
-1. [Instale o docker](#Instalação-do-Docker) e realize [os passos pós-instalação no linux](https://docs.docker.com/install/linux/linux-postinstall/)
+1. [Instale o docker](#Instalação-do-Docker) e realize [os passos pós-instalação caso esteja no linux](https://docs.docker.com/install/linux/linux-postinstall/)
 2. Execute:
 
 ```bash
