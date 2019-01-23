@@ -1,11 +1,9 @@
 
 # Geração automática do PDF ao editar o arquivo texto
 
-O modelo oficial possui permite a geração automática do PDF ao salvar as alterações dos arquivos.
+O modelo oficial permite a geração automática do PDF ao salvar as alterações dos arquivos de texto, configuração, etc.
 
-Requer que a ferramenta `pdfgrep` esteja instalada. 
-
-A [partir da versão 0.8.0](https://github.com/abntex/limarka/issues/141) a instalação do limarka instala as dependência dos gems `guard` e `guard-shell`. Para iniciá-los execute o comando `guard` (ignore os erros):
+Para iniciá-los execute o comando `guard` (ignore os erros):
 
 ```
 $ guard 
