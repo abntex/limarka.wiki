@@ -9,6 +9,25 @@ A utilização do limarka através do docker possui as seguintes vantagens para 
 
 **NOTE**: Se você estiver estudando desenvolvimento de aplicações WEB conhecer o Docker possibilitará que você desenvolva aplicações com agilidade e com mais segurança.
 
+# Resumo
+
+1. [Instale o docker](#Instalação-do-Docker)
+2. Execute:
+
+```bash
+docker pull limarka/limarka
+wget https://github.com/abntex/trabalho-academico-limarka/raw/master/Dockerfile
+docker build -t limarka:customizada - < Dockerfile
+```
+
+3. Adicione as seguintes linhas ao arquivo `~/.bash_aliases`:
+
+```
+alias limarka_build='docker build -t limarka:customizada - < Dockerfile'
+alias limarka='docker run --mount src=`pwd`,target=/trabalho,type=bind limarka:customizada $@'
+alias guard='docker run -it --entrypoint guard --mount src=`pwd`,target=/trabalho,type=bind limarka:customizada --no-bundler-warning $@'
+```    
+
 # Instalação do Docker
 
 O método de [Instalação do Docker](https://docs.docker.com/engine/installation/) depende do seu sistema operacional. 
@@ -82,6 +101,7 @@ A instalação de novos pacotes, no TinyTeX, é realizada da seguinte forma: `tl
 O nosso próximo passo será construir uma nova imagem intitulada `limarka:customizada`:
 
 ```bash
+$ wget https://github.com/abntex/trabalho-academico-limarka/raw/master/Dockerfile
 $ docker build -t limarka:customizada - < Dockerfile
 Sending build context to Docker daemon  2.048kB
 Step 1/2 : FROM limarka/limarka:latest
@@ -136,16 +156,20 @@ Agora vamos configurar *aliases* para facilitar a construção da imagem customi
 ```
 alias limarka_build='docker build -t limarka:customizada - < Dockerfile'
 alias limarka='docker run --mount src=`pwd`,target=/trabalho,type=bind limarka:customizada $@'
+alias guard='docker run -it --entrypoint guard --mount src=`pwd`,target=/trabalho,type=bind limarka:customizada --no-bundler-warning $@'
 ```
 
 Feche o terminal e abra novamente. Teste as invocações dos comandos `limarka_build` e `limarka`.
 
 **NOTE**: Caso você se deparou com o erro *Unable to find image 'limarka:customizada' locally* é porque você está invocado a imagem customizada do limarka sem ter criada ela antes. Invoque o `limarka_build`.
 
+**NOTE**: Se você executar `guard` provavelmente obterá um erro (`No Guardfile found`), pois ele foi projetado para ser utilizado dentro de um diretório que contém um modelo (que será explicado na próxima seção).
+
 Se você **não pretende utilizar uma imagem customizada**, adicione as seguintes linhas ao arquivo `~/.bash_aliases`:
 
 ```bash
 alias limarka='docker run --mount src=`pwd`,target=/trabalho,type=bind limarka/limarka $@'
+alias guard='docker run -it --entrypoint guard --mount src=`pwd`,target=/trabalho,type=bind limarka/limarka --no-bundler-warning $@'
 ``` 
 
 <!--
