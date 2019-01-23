@@ -9,7 +9,7 @@ A utilização do limarka através do docker possui as seguintes vantagens para 
 
 **NOTE**: Se você estiver estudando desenvolvimento de aplicações WEB conhecer o Docker possibilitará que você desenvolva aplicações com agilidade e com mais segurança.
 
-# Resumo
+# Resumo rápido
 
 1. [Instale o docker](#Instalação-do-Docker) e realize [os passos pós-instalação no linux](https://docs.docker.com/install/linux/linux-postinstall/)
 2. Execute:
@@ -27,6 +27,8 @@ alias limarka_build='docker build -t limarka:customizada - < Dockerfile'
 alias limarka='docker run --mount src=`pwd`,target=/trabalho,type=bind limarka:customizada $@'
 alias guard='docker run -it --entrypoint guard --mount src=`pwd`,target=/trabalho,type=bind limarka:customizada --no-bundler-warning $@'
 ```    
+
+As seções seguintes apresenta a instalação resumida acima.
 
 # Instalação do Docker
 
