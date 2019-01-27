@@ -23,7 +23,7 @@ docker build -t limarka:customizada - < Dockerfile
 3. Adicione as seguintes linhas ao arquivo `~/.bash_aliases`:
 
 ```
-alias limarka_build='docker build -t limarka:customizada - < Dockerfile'
+alias limarka_build='docker build -t limarka:customizada $@ - < Dockerfile'
 alias limarka='docker run --mount src=`pwd`,target=/trabalho,type=bind limarka:customizada $@'
 alias guard='docker run -it --entrypoint guard --mount src=`pwd`,target=/trabalho,type=bind limarka:customizada --no-bundler-warning $@'
 ```    
@@ -156,7 +156,7 @@ Deleted: sha256:9f054d6a1ebf1d12930660e700a2829f151c33724a0b45afda59206e74137d79
 Agora vamos configurar *aliases* para facilitar a construção da imagem customizada e a execução do limarka a partir dela. Adicione as seguintes linhas ao arquivo `~/.bash_aliases`:
 
 ```
-alias limarka_build='docker build -t limarka:customizada - < Dockerfile'
+alias limarka_build='docker build -t limarka:customizada $@ - < Dockerfile'
 alias limarka='docker run --mount src=`pwd`,target=/trabalho,type=bind limarka:customizada $@'
 alias guard='docker run -it --entrypoint guard --mount src=`pwd`,target=/trabalho,type=bind limarka:customizada --no-bundler-warning $@'
 ```
