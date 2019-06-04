@@ -216,6 +216,10 @@ Para utilizar a versão mais recente em desenvolvimento (instável) na criação
 FROM limarka/limarka:dev
 ```
 
+## Dockerhub
+
+- Veja todas as [imagens do limarka no docker hub](https://hub.docker.com/r/limarka/limarka)
+
 # Editores de texto Markdown
 
 Mesmo utilizando um container docker, você precisará de um editor de texto para editar os arquivos Markdown. Consulte as demais páginas de instalação (no canto direito) para instalar um editor de texto.
