@@ -209,10 +209,10 @@ Neste caso, podemos ver que o comando `ls` retornou o conteúdo do diretório at
 
 #### Versão de desenvolvimento
 
-Para utilizar a versão mais recente em desenvolvimento (instável) na criação da imagem customizada utilize a tag `dev`, altere a seguinte link no Dockerfile:
+Para utilizar a versão mais recente em desenvolvimento (instável) na criação da imagem customizada utilize a tag `dev`, altere a seguinte link no [Dockerfile](https://github.com/abntex/trabalho-academico-limarka/blob/master/Dockerfile) e gere a imagem novamente:
 
 ```Dockerfile
-#FROM limarka/limarka:latest
+# FROM limarka/limarka:latest
 FROM limarka/limarka:dev
 ```
 
