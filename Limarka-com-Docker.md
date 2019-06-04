@@ -28,7 +28,7 @@ alias limarka='docker run --mount src=`pwd`,target=/trabalho,type=bind limarka:c
 alias guard='docker run -it --entrypoint guard --mount src=`pwd`,target=/trabalho,type=bind limarka:customizada --no-bundler-warning $@'
 ```    
 
-As seções seguintes apresenta a instalação resumida acima.
+As seções seguintes explica a instalação que foi resumida acima.
 
 # Instalação do Docker
 
@@ -64,6 +64,16 @@ Latexmk, John Collins, 25 October 2018. Version 4.61
 XeTeX 3.14159265-2.6-0.99999 (TeX Live 2018)
 kpathsea version 6.3.0
 ```
+
+### Versão de desenvolvimento
+
+Para ter acesso a versão mais recente em desenvolvimento (instável) utilize a imagem com tag `dev`:
+
+```
+docker run limarka/limarka:dev --version
+```
+
+Esta imagem contém o código que está na branch `master`.
 
 ## Solução com imagem docker customizada
 
@@ -197,6 +207,14 @@ Neste caso, podemos ver que o comando `ls` retornou o conteúdo do diretório at
 
 -->
 
+#### Versão de desenvolvimento
+
+Para utilizar a versão mais recente em desenvolvimento (instável) na criação da imagem customizada utilize a tag `dev`, altere a seguinte link no Dockerfile:
+
+```Dockerfile
+#FROM limarka/limarka:latest
+FROM limarka/limarka:dev
+```
 
 # Editores de texto Markdown
 
