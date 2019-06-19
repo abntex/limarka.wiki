@@ -25,7 +25,7 @@ docker build -t limarka:customizada - < Dockerfile
 ```
 alias limarka_build='docker build -t limarka:customizada $@ - < Dockerfile'
 alias limarka='docker run --mount src=`pwd`,target=/trabalho,type=bind limarka:customizada $@'
-alias guard='docker run -it --entrypoint guard --mount src=`pwd`,target=/trabalho,type=bind limarka:customizada --no-bundler-warning $@'
+alias limarka_guard='docker run -it --entrypoint guard --mount src=`pwd`,target=/trabalho,type=bind limarka:customizada --no-bundler-warning $@'
 ```    
 
 As seções seguintes explica a instalação que foi resumida acima.
@@ -168,20 +168,20 @@ Agora vamos configurar *aliases* para facilitar a construção da imagem customi
 ```
 alias limarka_build='docker build -t limarka:customizada $@ - < Dockerfile'
 alias limarka='docker run --mount src=`pwd`,target=/trabalho,type=bind limarka:customizada $@'
-alias guard='docker run -it --entrypoint guard --mount src=`pwd`,target=/trabalho,type=bind limarka:customizada --no-bundler-warning $@'
+alias limarka_guard='docker run -it --entrypoint guard --mount src=`pwd`,target=/trabalho,type=bind limarka:customizada --no-bundler-warning $@'
 ```
 
 Feche o terminal e abra novamente. Teste as invocações dos comandos `limarka_build` e `limarka`.
 
 **NOTE**: Caso você se deparou com o erro *Unable to find image 'limarka:customizada' locally* é porque você está invocado a imagem customizada do limarka sem ter criada ela antes. Invoque o `limarka_build`.
 
-**NOTE**: Se você executar `guard` provavelmente obterá um erro (`No Guardfile found`), pois ele foi projetado para ser utilizado dentro de um diretório que contém um modelo (que será explicado na próxima seção).
+**NOTE**: Se você executar `limarka_guard` pode ser que apareça um warning (`No Guardfile found`), mas pode ser ignorado.
 
 Se você **não pretende utilizar uma imagem customizada**, adicione as seguintes linhas ao arquivo `~/.bash_aliases`:
 
 ```bash
 alias limarka='docker run --mount src=`pwd`,target=/trabalho,type=bind limarka/limarka $@'
-alias guard='docker run -it --entrypoint guard --mount src=`pwd`,target=/trabalho,type=bind limarka/limarka --no-bundler-warning $@'
+alias limarka_guard='docker run -it --entrypoint guard --mount src=`pwd`,target=/trabalho,type=bind limarka/limarka --no-bundler-warning $@'
 ``` 
 
 <!--
