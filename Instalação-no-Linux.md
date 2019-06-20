@@ -4,8 +4,6 @@ A seguir estão as instruções da instalação do limarka no Linux.
 
 # Dependências (instalação no sistema)
 
-**OBS**: A partir de 2019, a versão oficial de latex limarka deixou de ser o texlive (4 GB) e passou a ser **TinyTeX (183 mb)**.
-
 **OBS para usuários do Ubuntu 18.04**: O pacote pdftk está [faltando](https://bugs.launchpad.net/ubuntu/+source/pdftk/+bug/1757314) no repositório oficial. Uma alternativa é adicionar um repositório que contém um fork do pacote: `sudo add-apt-repository ppa:malteworld/ppa`, atualizar as dependências `sudo apt update` e continuar com uma das opções abaixo. [Pretendemos no futuro não precisar mais dele](https://github.com/abntex/limarka/issues/169).
 
 ## pandoc
@@ -17,15 +15,20 @@ Vá para [a página de releases do pandoc](https://github.com/jgm/pandoc/release
     wget https://github.com/jgm/pandoc/releases/download/2.5/pandoc-2.5-1-amd64.deb
     sudo dpkg -i pandoc-*.deb
 
-## Instalação com o TinyTeX (preferível)
+## Instalação do Latex
 
-Desde 2019 atualizamos os testes para funcionar com o [tinytex](https://yihui.name/tinytex/), que é um distribuição menor do texlive. Para instalá-lo execute:
+Temos duas alternativas para instalação do Latex:
 
-    wget -qO- "https://yihui.name/gh/tinytex/tools/install-unx.sh" | sh
+- TinyTeX (183 mb)
+- texlive (4 GB) 
 
-Instale os pacotes utilizados pelo modelo do limarka digitando:
+Escolha uma delas para instalar.
 
-    tlmgr install memoir abntex2 lastpage microtype lipsum pdfpages ifetex textcase enumitem xcolor babel-portuges listings
+### Instalação com o TinyTeX (preferível)
+
+O TinyTeX é a versão do Latex utilizada internamente nos testes do limarka desde 2019. Para instalá-lo, junto com os demais pacotes necessários do limarka execute:
+
+    wget -qO- "https://raw.githubusercontent.com/abntex/limarka/master/bin/install-latex.sh" | sh
 
 Instale as demais dependências:
 
@@ -33,7 +36,7 @@ Instale as demais dependências:
 
 Próximo passo: [instalar o limarka](#Limarka)
 
-## Instalação com o texlive
+### Instalação com o texlive
 
 **OBS**: A instalação do texlive (completo ou essencial) costuma demorar vários minutos, ou até horas, dependendo da sua conexão com a internet. A vantagem é que você não terá erros caso deseje utilizar pacotes não instalados previamente.
 
@@ -169,7 +172,7 @@ O linux possui vários editores de texto que podem ser utilizados:
 - emacs, com [markdown-mode](http://jblevins.org/projects/markdown-mode/) e flyspell é fantástico.
 - vim
 - sublime
-- [atom](https://atom.io) (excelente para edição de código, porém **não recomendado** porque não possui corretor ortográfico para português)
+- [atom](https://atom.io) (possui corretor ortográfico para português a partir da versão 1.37.0-beta)
 
 # Editores de referências
 
