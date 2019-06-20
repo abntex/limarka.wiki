@@ -90,6 +90,12 @@ Para instalar o limarka digite em um terminal:
     
 **NOTE**: Este é o mesmo comando para atualizar o limarka, caso possua uma versão anterior instalada.
 
+### Versão em desenvolvimento
+
+Para utilizar a versão em desenvolvimento do limarka adicione `--pre` na instalação:
+
+    sudo gem install limarka --pre
+
 ## Verificando instalação
 
 ```
