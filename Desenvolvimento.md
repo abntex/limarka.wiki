@@ -1,3 +1,26 @@
+# Informações gerais
+
+- Desenvolvimento ruby utilizando bundle e rake
+
+# Testes automatizados no travis
+
+Os testes ocorrem em duas etapas (stages)
+
+## Stage Test
+
+Configuração do Stage 1: https://github.com/abntex/limarka/blob/21459effc5f7a36a7c644688fe0416967f3bccc4/.travis.yml#L8-L16
+Execução dos testes apenas das funcionalidades do Ruby, não requer instalação de Latex.
+
+Configuração do Stage 2: https://github.com/abntex/limarka/blob/21459effc5f7a36a7c644688fe0416967f3bccc4/.travis.yml#L17-L35
+Execução dos testes  das funcionalidades que requer instalação de Latex.
+
+## Stage Deploy
+
+Esses dois stages são executados em paralelo (pois tem o mesmo nome `test`), caso os dois passem o próximo que realiza o deploy será executado:
+
+Terceiro stage: https://github.com/abntex/limarka/blob/21459effc5f7a36a7c644688fe0416967f3bccc4/.travis.yml#L36-L47
+
+
 # Dependências de desenvolvimento
 
 As dependências de desenvolvimento são:
