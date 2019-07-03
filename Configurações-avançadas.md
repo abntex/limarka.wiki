@@ -49,6 +49,8 @@ Para mais detalhes consulte a [documentação oficial](ftp://ftp.dante.de/tex-ar
 
 # Filtros pandoc
 
+**Versão**: A partir da versão **v19.7**
+
 Agora é possível utilizar filtros pandoc:
 
 ```
