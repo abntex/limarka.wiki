@@ -7,6 +7,28 @@
 
 # exec
 
+```
+$ limarka help exec
+Usage:
+  limarka exec
+
+Options:
+  -y, [--configuracao-yaml], [--no-configuracao-yaml]  # Ler configuração exportada (configuracao.yaml) em vez de configuracao.pdf
+  -i, [--input-dir=INPUT_DIR]                          # Diretório onde será executado a ferramenta
+                                                       # Default: .
+  -o, [--output-dir=OUTPUT_DIR]                        # Diretório onde serão gerados os arquivos
+                                                       # Default: .
+  -c, [--compila-tex], [--no-compila-tex]              # Compila arquivo tex gerando um PDF
+                                                       # Default: true
+  -t, [--templates-dir=TEMPLATES_DIR]                  # Diretório que contem a pasta templates (pandoc --data-dir)
+                                                       # Default: /home/eduardo/w/limarka/limarka
+  -r, [--rascunho=RASCUNHO_FILE]                       # Ler de um arquivo de rascunho em vez de "trabalho-academico.md"
+  -v, [--verbose], [--no-verbose]                      # Imprime mais detalhes da execução
+      [--version], [--no-version]                      # Imprime a versão do limarka
+      [--filtros=one two three]                        # Sequencia de filtros pandoc que serão utilizados
+      [--filtros-lua=one two three]                    # Sequencia de filtros lua pandoc que serão utilizados
+```
+
 # fig
 
 O comando `fig` gera código latex para inclusão de Figuras no texto:
