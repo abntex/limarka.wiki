@@ -46,3 +46,12 @@ Escrevendo em grego: \textgreek{Texto legal} aqui.
 ![texto em grego](https://files.gitter.im/abntex/limarka/SN6t/Captura-de-tela-de-2017-06-28-20-16-10.png)
 
 Para mais detalhes consulte a [documentação oficial](ftp://ftp.dante.de/tex-archive/language/greek/doc/usage.pdf).
+
+# Filtros pandoc
+
+Agora é possível utilizar filtros pandoc:
+
+```
+limarka exec --filtros filtro1 filtro2 filtron
+limarka exec --filtros-lua filtro1.lua filtro2.lua filtroN.lua
+```
