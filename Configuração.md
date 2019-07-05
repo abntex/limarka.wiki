@@ -81,3 +81,12 @@ Indica se o trabalho ainda está na fase de projeto, ou na fase final.
 projeto: true
 ```
 
+## Formato
+
+É possível habilitar [extensões do pandoc](https://pandoc.org/MANUAL.html#non-pandoc-extensions), veja [descrição da funcionalidade aqui](https://github.com/abntex/limarka/blob/master/features/formato.feature):
+
+```yaml
+formato: "+autolink_bare_uris"
+```
+
+
