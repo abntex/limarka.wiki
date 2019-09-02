@@ -16,7 +16,7 @@ A utilização do limarka através do docker possui as seguintes vantagens para 
 
 ```bash
 docker pull limarka/limarka
-wget https://github.com/abntex/trabalho-academico-limarka/raw/master/Dockerfile
+wget https://github.com/abntex/trabalho-academico-limarka/raw/master/Dockerfile -O Dockerfile
 docker build -t limarka:customizada - < Dockerfile
 ```
 
@@ -113,7 +113,7 @@ A instalação de novos pacotes, no TinyTeX, é realizada da seguinte forma: `tl
 O nosso próximo passo será construir uma nova imagem intitulada `limarka:customizada`:
 
 ```bash
-$ wget https://github.com/abntex/trabalho-academico-limarka/raw/master/Dockerfile
+$ wget https://github.com/abntex/trabalho-academico-limarka/raw/master/Dockerfile -O Dockerfile
 $ docker build -t limarka:customizada - < Dockerfile
 Sending build context to Docker daemon  2.048kB
 Step 1/2 : FROM limarka/limarka:latest
