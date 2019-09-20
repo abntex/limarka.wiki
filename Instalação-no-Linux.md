@@ -5,6 +5,7 @@ A seguir estão as instruções da instalação do limarka no Linux.
 # Dependências (instalação no sistema)
 
 **OBS para usuários do Ubuntu 18.04**: O pacote pdftk está [faltando](https://bugs.launchpad.net/ubuntu/+source/pdftk/+bug/1757314) no repositório oficial. Uma alternativa é adicionar um repositório que contém um fork do pacote: `sudo add-apt-repository ppa:malteworld/ppa`, atualizar as dependências `sudo apt update` e continuar com uma das opções abaixo. [Pretendemos no futuro não precisar mais dele](https://github.com/abntex/limarka/issues/169).
+**OBS para usuários do Linux Mint 19.2**: O pacote `build-essential` não está pré-instalado na distribuição. Para instalar a dependência execute o comando `sudo apt install build-essential` para a instalação do limarka ocorrer sem erros.
 
 ## pandoc
 
@@ -79,7 +80,7 @@ Antes de prosseguir, certifique-se que todas as dependências estão instaladas:
 ```
 pandoc --version
 xelatex --version 
-atexmk --version
+latexmk --version
 pdftk --version 
 ruby --version
 
