@@ -96,3 +96,4 @@
 **Recursos externos**
 
 * [[Uso do Markdown]]
+* [[Projetos similares]]
