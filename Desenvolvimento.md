@@ -53,6 +53,10 @@ O principal comando do limarka é o `exec`, que foi implementado através das cl
 
 ## Testes
 
+### Teste inicial
+
+    rspec spec/dependencias/latex_spec.rb
+
 Existem vários testes na paste `spec`. Para executar os testes mais rápidos (o padrão), digite:
 
     rake
