@@ -26,7 +26,7 @@ Temos duas alternativas para instalação do Latex:
 
 Escolha uma delas para instalar.
 
-### Instalação com o TinyTeX (preferível)
+### Alternativa 1: Instalação com o TinyTeX (preferível)
 
 O TinyTeX é a versão do Latex utilizada internamente nos testes do limarka desde 2019. Para instalá-lo, junto com os demais pacotes necessários do limarka execute:
 
@@ -38,7 +38,7 @@ Instale as demais dependências:
 
 Próximo passo: [instalar o limarka](#Limarka)
 
-### Instalação com o texlive
+### Alternativa 2: Instalação com o texlive
 
 **OBS**: A instalação do texlive (completo ou essencial) costuma demorar vários minutos, ou até horas, dependendo da sua conexão com a internet. A vantagem é que você não terá erros caso deseje utilizar pacotes não instalados previamente.
 
