@@ -36,6 +36,8 @@ Instale as demais dependências:
 
     sudo apt-get install ruby-full pdftk poppler-utils xclip make gcc
 
+NOTE: TinyTeX é instalado em `~/.TinyTeX` e em `~/bin`. Certifique-se que `~/bin` esteja no seu PATH (`echo $PATH`).
+
 Próximo passo: [instalar o limarka](#Limarka)
 
 ### Alternativa 2: Instalação com o texlive (maior e mais completa)
