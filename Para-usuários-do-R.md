@@ -1,5 +1,5 @@
 
-Os códigos de geração das imagens devem ser colocados na pasta imagens/R. 
+Os códigos de geração das imagens devem ser colocados na pasta `imagens/R` 
 
 Para gerar as imagens digite `rake r`
 
