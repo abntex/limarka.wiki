@@ -30,6 +30,7 @@
 
 * [[Editando o texto]]
 * [[Como criar elementos]]
+* [[Para usuários do R]]
 
 **Referências e citações**
 
