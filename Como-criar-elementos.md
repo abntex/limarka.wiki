@@ -574,4 +574,4 @@ Um comando bastante útil nas seções de Anexos e Apêndices é o `includepdf` 
 - [abntex HowToFormatarCodigoFonte](https://github.com/abntex/abntex2/wiki/HowToFormatarCodigoFonte)
 - [listings.pdf](http://linorg.usp.br/CTAN/macros/latex/contrib/listings/listings.pdf)
 
-[![Próxima página](imagens/proxima-pagina.png)](Referências)
+[![Próxima página](imagens/proxima-pagina.png)](Para-usu%C3%A1rios-do-R)
