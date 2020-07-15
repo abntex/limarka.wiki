@@ -32,6 +32,10 @@
 * [[Como criar elementos]]
 * [[Para usuários do R]]
 
+**Ajuda**
+
+* [Assinatura](https://sparkle.hotmart.com/u/edusantana82/subscriptions/6332)
+
 **Referências e citações**
 
 * [[Referências]]
